@@ -1,5 +1,7 @@
-Hook Documentation\n\n
-// includes
+Hook Documentation
+
+
+## includes
 
 - [`friends_modify_feed_item`](friends_modify_feed_item)
 - [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
@@ -61,11 +63,11 @@ Hook Documentation\n\n
 - [`notify_accepted_friend_request`](notify_accepted_friend_request)
 - [`notify_new_friend_request`](notify_new_friend_request)
 
-// feed-parsers
+## feed-parsers
 
 - [`friends_activitypub_log`](friends_activitypub_log)
 
-// templates
+## templates
 
 - [`friends_post_status_form`](friends_post_status_form)
 - [`friends_message_form`](friends_message_form)
@@ -90,7 +92,7 @@ Hook Documentation\n\n
 - [`friends_admin_tabs`](friends_admin_tabs)
 - [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
 
-// widgets
+## widgets
 
 - [`friends_header_widget_title`](friends_header_widget_title)
 - [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
