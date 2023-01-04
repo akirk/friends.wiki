@@ -1,7 +1,0 @@
-# friends_update_feed_details
-
-## Files
-
-* includes/class-feed.php:904
-
-[Index](index.md)
