@@ -1,0 +1,4 @@
+- [Home](Home)
+- [Hooks](Hooks)
+- [Writing Plugins](writing-plugins)
+- [Theming](theming)
