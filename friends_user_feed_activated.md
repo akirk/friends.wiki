@@ -1,5 +1,3 @@
-friends_user_feed_activated
-
 ## Files
 
 * includes/class-admin.php:1283
@@ -8,4 +6,4 @@ friends_user_feed_activated
 * includes/class-admin.php:1539
 
 
-[Hook Index](Hooks)
+[Hooks](Hooks)

@@ -1,5 +1,3 @@
-friends_edit_friend_after_form
-
 ## Files
 
 * templates/admin/edit-friend.php:110
@@ -7,4 +5,4 @@ friends_edit_friend_after_form
 * templates/admin/edit-feeds.php:227
 
 
-[Hook Index](Hooks)
+[Hooks](Hooks)

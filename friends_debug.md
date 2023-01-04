@@ -1,5 +1,3 @@
-friends_debug
-
 ## Files
 
 * includes/class-admin.php:1912
@@ -13,4 +11,4 @@ friends_debug
 * templates/admin/edit-feeds.php:138
 
 
-[Hook Index](Hooks)
+[Hooks](Hooks)

@@ -1,5 +1,3 @@
-friends_rewrite_mail_html
-
 ## Files
 
 * templates/email/new-friend-post.php:26
@@ -7,4 +5,4 @@ friends_rewrite_mail_html
 * templates/email/friend-message-received.php:26
 
 
-[Hook Index](Hooks)
+[Hooks](Hooks)

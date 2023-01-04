@@ -1,5 +1,3 @@
-friends_debug_enqueue
-
 ## Files
 
 * includes/class-admin.php:256
@@ -8,4 +6,4 @@ friends_debug_enqueue
 * includes/class-frontend.php:229
 
 
-[Hook Index](Hooks)
+[Hooks](Hooks)

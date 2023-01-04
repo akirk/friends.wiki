@@ -1,5 +1,3 @@
-friends_override_author_name
-
 ```php
 /**
  * This template contains the HTML for the New Friend Post notification e-mail.
@@ -20,4 +18,4 @@ friends_override_author_name
 * templates/email/keyword-match-post.php:9
 
 
-[Hook Index](Hooks)
+[Hooks](Hooks)

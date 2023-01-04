@@ -1,5 +1,3 @@
-Hook Documentation
-
 
 ## includes
 
