@@ -6,14 +6,14 @@ Example:
 ```php
 add_filter( 'friends_override_author_name', function( $override_author_name, $author_name, $post_id ) {
     return get_post_meta( $post_id, 'author', true );
-}
+}, 10, 3 );
 ```
 
 ## Parameters
 
-- `string` `$override_author_name` The author name to override with.
-- `string` `$author_name` The author name.
-- `int` `$post_id` The post ID.
+- string `$override_author_name` The author name to override with.
+- string `$author_name` The author name.
+- int `$post_id` The post ID.
 
 ## Files
 
