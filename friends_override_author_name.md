@@ -11,9 +11,9 @@ add_filter( 'friends_override_author_name', function( $override_author_name, $au
 
 ## Parameters
 
-- string $override_author_name The author name to override with.
-- string $author_name The author name.
-- int $post_id The post ID.
+- `string` `$override_author_name` The author name to override with.
+- `string` `$author_name` The author name.
+- `int` `$post_id` The post ID.
 
 ## Files
 
