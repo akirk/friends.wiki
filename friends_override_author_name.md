@@ -21,7 +21,7 @@ add_filter( 'friends_override_author_name', function( $override_author_name, $au
 ## Files
 
 - [templates/frontend/parts/header.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L30)
-- [templates/email/new-friend-post.php:9](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L9)
+- [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
 - [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
 
 

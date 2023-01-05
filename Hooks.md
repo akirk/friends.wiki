@@ -5,7 +5,7 @@
 
 ## includes
 
-- [`friend_post_edit_link`](friend_post_edit_link)
+- [`friend_post_edit_link`](friend_post_edit_link) Allow overriding the link for editing friend posts.
 - [`friend_user_role_name`](friend_user_role_name)
 - [`friends_add_friend_postdata`](friends_add_friend_postdata)
 - [`friends_after_create_friend_user`](friends_after_create_friend_user)
