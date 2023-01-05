@@ -5,7 +5,10 @@ Allows overriding the authorname for a post.
 Example:
 ```php
 add_filter( 'friends_override_author_name', function( $override_author_name, $author_name, $post_id ) {
-    return get_post_meta( $post_id, 'author', true );
+    if ( ! $override_author_name ) { // Only override if not already overridden.
+        $override_author_name = get_post_meta( $post_id, 'author', true );
+    }
+    return $override_author_name;
 }, 10, 3 );
 ```
 
@@ -17,7 +20,7 @@ add_filter( 'friends_override_author_name', function( $override_author_name, $au
 
 ## Files
 
-- [templates/frontend/parts/header.php:27](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L27)
+- [templates/frontend/parts/header.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L30)
 - [templates/email/new-friend-post.php:9](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L9)
 - [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
 

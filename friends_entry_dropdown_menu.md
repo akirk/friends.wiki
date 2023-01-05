@@ -1,6 +1,6 @@
 ## Files
 
-- [templates/frontend/parts/header.php:131](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L131)
+- [templates/frontend/parts/header.php:134](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L134)
 
 
 [Hooks](Hooks)
