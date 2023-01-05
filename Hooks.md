@@ -1,7 +1,7 @@
 
 ## feed-parsers
 
-- [`friends_activitypub_log`](friends_activitypub_log)
+- [`friends_activitypub_log`](friends_activitypub_log) Receive debug messages from the ActivityPub feed parser.
 
 ## includes
 
