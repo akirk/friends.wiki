@@ -12,10 +12,11 @@ add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
      }
      return $link;
 }, 10, 2 );
+```
 
 ## Files
 
-- [includes/class-frontend.php:700](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L700)
+- [includes/class-frontend.php:701](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L701)
 
 
 [Hooks](Hooks)
