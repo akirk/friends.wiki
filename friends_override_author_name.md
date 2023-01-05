@@ -1,6 +1,7 @@
+
 Allows overriding the authorname for a post.
- *
- *
+
+
 Example:
 ```php
 add_filter( 'friends_override_author_name', function( $override_author_name, $author_name, $post_id ) {

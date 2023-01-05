@@ -81,7 +81,7 @@
 - [`friends_message_form`](friends_message_form)
 - [`friends_notification_manager_header`](friends_notification_manager_header)
 - [`friends_notification_manager_row`](friends_notification_manager_row)
-- [`friends_override_author_name`](friends_override_author_name)
+- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post.
 - [`friends_post_footer_first`](friends_post_footer_first)
 - [`friends_post_footer_last`](friends_post_footer_last)
 - [`friends_post_status_form`](friends_post_status_form)
