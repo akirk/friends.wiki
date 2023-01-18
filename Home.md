@@ -5,5 +5,5 @@ Here you'll find developer focussed documentation for working with the Friends p
 - [Writing Plugins for the Friends plugin](writing-plugins): extend the functionality of the friends plugin
    - [Hooks documentation](hooks)
 - [Customizing the style of your own friends page](customizing)
-   - [Change the sidebar](customize-sidebar)
+   - [Change the sidebar](Customize-the-Friends-Sidebar)
    - [Overriding the templates](overriding-templates): full control over the templates through a plugin or theme
