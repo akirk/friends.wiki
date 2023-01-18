@@ -1,4 +1,6 @@
 - [Home](Home)
-- [Hooks](Hooks)
 - [Writing Plugins](writing-plugins)
-- [Theming](theming)
+   - [Hooks](Hooks)
+- [Customizing your friends page](Customizing-the-style-of-your-own-Friends-page)
+   - [Changing the sidebar](Customize-the-Friends-Sidebar)
+   - [Overriding templates](Overriding-the-template-files)
