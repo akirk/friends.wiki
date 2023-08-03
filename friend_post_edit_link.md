@@ -16,7 +16,7 @@ add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
 
 ## Files
 
-- [includes/class-frontend.php:701](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L701)
+- [includes/class-frontend.php:914](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L914)
 
 
 [Hooks](Hooks)

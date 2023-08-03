@@ -1,9 +1,10 @@
 ## Files
 
-- [includes/class-admin.php:1283](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1283)
-- [includes/class-admin.php:1303](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1303)
-- [includes/class-admin.php:1341](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1341)
-- [includes/class-admin.php:1539](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1539)
+- [includes/class-admin.php:1413](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1413)
+- [includes/class-admin.php:1433](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1433)
+- [includes/class-admin.php:1471](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1471)
+- [includes/class-admin.php:1698](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1698)
+- [includes/class-user-feed.php:517](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L517)
 
 
 [Hooks](Hooks)

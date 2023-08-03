@@ -1,6 +1,6 @@
 ## Files
 
-- [templates/admin/edit-friend.php:19](https://github.com/akirk/friends/blob/main/templates/admin/edit-friend.php#L19)
+- [templates/admin/edit-friend.php:45](https://github.com/akirk/friends/blob/main/templates/admin/edit-friend.php#L45)
 
 
 [Hooks](Hooks)

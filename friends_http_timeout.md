@@ -1,6 +1,6 @@
 ## Files
 
-- [includes/class-feed.php:804](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L804)
+- [includes/class-feed.php:802](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L802)
 
 
 [Hooks](Hooks)

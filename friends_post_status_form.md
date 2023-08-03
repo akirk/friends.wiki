@@ -1,6 +1,6 @@
 ## Files
 
-- [templates/frontend/subheader-status.php:19](https://github.com/akirk/friends/blob/main/templates/frontend/subheader-status.php#L19)
+- [templates/frontend/header.php:95](https://github.com/akirk/friends/blob/main/templates/frontend/header.php#L95)
 
 
 [Hooks](Hooks)

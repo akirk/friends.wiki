@@ -1,7 +1,7 @@
 ## Files
 
-- [includes/class-feed.php:166](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L166)
-- [includes/class-feed.php:575](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L575)
+- [includes/class-feed.php:170](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L170)
+- [includes/class-feed.php:565](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L565)
 
 
 [Hooks](Hooks)

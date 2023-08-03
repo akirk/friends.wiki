@@ -1,13 +1,17 @@
 
 ## feed-parsers
 
+- [`feed_item_allow_set_metadata`](feed_item_allow_set_metadata)
 - [`friends_activitypub_log`](friends_activitypub_log) Receive debug messages from the ActivityPub feed parser.
+- [`friends_external_mentions_username`](friends_external_mentions_username)
+- [`friends_unreblog`](friends_unreblog)
 
 ## includes
 
 - [`friend_post_edit_link`](friend_post_edit_link) Allow overriding the link for editing friend posts.
 - [`friend_user_role_name`](friend_user_role_name)
 - [`friends_add_friend_postdata`](friends_add_friend_postdata)
+- [`friends_add_friends_input_placeholder`](friends_add_friends_input_placeholder)
 - [`friends_after_create_friend_user`](friends_after_create_friend_user)
 - [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
 - [`friends_available_feeds`](friends_available_feeds)
@@ -20,11 +24,13 @@
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
 - [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
+- [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
 - [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
 - [`friends_frontend_post_types`](friends_frontend_post_types)
+- [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
+- [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
 - [`friends_host_is_valid`](friends_host_is_valid)
 - [`friends_http_timeout`](friends_http_timeout)
-- [`friends_immediately_fetch_feed`](friends_immediately_fetch_feed)
 - [`friends_keyword_search_fields`](friends_keyword_search_fields)
 - [`friends_load_parsers`](friends_load_parsers)
 - [`friends_loaded`](friends_loaded)
@@ -36,17 +42,23 @@
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
 - [`friends_parser_confidence`](friends_parser_confidence)
 - [`friends_plugin_roles`](friends_plugin_roles)
+- [`friends_pre_check_url`](friends_pre_check_url)
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
 - [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
+- [`friends_react`](friends_react) 2764 = heart.
+- [`friends_reblog`](friends_reblog) Reblogs a post
+- [`friends_reblog_button_label`](friends_reblog_button_label)
 - [`friends_remote_post_ids`](friends_remote_post_ids)
 - [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
 - [`friends_retrieved_new_posts`](friends_retrieved_new_posts)
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
 - [`friends_send_mail`](friends_send_mail)
 - [`friends_send_mail_subject`](friends_send_mail_subject)
+- [`friends_share_salt`](friends_share_salt)
 - [`friends_show_cached_posts`](friends_show_cached_posts)
 - [`friends_suggest_display_name`](friends_suggest_display_name)
 - [`friends_suggest_user_login`](friends_suggest_user_login)
+- [`friends_unreact`](friends_unreact) 2764 = heart.
 - [`friends_unread_count`](friends_unread_count)
 - [`friends_update_feed_details`](friends_update_feed_details)
 - [`friends_user_feed_activated`](friends_user_feed_activated)
@@ -67,6 +79,10 @@
 
 ## templates
 
+- [`embed_content`](embed_content) Prints additional content after the embed excerpt.
+- [`embed_content_meta`](embed_content_meta) Prints additional meta content in the embed template.
+- [`embed_head`](embed_head) Prints scripts or data in the embed template head tag.
+- [`friends_add_friend_form_top`](friends_add_friend_form_top)
 - [`friends_admin_tabs`](friends_admin_tabs)
 - [`friends_after_header`](friends_after_header)
 - [`friends_author_header`](friends_author_header)
@@ -85,10 +101,12 @@
 - [`friends_post_footer_first`](friends_post_footer_first)
 - [`friends_post_footer_last`](friends_post_footer_last)
 - [`friends_post_status_form`](friends_post_status_form)
+- [`friends_potential_avatars`](friends_potential_avatars) This template contains the friend editor.
 - [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
 - [`friends_settings_after_form`](friends_settings_after_form)
 - [`friends_settings_before_form`](friends_settings_before_form)
 - [`friends_settings_form_bottom`](friends_settings_form_bottom)
+- [`friends_show_author_edit`](friends_show_author_edit)
 
 ## widgets
 

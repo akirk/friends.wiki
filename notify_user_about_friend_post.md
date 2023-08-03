@@ -1,6 +1,6 @@
 ## Files
 
-- [includes/class-notifications.php:101](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L101)
+- [includes/class-notifications.php:103](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L103)
 
 
 [Hooks](Hooks)

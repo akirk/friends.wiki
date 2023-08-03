@@ -1,9 +1,9 @@
 ## Files
 
-- [includes/class-admin.php:256](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L256)
-- [includes/class-admin.php:279](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L279)
-- [includes/class-frontend.php:208](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L208)
-- [includes/class-frontend.php:229](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L229)
+- [includes/class-admin.php:261](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L261)
+- [includes/class-admin.php:284](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L284)
+- [includes/class-frontend.php:215](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L215)
+- [includes/class-frontend.php:237](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L237)
 
 
 [Hooks](Hooks)
