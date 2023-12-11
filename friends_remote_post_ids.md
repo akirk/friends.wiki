@@ -1,6 +1,6 @@
 ## Files
 
-- [includes/class-user.php:968](https://github.com/akirk/friends/blob/main/includes/class-user.php#L968)
+- [includes/class-user.php:972](https://github.com/akirk/friends/blob/main/includes/class-user.php#L972)
 
 
 [Hooks](Hooks)

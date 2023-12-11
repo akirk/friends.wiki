@@ -1,6 +1,6 @@
 ## Files
 
-- [includes/class-admin.php:1305](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1305)
+- [includes/class-admin.php:1310](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1310)
 
 
 [Hooks](Hooks)

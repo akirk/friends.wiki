@@ -9,7 +9,7 @@ Reblogs a post
 ## Files
 
 - [includes/class-frontend.php:304](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L304)
-- [feed-parsers/class-feed-parser-activitypub.php:1486](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1486)
+- [feed-parsers/class-feed-parser-activitypub.php:1546](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1546)
 
 
 [Hooks](Hooks)

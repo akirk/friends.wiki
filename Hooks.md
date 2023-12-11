@@ -48,6 +48,7 @@
 - [`friends_react`](friends_react) 2764 = heart.
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_button_label`](friends_reblog_button_label)
+- [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
 - [`friends_remote_post_ids`](friends_remote_post_ids)
 - [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
 - [`friends_retrieved_new_posts`](friends_retrieved_new_posts)
@@ -91,8 +92,7 @@
 - [`friends_edit_friend_notifications_table_end`](friends_edit_friend_notifications_table_end)
 - [`friends_edit_friend_table_end`](friends_edit_friend_table_end)
 - [`friends_entry_dropdown_menu`](friends_entry_dropdown_menu)
-- [`friends_feed_table_header`](friends_feed_table_header)
-- [`friends_feed_table_row`](friends_feed_table_row)
+- [`friends_feed_list_item`](friends_feed_list_item)
 - [`friends_main_feed_header`](friends_main_feed_header)
 - [`friends_message_form`](friends_message_form)
 - [`friends_notification_manager_header`](friends_notification_manager_header)

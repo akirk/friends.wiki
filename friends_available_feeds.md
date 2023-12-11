@@ -1,6 +1,6 @@
 ## Files
 
-- [includes/class-feed.php:995](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L995)
+- [includes/class-feed.php:999](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L999)
 
 
 [Hooks](Hooks)
