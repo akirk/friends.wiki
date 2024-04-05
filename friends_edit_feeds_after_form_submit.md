@@ -1,0 +1,18 @@
+```php
+add_action(
+    'friends_edit_feeds_after_form_submit',
+    function ( $friend ) {
+        // Your code here
+    }
+);
+```
+## Parameters
+
+- `$friend`
+
+## Files
+
+- [includes/class-admin.php:1415](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1415)
+
+
+[Hooks](Hooks)

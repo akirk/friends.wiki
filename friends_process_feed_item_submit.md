@@ -1,8 +1,26 @@
+```php
+add_action(
+    'friends_process_feed_item_submit',
+    function (
+        $new_feed,
+        $feed
+    ) {
+        // Your code here
+    },
+    10,
+    2
+);
+```
+## Parameters
+
+- `$new_feed`
+- `$feed`
+
 ## Files
 
-- [includes/class-admin.php:1419](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1419)
-- [includes/class-admin.php:1451](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1451)
-- [includes/class-admin.php:1482](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1482)
+- [includes/class-admin.php:1336](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1336)
+- [includes/class-admin.php:1375](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1375)
+- [includes/class-admin.php:1406](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1406)
 
 
 [Hooks](Hooks)

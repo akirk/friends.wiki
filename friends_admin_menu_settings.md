@@ -1,0 +1,18 @@
+```php
+add_action(
+    'friends_admin_menu_settings',
+    function ( $page_type ) {
+        // Your code here
+    }
+);
+```
+## Parameters
+
+- `$page_type`
+
+## Files
+
+- [includes/class-admin.php:139](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L139)
+
+
+[Hooks](Hooks)

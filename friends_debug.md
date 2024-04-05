@@ -1,10 +1,10 @@
 ## Files
 
-- [includes/class-admin.php:2065](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2065)
-- [includes/class-user.php:543](https://github.com/akirk/friends/blob/main/includes/class-user.php#L543)
-- [includes/class-user.php:563](https://github.com/akirk/friends/blob/main/includes/class-user.php#L563)
-- [includes/class-user.php:582](https://github.com/akirk/friends/blob/main/includes/class-user.php#L582)
-- [includes/class-user.php:604](https://github.com/akirk/friends/blob/main/includes/class-user.php#L604)
+- [includes/class-admin.php:1992](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1992)
+- [includes/class-user.php:548](https://github.com/akirk/friends/blob/main/includes/class-user.php#L548)
+- [includes/class-user.php:568](https://github.com/akirk/friends/blob/main/includes/class-user.php#L568)
+- [includes/class-user.php:587](https://github.com/akirk/friends/blob/main/includes/class-user.php#L587)
+- [includes/class-user.php:609](https://github.com/akirk/friends/blob/main/includes/class-user.php#L609)
 - [includes/class-automatic-status-list-table.php:312](https://github.com/akirk/friends/blob/main/includes/class-automatic-status-list-table.php#L312)
 - [feed-parsers/SimplePie/class-simplepie-misc.php:67](https://github.com/akirk/friends/blob/main/feed-parsers/SimplePie/class-simplepie-misc.php#L67)
 - [templates/frontend/parts/header-menu.php:10](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L10)

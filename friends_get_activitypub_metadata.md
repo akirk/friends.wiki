@@ -1,8 +1,8 @@
 ## Files
 
-- [includes/class-frontend.php:582](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L582)
-- [includes/class-frontend.php:594](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L594)
-- [feed-parsers/class-feed-parser-activitypub.php:277](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L277)
+- [feed-parsers/class-feed-parser-activitypub.php:387](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L387)
+- [feed-parsers/class-feed-parser-activitypub.php:1682](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1682)
+- [feed-parsers/class-feed-parser-activitypub.php:1693](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1693)
 
 
 [Hooks](Hooks)

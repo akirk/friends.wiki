@@ -1,6 +1,18 @@
+```php
+add_action(
+    'friends_main_feed_header',
+    function ( $args ) {
+        // Your code here
+    }
+);
+```
+## Parameters
+
+- `$args`
+
 ## Files
 
-- [templates/frontend/main-feed-header.php:110](https://github.com/akirk/friends/blob/main/templates/frontend/main-feed-header.php#L110)
+- [templates/frontend/main-feed-header.php:117](https://github.com/akirk/friends/blob/main/templates/frontend/main-feed-header.php#L117)
 
 
 [Hooks](Hooks)

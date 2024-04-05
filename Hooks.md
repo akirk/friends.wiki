@@ -4,14 +4,18 @@
 - [`feed_item_allow_set_metadata`](feed_item_allow_set_metadata)
 - [`friends_activitypub_log`](friends_activitypub_log) Receive debug messages from the ActivityPub feed parser.
 - [`friends_external_mentions_username`](friends_external_mentions_username)
+- [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
 - [`friends_unreblog`](friends_unreblog)
 
 ## includes
 
 - [`friend_post_edit_link`](friend_post_edit_link) Allow overriding the link for editing friend posts.
 - [`friend_user_role_name`](friend_user_role_name)
+- [`friends_activitypub_announce_any_url`](friends_activitypub_announce_any_url)
 - [`friends_add_friend_postdata`](friends_add_friend_postdata)
 - [`friends_add_friends_input_placeholder`](friends_add_friends_input_placeholder)
+- [`friends_admin_menu_settings`](friends_admin_menu_settings)
+- [`friends_admin_settings_slugs`](friends_admin_settings_slugs)
 - [`friends_after_create_friend_user`](friends_after_create_friend_user)
 - [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
 - [`friends_available_feeds`](friends_available_feeds)
@@ -21,13 +25,13 @@
 - [`friends_debug`](friends_debug)
 - [`friends_debug_enqueue`](friends_debug_enqueue)
 - [`friends_early_modify_feed_item`](friends_early_modify_feed_item)
+- [`friends_edit_feeds_after_form_submit`](friends_edit_feeds_after_form_submit)
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
 - [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
 - [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
 - [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
 - [`friends_frontend_post_types`](friends_frontend_post_types)
-- [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
 - [`friends_host_is_valid`](friends_host_is_valid)
 - [`friends_http_timeout`](friends_http_timeout)
@@ -53,6 +57,7 @@
 - [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
 - [`friends_retrieved_new_posts`](friends_retrieved_new_posts)
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
+- [`friends_search_autocomplete`](friends_search_autocomplete)
 - [`friends_send_mail`](friends_send_mail)
 - [`friends_send_mail_subject`](friends_send_mail_subject)
 - [`friends_share_salt`](friends_share_salt)
@@ -87,6 +92,8 @@
 - [`friends_admin_tabs`](friends_admin_tabs)
 - [`friends_after_header`](friends_after_header)
 - [`friends_author_header`](friends_author_header)
+- [`friends_edit_feeds_after_form`](friends_edit_feeds_after_form)
+- [`friends_edit_feeds_table_end`](friends_edit_feeds_table_end)
 - [`friends_edit_friend_after_avatar`](friends_edit_friend_after_avatar)
 - [`friends_edit_friend_after_form`](friends_edit_friend_after_form)
 - [`friends_edit_friend_notifications_table_end`](friends_edit_friend_notifications_table_end)
@@ -104,7 +111,7 @@
 - [`friends_potential_avatars`](friends_potential_avatars) This template contains the friend editor.
 - [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
 - [`friends_settings_after_form`](friends_settings_after_form)
-- [`friends_settings_before_form`](friends_settings_before_form)
+- [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.
 - [`friends_settings_form_bottom`](friends_settings_form_bottom)
 - [`friends_show_author_edit`](friends_show_author_edit)
 

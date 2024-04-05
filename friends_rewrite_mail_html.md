@@ -1,3 +1,16 @@
+```php
+add_filter(
+    'friends_rewrite_mail_html',
+    function ( $args ) {
+        // Your code here
+        return $args;
+    }
+);
+```
+## Parameters
+
+- `$args`
+
 ## Files
 
 - [templates/email/new-friend-post.php:27](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L27)

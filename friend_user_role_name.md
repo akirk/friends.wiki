@@ -1,6 +1,25 @@
+```php
+add_filter(
+    'friend_user_role_name',
+    function (
+        $name,
+        $this
+    ) {
+        // Your code here
+        return $name;
+    },
+    10,
+    2
+);
+```
+## Parameters
+
+- `$name`
+- `$this`
+
 ## Files
 
-- [includes/class-user.php:1110](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1110)
+- [includes/class-user.php:1115](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1115)
 
 
 [Hooks](Hooks)

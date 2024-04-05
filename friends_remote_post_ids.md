@@ -1,6 +1,18 @@
+```php
+add_action(
+    'friends_remote_post_ids',
+    function ( $remote_post_ids ) {
+        // Your code here
+    }
+);
+```
+## Parameters
+
+- `$remote_post_ids`
+
 ## Files
 
-- [includes/class-user.php:972](https://github.com/akirk/friends/blob/main/includes/class-user.php#L972)
+- [includes/class-user.php:977](https://github.com/akirk/friends/blob/main/includes/class-user.php#L977)
 
 
 [Hooks](Hooks)

@@ -1,6 +1,18 @@
+```php
+add_action(
+    'friends_after_header',
+    function ( $args ) {
+        // Your code here
+    }
+);
+```
+## Parameters
+
+- `$args`
+
 ## Files
 
-- [templates/frontend/header.php:126](https://github.com/akirk/friends/blob/main/templates/frontend/header.php#L126)
+- [templates/frontend/header.php:85](https://github.com/akirk/friends/blob/main/templates/frontend/header.php#L85)
 
 
 [Hooks](Hooks)
