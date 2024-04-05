@@ -2,8 +2,8 @@
 add_filter(
     'friends_reblog',
     function (
-        Friends\int|null $reblog_post_id,
-        Friends\WP_Post 
+        int $reblog_post_id = null,
+        WP_Post $post
     ) {
         // Your code here
         return $reblog_post_id;
@@ -17,8 +17,8 @@ Reblogs a post
 
 ## Parameters
 
-- *`Friends\int|null`* `$reblog_post_id` The post ID of the reblogged post. Default null.
-- *`Friends\WP_Post`* `` $post           The post object.
+- *`int|null`* `$reblog_post_id` The post ID of the reblogged post. Default null.
+- *`WP_Post`* `$post` The post object.
 
 ## Files
 
