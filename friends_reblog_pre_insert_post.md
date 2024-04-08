@@ -14,18 +14,6 @@ add_filter( 'friends_reblog_pre_insert_post', function( $new_post ) {
 } );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'friends_reblog_pre_insert_post',
-    function ( array $new_post ) {
-        // Your code here
-        return $new_post;
-    }
-);
-```
-
 ## Parameters
 
 - *`array`* `$new_post` A post array to be handed to wp_insert_post.

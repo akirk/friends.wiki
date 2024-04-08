@@ -13,24 +13,6 @@ add_filter( 'friends_override_author_name', function( $override_author_name, $au
 }, 10, 3 );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'friends_override_author_name',
-    function (
-        string $override_author_name,
-        string $author_name,
-        int $post_id
-    ) {
-        // Your code here
-        return $override_author_name;
-    },
-    10,
-    3
-);
-```
-
 ## Parameters
 
 - *`string`* `$override_author_name` The author name to override with.

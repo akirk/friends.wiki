@@ -15,23 +15,6 @@ add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
 }, 10, 2 );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'friend_post_edit_link',
-    function (
-        $new_link,
-        $link
-    ) {
-        // Your code here
-        return $new_link;
-    },
-    10,
-    2
-);
-```
-
 ## Parameters
 
 - `$new_link`
