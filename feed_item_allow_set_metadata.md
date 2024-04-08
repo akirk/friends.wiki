@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'feed_item_allow_set_metadata',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$key`

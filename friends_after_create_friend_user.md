@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_after_create_friend_user',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$friend_user`

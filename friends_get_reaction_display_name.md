@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_get_reaction_display_name',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$term`

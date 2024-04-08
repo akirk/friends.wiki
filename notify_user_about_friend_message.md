@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'notify_user_about_friend_message',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$user`

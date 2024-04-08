@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_add_friend_postdata',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$_POST`

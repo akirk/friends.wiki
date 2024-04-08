@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_edit_friend_notifications_after_form_submit',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$friend`

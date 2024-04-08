@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_rewrite_mail_html',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$args`

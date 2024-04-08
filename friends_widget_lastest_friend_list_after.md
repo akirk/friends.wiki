@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_widget_lastest_friend_list_after',
@@ -11,6 +13,7 @@ add_action(
     2
 );
 ```
+
 ## Parameters
 
 - `$this`

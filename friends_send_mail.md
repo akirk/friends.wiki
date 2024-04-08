@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_send_mail',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$to`

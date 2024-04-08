@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_friend_private_feed_url',
@@ -12,6 +14,7 @@ add_filter(
     2
 );
 ```
+
 ## Parameters
 
 - `$comments_url`

@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_unreblog',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$post_id`

@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_message_read',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$post_id`

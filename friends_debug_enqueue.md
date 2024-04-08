@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_debug_enqueue',
@@ -12,6 +14,7 @@ add_filter(
     2
 );
 ```
+
 ## Parameters
 
 - `$version`

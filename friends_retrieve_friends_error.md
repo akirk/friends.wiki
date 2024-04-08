@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_retrieve_friends_error',
@@ -11,6 +13,7 @@ add_action(
     2
 );
 ```
+
 ## Parameters
 
 - `$user_feed`

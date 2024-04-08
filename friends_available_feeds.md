@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_available_feeds',
@@ -12,6 +14,7 @@ add_filter(
     2
 );
 ```
+
 ## Parameters
 
 - `$available_feeds`

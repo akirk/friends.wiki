@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_parser_confidence',
@@ -12,6 +14,7 @@ add_filter(
     2
 );
 ```
+
 ## Parameters
 
 - `$confidence`

@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_user_post_undo_reaction',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$post_id`

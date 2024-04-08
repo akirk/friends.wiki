@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_user_feed_activated',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$new_feed`

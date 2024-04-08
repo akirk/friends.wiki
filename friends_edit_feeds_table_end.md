@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_edit_feeds_table_end',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$args`

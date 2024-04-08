@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_modify_feed_item',
@@ -12,6 +14,7 @@ add_filter(
     2
 );
 ```
+
 ## Parameters
 
 - `$item`

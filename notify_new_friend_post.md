@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'notify_new_friend_post',
@@ -11,6 +13,7 @@ add_action(
     2
 );
 ```
+
 ## Parameters
 
 - `$post`

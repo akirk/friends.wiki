@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_remote_post_ids',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$remote_post_ids`

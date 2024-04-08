@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_send_mail_subject',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$subject`

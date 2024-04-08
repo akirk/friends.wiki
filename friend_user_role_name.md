@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friend_user_role_name',
@@ -12,6 +14,7 @@ add_filter(
     2
 );
 ```
+
 ## Parameters
 
 - `$name`

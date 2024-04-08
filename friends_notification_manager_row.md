@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_notification_manager_row',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$friend_user`

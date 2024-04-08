@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_current_site_menu_top',
@@ -11,6 +13,7 @@ add_action(
     2
 );
 ```
+
 ## Parameters
 
 - `$wp_menu`

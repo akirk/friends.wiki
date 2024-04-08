@@ -1,12 +1,3 @@
-```php
-add_filter(
-    'friends_reblog_pre_insert_post',
-    function ( array $new_post ) {
-        // Your code here
-        return $new_post;
-    }
-);
-```
 
 Allows changing a reblog post before it gets posted.
 
@@ -20,6 +11,18 @@ add_filter( 'friends_reblog_pre_insert_post', function( $new_post ) {
     $new_post['post_format'] = 'aside'; // always set the post_format to aside, regardless of the original post format.
     return $new_post;
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'friends_reblog_pre_insert_post',
+    function ( array $new_post ) {
+        // Your code here
+        return $new_post;
+    }
+);
 ```
 
 ## Parameters

@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'notify_user_about_keyword_post',
@@ -12,6 +14,7 @@ add_filter(
     2
 );
 ```
+
 ## Parameters
 
 - `$notify_user`

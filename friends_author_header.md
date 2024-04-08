@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_author_header',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$args`

@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_host_is_valid',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$host`

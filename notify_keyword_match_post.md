@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'notify_keyword_match_post',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$post`

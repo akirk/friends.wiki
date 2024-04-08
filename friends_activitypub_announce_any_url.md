@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_activitypub_announce_any_url',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$_POST`

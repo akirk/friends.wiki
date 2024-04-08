@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_filter(
     'friends_show_author_edit',
@@ -7,6 +9,7 @@ add_filter(
     }
 );
 ```
+
 ## Parameters
 
 - `$args`

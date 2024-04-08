@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_loaded',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$this`

@@ -1,3 +1,8 @@
+
+Reblogs a post
+
+### Generic Example
+
 ```php
 add_filter(
     'friends_reblog',
@@ -12,8 +17,6 @@ add_filter(
     2
 );
 ```
-
-Reblogs a post
 
 ## Parameters
 

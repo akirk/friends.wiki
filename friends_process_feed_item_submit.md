@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'friends_process_feed_item_submit',
@@ -11,6 +13,7 @@ add_action(
     2
 );
 ```
+
 ## Parameters
 
 - `$new_feed`

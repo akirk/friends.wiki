@@ -1,3 +1,8 @@
+
+2764 = heart.
+
+### Generic Example
+
 ```php
 add_filter(
     'friends_unreact',
@@ -7,8 +12,6 @@ add_filter(
     }
 );
 ```
-
-2764 = heart.
 
 ## Parameters
 

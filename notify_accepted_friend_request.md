@@ -1,3 +1,5 @@
+### Generic Example
+
 ```php
 add_action(
     'notify_accepted_friend_request',
@@ -6,6 +8,7 @@ add_action(
     }
 );
 ```
+
 ## Parameters
 
 - `$friend_user`
