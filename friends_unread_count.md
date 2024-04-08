@@ -1,18 +1,18 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_unread_count',
-    function ( 0 ) {
+    function ( int $int ) {
         // Your code here
-        return 0;
+        return $int;
     }
 );
 ```
 
 ## Parameters
 
-- `0`
+- *`int`* `$int`
 
 ## Files
 

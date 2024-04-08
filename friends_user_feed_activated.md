@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(
@@ -11,7 +11,7 @@ add_action(
 
 ## Parameters
 
-- `$new_feed` Other examples: `$user_feed`, `$new_feed`, `$this`
+- `$new_feed` Other variable names: `$user_feed`, `$this`
 
 ## Files
 

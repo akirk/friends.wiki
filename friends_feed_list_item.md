@@ -1,11 +1,11 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(
     'friends_feed_list_item',
     function (
-        $feed,
-        $term_id
+        array $feed,
+        string $term_id
     ) {
         // Your code here
     },
@@ -16,8 +16,8 @@ add_action(
 
 ## Parameters
 
-- `$feed` Other examples: `$array`
-- `$term_id` Other examples: `'new'`
+- *`array`* `$feed` Other variable names: `$array`
+- *`string`* `$term_id` Other variable names: `$new`
 
 ## Files
 

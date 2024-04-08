@@ -48,7 +48,7 @@
 - [`friends_pre_check_url`](friends_pre_check_url)
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
 - [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
-- [`friends_react`](friends_react)
+- [`friends_react`](friends_react) 2764 = heart.
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_button_label`](friends_reblog_button_label)
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
@@ -63,7 +63,7 @@
 - [`friends_show_cached_posts`](friends_show_cached_posts)
 - [`friends_suggest_display_name`](friends_suggest_display_name)
 - [`friends_suggest_user_login`](friends_suggest_user_login)
-- [`friends_unreact`](friends_unreact)
+- [`friends_unreact`](friends_unreact) 2764 = heart.
 - [`friends_unread_count`](friends_unread_count)
 - [`friends_update_feed_details`](friends_update_feed_details)
 - [`friends_user_feed_activated`](friends_user_feed_activated)

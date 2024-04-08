@@ -4,7 +4,8 @@ Allows changing a reblog post before it gets posted.
 
 Additionally, the array contains the post_format which can also be changed.
 
-Example:
+### Example
+
 ```php
 add_filter( 'friends_reblog_pre_insert_post', function( $new_post ) {
     $new_post['post_type'] = 'custom_post_type';
@@ -13,12 +14,12 @@ add_filter( 'friends_reblog_pre_insert_post', function( $new_post ) {
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_reblog_pre_insert_post',
-    function ( $new_post ) {
+    function ( array $new_post ) {
         // Your code here
         return $new_post;
     }
@@ -27,7 +28,7 @@ add_filter(
 
 ## Parameters
 
-- `$new_post`
+- *`array`* `$new_post` A post array to be handed to wp_insert_post.
 
 ## Files
 

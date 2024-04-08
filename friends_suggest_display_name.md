@@ -1,14 +1,14 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_suggest_display_name',
     function (
-        User::get_display_name_for_url($url)|User::get_display_name_for_url($friend_url),
+        User::get_display_name_for_url($url),
         string $url
     ) {
         // Your code here
-        return User::get_display_name_for_url($url)|User::get_display_name_for_url($friend_url);
+        return User::get_display_name_for_url($url);
     },
     10,
     2
@@ -17,8 +17,8 @@ add_filter(
 
 ## Parameters
 
-- `User::get_display_name_for_url($url)|User::get_display_name_for_url($friend_url)`
-- *`string`* `$url` Other examples: `$friend_url`
+- `User::get_display_name_for_url($url)` Other variable names: `User::get_display_name_for_url($friend_url)`
+- *`string`* `$url` Other variable names: `$friend_url`
 
 ## Files
 

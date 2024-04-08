@@ -1,7 +1,7 @@
 
 This template contains the friend editor.
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(

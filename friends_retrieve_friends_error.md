@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(
@@ -18,7 +18,7 @@ add_action(
 ## Parameters
 
 - `$user_feed`
-- `$error` Other examples: `$items`
+- `$error` Other variable names: `$items`
 - `$friend_user`
 
 ## Files

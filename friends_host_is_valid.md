@@ -1,14 +1,14 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_host_is_valid',
     function (
-        Friends\null $null,
+        $ret,
         $host
     ) {
         // Your code here
-        return $null;
+        return $ret;
     },
     10,
     2
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- *`Friends\null`* `$null`
+- `$ret`
 - `$host`
 
 ## Files

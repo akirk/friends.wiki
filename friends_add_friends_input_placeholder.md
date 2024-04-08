@@ -1,18 +1,18 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_add_friends_input_placeholder',
-    function ( string $string ) {
+    function ( string $enter_url ) {
         // Your code here
-        return $string;
+        return $enter_url;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$string`
+- *`string`* `$enter_url`
 
 ## Files
 

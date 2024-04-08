@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -12,7 +12,7 @@ add_filter(
 
 ## Parameters
 
-- `$post` Other examples: `$message`
+- `$post` Other variable names: `$message`
 
 ## Files
 

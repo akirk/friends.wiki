@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -18,7 +18,7 @@ add_filter(
 ## Parameters
 
 - *`array`* `$array`
-- *`string`* `$url` Other examples: `$url`, `$attributedTo`
+- *`string`* `$url` Other variable names: `$attributedTo`
 
 ## Files
 

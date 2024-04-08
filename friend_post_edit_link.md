@@ -3,7 +3,8 @@ Allow overriding the link for editing friend posts.
 
 By default on the Frontend, a post cannot be edited because $new_link is false.
 
-Example:
+### Example
+
 
 ```php
 add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
@@ -14,7 +15,7 @@ add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
 }, 10, 2 );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(

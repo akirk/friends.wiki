@@ -1,17 +1,17 @@
 
 Reblogs a post
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_reblog',
     function (
-        Friends\null $null,
-        $post
+        int $reblog_post_id = null,
+        WP_Post $post
     ) {
         // Your code here
-        return $null;
+        return $reblog_post_id;
     },
     10,
     2
@@ -20,8 +20,8 @@ add_filter(
 
 ## Parameters
 
-- *`Friends\null`* `$null`
-- `$post` Other examples: `$post_id`
+- *`int|null`* `$reblog_post_id` The post ID of the reblogged post. Default null.
+- *`WP_Post`* `$post` The post object.
 
 ## Files
 

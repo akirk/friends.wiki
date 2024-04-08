@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -7,7 +7,7 @@ add_filter(
         $item,
         $user_feed,
         $friend_user,
-        Friends\null $null
+        $ret
     ) {
         // Your code here
         return $item;
@@ -22,7 +22,7 @@ add_filter(
 - `$item`
 - `$user_feed`
 - `$friend_user`
-- *`Friends\null`* `$null` Other examples: `$post_id`
+- `$ret` Other variable names: `$post_id`
 
 ## Files
 

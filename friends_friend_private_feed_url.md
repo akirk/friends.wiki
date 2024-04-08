@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- `$comments_url` Other examples: `$feed_url`
+- `$comments_url` Other variable names: `$feed_url`
 - `$friend_user`
 
 ## Files

@@ -1,11 +1,11 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_rewrite_incoming_url',
     function (
-        string $url,
-        string $url,
+        $url,
+        $url,
         $parsed_url
     ) {
         // Your code here
@@ -18,8 +18,8 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$url` Other examples: `'https://'.$friend_url`, `'https://'.ltrim($friend_url,'/')`
-- *`string`* `$url` Other examples: `$friend_url`, `$friend_url`
+- `$url` Other variable names: `'https://'.$friend_url`, `'https://'.ltrim($friend_url,'/')`
+- `$url` Other variable names: `$friend_url`
 - `$parsed_url`
 
 ## Files

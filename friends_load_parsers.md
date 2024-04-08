@@ -1,9 +1,9 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(
     'friends_load_parsers',
-    function ( $this->feed ) {
+    function ( $feed ) {
         // Your code here
     }
 );
@@ -11,7 +11,7 @@ add_action(
 
 ## Parameters
 
-- `$this->feed`
+- `$feed`
 
 ## Files
 

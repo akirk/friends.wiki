@@ -1,18 +1,18 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_pre_check_url',
-    function ( Friends\null $null ) {
+    function ( $ret ) {
         // Your code here
-        return $null;
+        return $ret;
     }
 );
 ```
 
 ## Parameters
 
-- *`Friends\null`* `$null`
+- `$ret`
 
 ## Files
 

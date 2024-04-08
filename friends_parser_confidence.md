@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -6,7 +6,7 @@ add_filter(
     function (
         $confidence,
         $slug,
-        $link_url,
+        string $link_url,
         $feed
     ) {
         // Your code here
@@ -21,7 +21,7 @@ add_filter(
 
 - `$confidence`
 - `$slug`
-- `$link_url` Other examples: `$url`
+- *`string`* `$link_url` Other variable names: `$url`
 - `$feed`
 
 ## Files

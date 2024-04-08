@@ -1,18 +1,18 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_reblog_button_label',
-    function ( string $string ) {
+    function ( string $reblog ) {
         // Your code here
-        return $string;
+        return $reblog;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$string`
+- *`string`* `$reblog`
 
 ## Files
 

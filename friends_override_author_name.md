@@ -2,7 +2,8 @@
 Allows overriding the authorname for a post.
 
 
-Example:
+### Example
+
 ```php
 add_filter( 'friends_override_author_name', function( $override_author_name, $author_name, $post_id ) {
     if ( ! $override_author_name ) { // Only override if not already overridden.
@@ -12,18 +13,18 @@ add_filter( 'friends_override_author_name', function( $override_author_name, $au
 }, 10, 3 );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_override_author_name',
     function (
-        string $string,
-        $author_name,
-        $post
+        string $override_author_name,
+        string $author_name,
+        int $post_id
     ) {
         // Your code here
-        return $string;
+        return $override_author_name;
     },
     10,
     3
@@ -32,9 +33,9 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$string`
-- `$author_name` Other examples: `$author`, `$author`
-- `$post` Other examples: `get_the_id()`, `$post`
+- *`string`* `$override_author_name` The author name to override with.
+- *`string`* `$author_name` The author name.
+- *`int`* `$post_id` The post ID.
 
 ## Files
 

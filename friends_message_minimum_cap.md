@@ -1,18 +1,18 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_message_minimum_cap',
-    function ( string $string ) {
+    function ( string $friend ) {
         // Your code here
-        return $string;
+        return $friend;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$string`
+- *`string`* `$friend`
 
 ## Files
 

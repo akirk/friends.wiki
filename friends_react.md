@@ -1,16 +1,19 @@
-### Generic Example
+
+2764 = heart.
+
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_react',
     function (
-        Friends\null $null,
+        $ret,
         $post_id,
-        $reaction,
+        string $reaction,
         $taxonomy_username
     ) {
         // Your code here
-        return $null;
+        return $ret;
     },
     10,
     4
@@ -19,9 +22,9 @@ add_filter(
 
 ## Parameters
 
-- *`Friends\null`* `$null`
+- `$ret`
 - `$post_id`
-- `$reaction` Other examples: `'2b50'`, `$reaction`
+- *`string`* `$reaction` Other variable names: `$2b50`
 - `$taxonomy_username`
 
 ## Files

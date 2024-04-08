@@ -1,14 +1,14 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'friends_unreblog',
     function (
-        Friends\null $null,
+        $ret,
         $post_id
     ) {
         // Your code here
-        return $null;
+        return $ret;
     },
     10,
     2
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- *`Friends\null`* `$null`
+- `$ret`
 - `$post_id`
 
 ## Files

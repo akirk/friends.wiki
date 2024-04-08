@@ -1,7 +1,7 @@
 
 Receive debug messages from the ActivityPub feed parser.
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(

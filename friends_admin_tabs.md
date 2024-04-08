@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -23,11 +23,8 @@ apply_filters(
 		array(
 			__( 'Welcome', 'friends' )       => 'friends',
 			__( 'Settings' )                 => 'friends-settings', // phpcs:ignore WordPress.WP.I18n.MissingArgDomain
-			__( 'Friendships', 'friends' )   => 'friends-wp-friendships',
-			__( 'Notifications', 'friends' ) => 'friends-notification-manager',
-			__( 'Import/Export', 'friends' ) => 'friends-import-export',
-		)
-	)
+			__( 'Friendships', 'friends' )   =>
+// ...
 ```
 
 
