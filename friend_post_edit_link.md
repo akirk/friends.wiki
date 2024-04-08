@@ -14,9 +14,35 @@ add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
 }, 10, 2 );
 ```
 
+### Generic Example
+
+```php
+add_filter(
+    'friend_post_edit_link',
+    function (
+        $new_link,
+        $link
+    ) {
+        // Your code here
+        return $new_link;
+    },
+    10,
+    2
+);
+```
+
+## Parameters
+
+- `$new_link`
+- `$link`
+
 ## Files
 
 - [includes/class-frontend.php:943](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L943)
+```php
+apply_filters( 'friend_post_edit_link', $new_link, $link )
+```
+
 
 
 [Hooks](Hooks)

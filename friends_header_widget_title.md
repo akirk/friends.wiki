@@ -3,20 +3,24 @@
 ```php
 add_filter(
     'friends_header_widget_title',
-    function ( $instance ) {
+    function ( $title ) {
         // Your code here
-        return $instance;
+        return $title;
     }
 );
 ```
 
 ## Parameters
 
-- `$instance`
+- `$title`
 
 ## Files
 
 - [widgets/class-widget-header.php:43](https://github.com/akirk/friends/blob/main/widgets/class-widget-header.php#L43)
+```php
+apply_filters( 'friends_header_widget_title', $instance['title'] )
+```
+
 
 
 [Hooks](Hooks)

@@ -3,20 +3,36 @@
 ```php
 add_filter(
     'friends_can_update_modified_feed_posts',
-    function ( $item ) {
+    function (
+        bool $true,
+        $item,
+        $user_feed,
+        $friend_user,
+        $post_id
+    ) {
         // Your code here
-        return $item;
-    }
+        return $true;
+    },
+    10,
+    5
 );
 ```
 
 ## Parameters
 
+- *`bool`* `$true`
 - `$item`
+- `$user_feed`
+- `$friend_user`
+- `$post_id`
 
 ## Files
 
 - [includes/class-feed.php:608](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L608)
+```php
+apply_filters( 'friends_can_update_modified_feed_posts', true, $item, $user_feed, $friend_user, $post_id )
+```
+
 
 
 [Hooks](Hooks)

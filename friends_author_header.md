@@ -3,19 +3,29 @@
 ```php
 add_action(
     'friends_author_header',
-    function ( $args ) {
+    function (
+        $friend_user,
+        $args
+    ) {
         // Your code here
-    }
+    },
+    10,
+    2
 );
 ```
 
 ## Parameters
 
+- `$friend_user`
 - `$args`
 
 ## Files
 
 - [templates/frontend/author-header.php:129](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L129)
+```php
+do_action( 'friends_author_header', $args['friend_user'], $args )
+```
+
 
 
 [Hooks](Hooks)

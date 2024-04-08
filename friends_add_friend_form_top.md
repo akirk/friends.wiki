@@ -16,6 +16,10 @@ add_action(
 ## Files
 
 - [templates/admin/add-friend.php:22](https://github.com/akirk/friends/blob/main/templates/admin/add-friend.php#L22)
+```php
+do_action( 'friends_add_friend_form_top', $args )
+```
+
 
 
 [Hooks](Hooks)

@@ -22,6 +22,10 @@ add_action(
 ## Files
 
 - [includes/class-admin.php:2696](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2696)
+```php
+do_action( 'friends_own_site_menu_top', $wp_menu, $my_url )
+```
+
 
 
 [Hooks](Hooks)

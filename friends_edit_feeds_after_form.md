@@ -3,7 +3,7 @@
 ```php
 add_action(
     'friends_edit_feeds_after_form',
-    function ( $args ) {
+    function ( $friend ) {
         // Your code here
     }
 );
@@ -11,11 +11,15 @@ add_action(
 
 ## Parameters
 
-- `$args`
+- `$friend`
 
 ## Files
 
 - [templates/admin/edit-feeds.php:307](https://github.com/akirk/friends/blob/main/templates/admin/edit-feeds.php#L307)
+```php
+do_action( 'friends_edit_feeds_after_form', $args['friend'] )
+```
+
 
 
 [Hooks](Hooks)

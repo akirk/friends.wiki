@@ -3,20 +3,38 @@
 ```php
 add_filter(
     'friends_send_mail',
-    function ( $to ) {
+    function (
+        bool $true,
+        $to,
+        $subject,
+        $message,
+        $headers,
+        $attachments
+    ) {
         // Your code here
-        return $to;
-    }
+        return $true;
+    },
+    10,
+    6
 );
 ```
 
 ## Parameters
 
+- *`bool`* `$true`
 - `$to`
+- `$subject`
+- `$message`
+- `$headers`
+- `$attachments`
 
 ## Files
 
 - [includes/class-notifications.php:357](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L357)
+```php
+apply_filters( 'friends_send_mail', true, $to, $subject, $message, $headers, $attachments )
+```
+
 
 
 [Hooks](Hooks)

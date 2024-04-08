@@ -16,6 +16,10 @@ add_action(
 ## Files
 
 - [templates/frontend/main-feed-header.php:117](https://github.com/akirk/friends/blob/main/templates/frontend/main-feed-header.php#L117)
+```php
+do_action( 'friends_main_feed_header', $args )
+```
+
 
 
 [Hooks](Hooks)

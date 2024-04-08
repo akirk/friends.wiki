@@ -1,8 +1,20 @@
 ## Files
 
 - [templates/admin/settings.php:260](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L260)
+```php
+do_action( 'friends_settings_form_bottom' )
+```
+
 - [templates/admin/import-export.php:55](https://github.com/akirk/friends/blob/main/templates/admin/import-export.php#L55)
+```php
+do_action( 'friends_settings_form_bottom' )
+```
+
 - [templates/admin/settings-wp-friendships.php:160](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L160)
+```php
+do_action( 'friends_settings_form_bottom' )
+```
+
 
 
 [Hooks](Hooks)

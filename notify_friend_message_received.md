@@ -5,12 +5,13 @@ add_action(
     'notify_friend_message_received',
     function (
         $friend_user,
-        $message
+        $message,
+        $subject
     ) {
         // Your code here
     },
     10,
-    2
+    3
 );
 ```
 
@@ -18,10 +19,15 @@ add_action(
 
 - `$friend_user`
 - `$message`
+- `$subject`
 
 ## Files
 
 - [includes/class-messages.php:174](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L174)
+```php
+do_action( 'notify_friend_message_received', $friend_user, $message, $subject )
+```
+
 
 
 [Hooks](Hooks)

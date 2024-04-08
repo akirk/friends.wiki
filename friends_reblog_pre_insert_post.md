@@ -18,7 +18,7 @@ add_filter( 'friends_reblog_pre_insert_post', function( $new_post ) {
 ```php
 add_filter(
     'friends_reblog_pre_insert_post',
-    function ( array $new_post ) {
+    function ( $new_post ) {
         // Your code here
         return $new_post;
     }
@@ -27,11 +27,15 @@ add_filter(
 
 ## Parameters
 
-- *`array`* `$new_post` A post array to be handed to wp_insert_post.
+- `$new_post`
 
 ## Files
 
 - [includes/class-frontend.php:410](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L410)
+```php
+apply_filters( 'friends_reblog_pre_insert_post', $new_post )
+```
+
 
 
 [Hooks](Hooks)

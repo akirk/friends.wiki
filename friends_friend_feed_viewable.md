@@ -1,6 +1,32 @@
+### Generic Example
+
+```php
+add_filter(
+    'friends_friend_feed_viewable',
+    function (
+        bool $false,
+        isset($pagename_parts[0])?$pagename_parts[0]:false
+    ) {
+        // Your code here
+        return $false;
+    },
+    10,
+    2
+);
+```
+
+## Parameters
+
+- *`bool`* `$false`
+- `isset($pagename_parts[0])?$pagename_parts[0]:false`
+
 ## Files
 
 - [includes/class-frontend.php:1151](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1151)
+```php
+apply_filters( 'friends_friend_feed_viewable', false, isset( $pagename_parts[0] ) ? $pagename_parts[0] : false )
+```
+
 
 
 [Hooks](Hooks)

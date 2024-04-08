@@ -5,13 +5,14 @@ add_filter(
     'notify_user_about_friend_request',
     function (
         $notify_user,
-        $user
+        $user,
+        $friend_user
     ) {
         // Your code here
         return $notify_user;
     },
     10,
-    2
+    3
 );
 ```
 
@@ -19,10 +20,15 @@ add_filter(
 
 - `$notify_user`
 - `$user`
+- `$friend_user`
 
 ## Files
 
 - [includes/class-notifications.php:201](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L201)
+```php
+apply_filters( 'notify_user_about_friend_request', $notify_user, $user, $friend_user )
+```
+
 
 
 [Hooks](Hooks)

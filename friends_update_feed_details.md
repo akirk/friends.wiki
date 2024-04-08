@@ -4,11 +4,11 @@
 add_filter(
     'friends_update_feed_details',
     function (
-        $available_feeds,
-        $link_url
+        $available_feeds[$link_url],
+        $slug
     ) {
         // Your code here
-        return $available_feeds;
+        return $available_feeds[$link_url];
     },
     10,
     2
@@ -17,12 +17,16 @@ add_filter(
 
 ## Parameters
 
-- `$available_feeds`
-- `$link_url`
+- `$available_feeds[$link_url]`
+- `$slug`
 
 ## Files
 
 - [includes/class-feed.php:913](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L913)
+```php
+apply_filters( 'friends_update_feed_details', $available_feeds[ $link_url ], $slug )
+```
+
 
 
 [Hooks](Hooks)

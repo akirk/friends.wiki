@@ -7,11 +7,11 @@ Reblogs a post
 add_filter(
     'friends_reblog',
     function (
-        int $reblog_post_id = null,
-        WP_Post $post
+        Friends\null $null,
+        $post
     ) {
         // Your code here
-        return $reblog_post_id;
+        return $null;
     },
     10,
     2
@@ -20,13 +20,21 @@ add_filter(
 
 ## Parameters
 
-- *`int|null`* `$reblog_post_id` The post ID of the reblogged post. Default null.
-- *`WP_Post`* `$post` The post object.
+- *`Friends\null`* `$null`
+- `$post` Other examples: `$post_id`
 
 ## Files
 
 - [includes/class-frontend.php:326](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L326)
+```php
+apply_filters( 'friends_reblog', null, $post )
+```
+
 - [feed-parsers/class-feed-parser-activitypub.php:1801](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1801)
+```php
+apply_filters( 'friends_reblog', null, $post_id )
+```
+
 
 
 [Hooks](Hooks)

@@ -17,6 +17,10 @@ add_filter(
 ## Files
 
 - [includes/class-admin.php:2007](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2007)
+```php
+apply_filters( 'friends_add_friend_postdata', $_POST )
+```
+
 
 
 [Hooks](Hooks)

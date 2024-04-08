@@ -18,12 +18,12 @@ add_filter( 'friends_override_author_name', function( $override_author_name, $au
 add_filter(
     'friends_override_author_name',
     function (
-        string $override_author_name,
-        string $author_name,
-        int $post_id
+        string $string,
+        $author_name,
+        $post
     ) {
         // Your code here
-        return $override_author_name;
+        return $string;
     },
     10,
     3
@@ -32,16 +32,32 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$override_author_name` The author name to override with.
-- *`string`* `$author_name` The author name.
-- *`int`* `$post_id` The post ID.
+- *`string`* `$string`
+- `$author_name` Other examples: `$author`, `$author`
+- `$post` Other examples: `get_the_id()`, `$post`
 
 ## Files
 
 - [templates/frontend/parts/header-status.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L30)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
+```
+
 - [templates/frontend/parts/header.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L30)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
+```
+
 - [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
+```php
+apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
+```
+
 - [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
+```php
+apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
+```
+
 
 
 [Hooks](Hooks)

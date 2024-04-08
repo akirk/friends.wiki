@@ -5,7 +5,7 @@ add_filter(
     'friends_available_feeds',
     function (
         $available_feeds,
-        $url
+        string $url
     ) {
         // Your code here
         return $available_feeds;
@@ -18,11 +18,15 @@ add_filter(
 ## Parameters
 
 - `$available_feeds`
-- `$url`
+- *`string`* `$url`
 
 ## Files
 
 - [includes/class-feed.php:1006](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1006)
+```php
+apply_filters( 'friends_available_feeds', $available_feeds, $url )
+```
+
 
 
 [Hooks](Hooks)

@@ -5,13 +5,14 @@ add_filter(
     'friends_early_modify_feed_item',
     function (
         $item,
-        $user_feed
+        $user_feed,
+        $friend_user
     ) {
         // Your code here
         return $item;
     },
     10,
-    2
+    3
 );
 ```
 
@@ -19,10 +20,15 @@ add_filter(
 
 - `$item`
 - `$user_feed`
+- `$friend_user`
 
 ## Files
 
 - [includes/class-feed.php:545](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L545)
+```php
+apply_filters( 'friends_early_modify_feed_item', $item, $user_feed, $friend_user )
+```
+
 
 
 [Hooks](Hooks)

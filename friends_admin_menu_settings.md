@@ -16,6 +16,10 @@ add_action(
 ## Files
 
 - [includes/class-admin.php:139](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L139)
+```php
+do_action( 'friends_admin_menu_settings', $page_type )
+```
+
 
 
 [Hooks](Hooks)
