@@ -4,7 +4,7 @@ Allows changing a reblog post before it gets posted.
 
 Additionally, the array contains the post_format which can also be changed.
 
-### Example
+## Example
 
 ```php
 add_filter( 'friends_reblog_pre_insert_post', function( $new_post ) {

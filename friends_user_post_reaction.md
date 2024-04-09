@@ -1,4 +1,4 @@
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_action(
@@ -7,7 +7,7 @@ add_action(
         $post_id,
         self::validate_emoji($reaction),
         $reaction,
-        $terms[0]
+        $terms
     ) {
         // Your code here
     },
@@ -21,7 +21,7 @@ add_action(
 - `$post_id`
 - `self::validate_emoji($reaction)`
 - `$reaction`
-- `$terms[0]`
+- `$terms`
 
 ## Files
 

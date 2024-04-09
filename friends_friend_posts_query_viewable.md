@@ -1,11 +1,11 @@
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_filter(
     'friends_friend_posts_query_viewable',
     function (
         bool $false,
-        isset($pagename_parts[0])?$pagename_parts[0]:false
+        $pagename_parts
     ) {
         // Your code here
         return $false;
@@ -18,7 +18,7 @@ add_filter(
 ## Parameters
 
 - *`bool`* `$false`
-- `isset($pagename_parts[0])?$pagename_parts[0]:false`
+- `$pagename_parts`
 
 ## Files
 

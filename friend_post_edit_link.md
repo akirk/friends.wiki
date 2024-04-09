@@ -3,7 +3,7 @@ Allow overriding the link for editing friend posts.
 
 By default on the Frontend, a post cannot be edited because $new_link is false.
 
-### Example
+## Example
 
 
 ```php
