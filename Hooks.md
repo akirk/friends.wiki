@@ -1,122 +1,218 @@
 
-## feed-parsers
+## add-friend.php
 
-- [`feed_item_allow_set_metadata`](feed_item_allow_set_metadata)
-- [`friends_activitypub_log`](friends_activitypub_log) Receive debug messages from the ActivityPub feed parser.
-- [`friends_external_mentions_username`](friends_external_mentions_username)
-- [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
-- [`friends_unreblog`](friends_unreblog)
+- [`friends_add_friend_form_top`](friends_add_friend_form_top)
 
-## includes
+## author-header.php
 
-- [`friend_post_edit_link`](friend_post_edit_link) Allow overriding the link for editing friend posts.
-- [`friend_user_role_name`](friend_user_role_name)
-- [`friends_activitypub_announce_any_url`](friends_activitypub_announce_any_url)
+- [`friends_author_header`](friends_author_header)
+
+## class-access-control.php
+
+- [`notify_new_friend_request`](notify_new_friend_request)
+
+## class-admin.php
+
 - [`friends_add_friend_postdata`](friends_add_friend_postdata)
 - [`friends_add_friends_input_placeholder`](friends_add_friends_input_placeholder)
 - [`friends_admin_menu_settings`](friends_admin_menu_settings)
 - [`friends_admin_settings_slugs`](friends_admin_settings_slugs)
-- [`friends_after_create_friend_user`](friends_after_create_friend_user)
-- [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
-- [`friends_available_feeds`](friends_available_feeds)
-- [`friends_can_update_modified_feed_posts`](friends_can_update_modified_feed_posts)
 - [`friends_current_site_menu_top`](friends_current_site_menu_top)
-- [`friends_deactivate_plugin_cache`](friends_deactivate_plugin_cache)
 - [`friends_debug_enqueue`](friends_debug_enqueue)
-- [`friends_early_modify_feed_item`](friends_early_modify_feed_item)
 - [`friends_edit_feeds_after_form_submit`](friends_edit_feeds_after_form_submit)
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
-- [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
-- [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
-- [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
-- [`friends_frontend_post_types`](friends_frontend_post_types)
-- [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
-- [`friends_host_is_valid`](friends_host_is_valid)
-- [`friends_http_timeout`](friends_http_timeout)
-- [`friends_keyword_search_fields`](friends_keyword_search_fields)
-- [`friends_load_parsers`](friends_load_parsers)
-- [`friends_loaded`](friends_loaded)
-- [`friends_message_minimum_cap`](friends_message_minimum_cap)
-- [`friends_message_read`](friends_message_read)
-- [`friends_modify_feed_item`](friends_modify_feed_item)
 - [`friends_notification_manager_after_form_submit`](friends_notification_manager_after_form_submit)
-- [`friends_offline_mode`](friends_offline_mode)
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
-- [`friends_parser_confidence`](friends_parser_confidence)
-- [`friends_plugin_roles`](friends_plugin_roles)
-- [`friends_pre_check_url`](friends_pre_check_url)
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
 - [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
-- [`friends_react`](friends_react) 2764 = heart.
-- [`friends_reblog`](friends_reblog) Reblogs a post
-- [`friends_reblog_button_label`](friends_reblog_button_label)
-- [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
-- [`friends_remote_post_ids`](friends_remote_post_ids)
-- [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
-- [`friends_retrieved_new_posts`](friends_retrieved_new_posts)
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
-- [`friends_search_autocomplete`](friends_search_autocomplete)
-- [`friends_send_mail`](friends_send_mail)
-- [`friends_send_mail_subject`](friends_send_mail_subject)
-- [`friends_share_salt`](friends_share_salt)
-- [`friends_show_cached_posts`](friends_show_cached_posts)
 - [`friends_suggest_display_name`](friends_suggest_display_name)
 - [`friends_suggest_user_login`](friends_suggest_user_login)
-- [`friends_unreact`](friends_unreact) 2764 = heart.
 - [`friends_unread_count`](friends_unread_count)
-- [`friends_update_feed_details`](friends_update_feed_details)
 - [`friends_user_feed_activated`](friends_user_feed_activated)
 - [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
-- [`friends_user_post_reaction`](friends_user_post_reaction)
-- [`friends_user_post_undo_reaction`](friends_user_post_undo_reaction)
+
+## class-feed-item.php
+
+- [`feed_item_allow_set_metadata`](feed_item_allow_set_metadata)
+
+## class-feed-parser-activitypub.php
+
+- [`friends_activitypub_log`](friends_activitypub_log) Receive debug messages from the ActivityPub feed parser.
+- [`friends_create_and_follow`](friends_create_and_follow)
+- [`friends_external_username`](friends_external_username)
+- [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
+- [`mastodon_api_account`](mastodon_api_account)
+- [`mastodon_api_status_context`](mastodon_api_status_context)
+
+## class-feed.php
+
+- [`friends_available_feeds`](friends_available_feeds)
+- [`friends_can_update_modified_feed_posts`](friends_can_update_modified_feed_posts)
+- [`friends_early_modify_feed_item`](friends_early_modify_feed_item)
+- [`friends_frontend_post_types`](friends_frontend_post_types)
+- [`friends_http_timeout`](friends_http_timeout)
+- [`friends_keyword_search_fields`](friends_keyword_search_fields)
+- [`friends_modify_feed_item`](friends_modify_feed_item)
+- [`friends_parser_confidence`](friends_parser_confidence)
+- [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
+- [`friends_retrieved_new_posts`](friends_retrieved_new_posts)
+- [`friends_update_feed_details`](friends_update_feed_details)
 - [`notify_about_new_friend_post`](notify_about_new_friend_post)
-- [`notify_accepted_friend_request`](notify_accepted_friend_request)
-- [`notify_friend_message_received`](notify_friend_message_received)
 - [`notify_keyword_match_post`](notify_keyword_match_post)
 - [`notify_new_friend_post`](notify_new_friend_post)
-- [`notify_new_friend_request`](notify_new_friend_request)
+
+## class-friends.php
+
+- [`friends_host_is_valid`](friends_host_is_valid)
+- [`friends_load_parsers`](friends_load_parsers)
+- [`friends_loaded`](friends_loaded)
+- [`friends_plugin_roles`](friends_plugin_roles)
+- [`friends_pre_check_url`](friends_pre_check_url)
+
+## class-frontend.php
+
+- [`friend_post_edit_link`](friend_post_edit_link) Allow overriding the link for editing friend posts.
+- [`friends_comments_content`](friends_comments_content)
+- [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
+- [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
+- [`friends_get_comments`](friends_get_comments)
+- [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
+- [`friends_reblog`](friends_reblog) Reblogs a post
+- [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
+- [`friends_search_autocomplete`](friends_search_autocomplete)
+- [`friends_share_salt`](friends_share_salt)
+
+## class-messages.php
+
+- [`friends_message_minimum_cap`](friends_message_minimum_cap)
+- [`friends_message_read`](friends_message_read)
+- [`friends_show_cached_posts`](friends_show_cached_posts)
+- [`notify_friend_message_received`](notify_friend_message_received)
+
+## class-notifications.php
+
+- [`friends_send_mail`](friends_send_mail)
+- [`friends_send_mail_subject`](friends_send_mail_subject)
 - [`notify_user_about_accepted_friend_request`](notify_user_about_accepted_friend_request)
 - [`notify_user_about_friend_message`](notify_user_about_friend_message)
 - [`notify_user_about_friend_post`](notify_user_about_friend_post)
 - [`notify_user_about_friend_request`](notify_user_about_friend_request)
 - [`notify_user_about_keyword_post`](notify_user_about_keyword_post)
 
-## templates
+## class-plugin-installer.php
+
+- [`friends_deactivate_plugin_cache`](friends_deactivate_plugin_cache)
+- [`friends_offline_mode`](friends_offline_mode)
+
+## class-reactions.php
+
+- [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
+- [`friends_react`](friends_react) 2764 = heart.
+- [`friends_unreact`](friends_unreact) 2764 = heart.
+- [`friends_user_post_reaction`](friends_user_post_reaction)
+- [`friends_user_post_undo_reaction`](friends_user_post_undo_reaction)
+
+## class-rest.php
+
+- [`notify_accepted_friend_request`](notify_accepted_friend_request)
+
+## class-user-feed.php
+
+- [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
+- [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
+
+## class-user.php
+
+- [`friend_user_role_name`](friend_user_role_name)
+- [`friends_after_create_friend_user`](friends_after_create_friend_user)
+- [`friends_remote_post_ids`](friends_remote_post_ids)
+
+## class-widget-friends-list.php
+
+- [`friends_widget_friend_list_after`](friends_widget_friend_list_after)
+
+## class-widget-header.php
+
+- [`friends_header_widget_title`](friends_header_widget_title)
+
+## class-widget-recent-friends-list.php
+
+- [`friends_widget_lastest_friend_list_after`](friends_widget_lastest_friend_list_after)
+
+## class-widget-starred-friends-list.php
+
+- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
+
+## edit-feeds.php
+
+- [`friends_edit_feeds_after_form`](friends_edit_feeds_after_form)
+- [`friends_edit_feeds_table_end`](friends_edit_feeds_table_end)
+- [`friends_feed_list_item`](friends_feed_list_item)
+
+## edit-friend.php
+
+- [`friends_edit_friend_after_avatar`](friends_edit_friend_after_avatar)
+- [`friends_edit_friend_after_form`](friends_edit_friend_after_form)
+- [`friends_edit_friend_table_end`](friends_edit_friend_table_end)
+- [`friends_potential_avatars`](friends_potential_avatars) This template contains the friend editor.
+
+## edit-notifications.php
+
+- [`friends_edit_friend_notifications_table_end`](friends_edit_friend_notifications_table_end)
+
+## embed-content.php
 
 - [`embed_content`](embed_content) Prints additional content after the embed excerpt.
 - [`embed_content_meta`](embed_content_meta) Prints additional meta content in the embed template.
-- [`embed_head`](embed_head) Prints scripts or data in the embed template head tag.
-- [`friends_add_friend_form_top`](friends_add_friend_form_top)
-- [`friends_admin_tabs`](friends_admin_tabs)
-- [`friends_after_header`](friends_after_header)
-- [`friends_author_header`](friends_author_header)
-- [`friends_edit_feeds_after_form`](friends_edit_feeds_after_form)
-- [`friends_edit_feeds_table_end`](friends_edit_feeds_table_end)
-- [`friends_edit_friend_after_avatar`](friends_edit_friend_after_avatar)
-- [`friends_edit_friend_after_form`](friends_edit_friend_after_form)
-- [`friends_edit_friend_notifications_table_end`](friends_edit_friend_notifications_table_end)
-- [`friends_edit_friend_table_end`](friends_edit_friend_table_end)
-- [`friends_entry_dropdown_menu`](friends_entry_dropdown_menu)
-- [`friends_feed_list_item`](friends_feed_list_item)
-- [`friends_main_feed_header`](friends_main_feed_header)
-- [`friends_message_form`](friends_message_form)
-- [`friends_notification_manager_header`](friends_notification_manager_header)
-- [`friends_notification_manager_row`](friends_notification_manager_row)
-- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post.
+
+## footer.php
+
 - [`friends_post_footer_first`](friends_post_footer_first)
 - [`friends_post_footer_last`](friends_post_footer_last)
-- [`friends_post_status_form`](friends_post_status_form)
-- [`friends_potential_avatars`](friends_potential_avatars) This template contains the friend editor.
+
+## header-embed.php
+
+- [`embed_head`](embed_head) Prints scripts or data in the embed template head tag.
+
+## header-menu.php
+
+- [`friends_entry_dropdown_menu`](friends_entry_dropdown_menu)
+- [`friends_show_author_edit`](friends_show_author_edit)
+
+## header-status.php
+
+- [`friends_author_avatar_url`](friends_author_avatar_url) Allows modifying the avatar for a post.
+- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post. The original author will still be displayed.
+
+## header.php
+
+- [`friends_after_header`](friends_after_header)
+
+## main-feed-header.php
+
+- [`friends_main_feed_header`](friends_main_feed_header)
+
+## message-form.php
+
+- [`friends_message_form`](friends_message_form)
+
+## new-friend-post.php
+
 - [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
+
+## notification-manager.php
+
+- [`friends_notification_manager_header`](friends_notification_manager_header)
+- [`friends_notification_manager_row`](friends_notification_manager_row)
+
+## settings-header.php
+
+- [`friends_admin_tabs`](friends_admin_tabs)
+
+## settings.php
+
 - [`friends_settings_after_form`](friends_settings_after_form)
 - [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.
 - [`friends_settings_form_bottom`](friends_settings_form_bottom)
-- [`friends_show_author_edit`](friends_show_author_edit)
-
-## widgets
-
-- [`friends_header_widget_title`](friends_header_widget_title)
-- [`friends_widget_friend_list_after`](friends_widget_friend_list_after)
-- [`friends_widget_lastest_friend_list_after`](friends_widget_lastest_friend_list_after)
-- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)

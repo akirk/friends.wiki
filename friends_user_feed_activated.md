@@ -35,7 +35,7 @@ do_action( 'friends_user_feed_activated', $user_feed )
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-user-feed.php:517](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L517)
+- [includes/class-user-feed.php:523](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L523)
 ```php
 do_action( 'friends_user_feed_activated', $this )
 ```

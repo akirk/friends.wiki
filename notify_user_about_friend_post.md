@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:106](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L106)
+- [includes/class-notifications.php:110](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L110)
 ```php
 apply_filters( 'notify_user_about_friend_post', $notify_user, $user, $post, $author )
 ```

@@ -4,11 +4,11 @@
 add_filter(
     'friends_friend_private_feed_url',
     function (
-        $comments_url,
+        $feed_url,
         $friend_user
     ) {
         // Your code here
-        return $comments_url;
+        return $feed_url;
     },
     10,
     2
@@ -17,19 +17,19 @@ add_filter(
 
 ## Parameters
 
-- `$comments_url` Other variable names: `$feed_url`
+- `$feed_url` Other variable names: `$comments_url`
 - `$friend_user`
 
 ## Files
 
-- [includes/class-frontend.php:690](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L690)
-```php
-apply_filters( 'friends_friend_private_feed_url', $comments_url, $friend_user )
-```
-
 - [includes/class-user-feed.php:95](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L95)
 ```php
 apply_filters( 'friends_friend_private_feed_url', $feed_url, $friend_user )
+```
+
+- [feed-parsers/class-feed-parser-simplepie.php:353](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L353)
+```php
+apply_filters( 'friends_friend_private_feed_url', $comments_url, $friend_user )
 ```
 
 

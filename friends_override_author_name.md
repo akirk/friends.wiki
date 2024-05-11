@@ -1,5 +1,5 @@
 
-Allows overriding the authorname for a post.
+Allows overriding the authorname for a post. The original author will still be displayed.
 
 
 ## Example

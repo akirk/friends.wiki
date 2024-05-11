@@ -26,27 +26,27 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-admin.php:2548](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2548)
+- [includes/class-admin.php:2549](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2549)
 ```php
 apply_filters( 'friends_frontend_post_types', array( 'post' ) )
 ```
 
-- [includes/class-frontend.php:772](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L772)
+- [includes/class-frontend.php:738](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L738)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:921](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L921)
+- [includes/class-frontend.php:887](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L887)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:956](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L956)
+- [includes/class-frontend.php:922](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L922)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1252](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1252)
+- [includes/class-frontend.php:1218](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1218)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -76,12 +76,12 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:788](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L788)
+- [includes/class-friends.php:825](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L825)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:874](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L874)
+- [includes/class-friends.php:911](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L911)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -96,52 +96,52 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:191](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L191)
+- [includes/class-subscription.php:195](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L195)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:240](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L240)
+- [includes/class-subscription.php:244](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L244)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:257](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L257)
+- [includes/class-subscription.php:261](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L261)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:354](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L354)
+- [includes/class-subscription.php:358](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L358)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:441](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L441)
+- [includes/class-subscription.php:445](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L445)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:473](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L473)
+- [includes/class-subscription.php:477](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L477)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header-status.php:33](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L33)
+- [templates/frontend/parts/header-status.php:49](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L49)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header-status.php:45](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L45)
+- [templates/frontend/parts/header-status.php:61](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L61)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header.php:33](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L33)
+- [templates/frontend/parts/header.php:49](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L49)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header.php:45](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L45)
+- [templates/frontend/parts/header.php:61](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L61)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -152,11 +152,6 @@ apply_filters( 'friends_frontend_post_types', array() )
 ```
 
 - [templates/frontend/parts/reactions.php:21](https://github.com/akirk/friends/blob/main/templates/frontend/parts/reactions.php#L21)
-```php
-apply_filters( 'friends_frontend_post_types', array() )
-```
-
-- [templates/frontend/parts/footer-status.php:10](https://github.com/akirk/friends/blob/main/templates/frontend/parts/footer-status.php#L10)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

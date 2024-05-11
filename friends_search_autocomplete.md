@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:625](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L625)
+- [includes/class-frontend.php:614](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L614)
 ```php
 apply_filters( 'friends_search_autocomplete', $results, $q )
 ```
