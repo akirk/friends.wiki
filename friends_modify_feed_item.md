@@ -26,17 +26,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:174](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L174)
+- [includes/class-feed.php:198](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L198)
 ```php
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, null )
 ```
 
-- [includes/class-feed.php:569](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L569)
+- [includes/class-feed.php:601](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L601)
 ```php
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, $post_id )
 ```
 
-- [feed-parsers/class-feed-parser-simplepie.php:368](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L368)
+- [feed-parsers/class-feed-parser-simplepie.php:391](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L391)
 ```php
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, null )
 ```

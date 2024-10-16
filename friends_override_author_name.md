@@ -31,6 +31,11 @@ apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 ```
 
+- [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
+```
+
 - [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
 ```php
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )

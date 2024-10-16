@@ -3,22 +3,28 @@
 ```php
 add_filter(
     'friends_pre_check_url',
-    function ( $ret ) {
+    function (
+        $ret,
+        string $url
+    ) {
         // Your code here
         return $ret;
-    }
+    },
+    10,
+    2
 );
 ```
 
 ## Parameters
 
 - `$ret`
+- *`string`* `$url`
 
 ## Files
 
-- [includes/class-friends.php:1258](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1258)
+- [includes/class-friends.php:1286](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1286)
 ```php
-apply_filters( 'friends_pre_check_url', null )
+apply_filters( 'friends_pre_check_url', null, $url )
 ```
 
 

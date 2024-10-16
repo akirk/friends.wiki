@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:303](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L303)
+- [integrations/class-enable-mastodon-apps.php:24](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L24)
 ```php
 apply_filters( 'friends_create_and_follow', null, $user_id )
 ```

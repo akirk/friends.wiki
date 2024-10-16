@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-plugin-installer.php:118](https://github.com/akirk/friends/blob/main/includes/class-plugin-installer.php#L118)
+- [includes/class-plugin-installer.php:119](https://github.com/akirk/friends/blob/main/includes/class-plugin-installer.php#L119)
 ```php
 apply_filters( 'friends_offline_mode', false )
 ```

@@ -1,3 +1,12 @@
+
+$result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
+			$result .= '<span class="ab-icon dashicons dashicons-businessperson"><span class="ab-icon dashicons dashicons-plus"></span></span>';
+			$result .= 'Add friend';
+			$result .= ' <small>';
+			$result .= esc_html( $q );
+			$result .= '</small></a>';
+			$results[] = $result;
+
 ## Auto-generated Example
 
 ```php
@@ -22,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:614](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L614)
+- [includes/class-frontend.php:656](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L656)
 ```php
 apply_filters( 'friends_search_autocomplete', $results, $q )
 ```

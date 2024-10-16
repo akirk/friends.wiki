@@ -5,7 +5,7 @@
 do_action( 'friends_settings_form_bottom' )
 ```
 
-- [templates/admin/import-export.php:55](https://github.com/akirk/friends/blob/main/templates/admin/import-export.php#L55)
+- [templates/admin/import-export.php:67](https://github.com/akirk/friends/blob/main/templates/admin/import-export.php#L67)
 ```php
 do_action( 'friends_settings_form_bottom' )
 ```

@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:680](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L680)
+- [includes/class-frontend.php:722](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L722)
 ```php
 apply_filters( 'friends_no_comments_feed_available', __( 'We tried to load comments remotely but there were no comments.', 'friends' ), $post_id, $friend_user, $user_feed )
 ```

@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:304](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L304)
+- [includes/class-notifications.php:329](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L329)
 ```php
 apply_filters( 'notify_user_about_friend_message', true, $user, $friend_user )
 ```

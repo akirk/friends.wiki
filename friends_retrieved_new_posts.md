@@ -25,7 +25,7 @@ add_action(
 
 ## Files
 
-- [includes/class-feed.php:691](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L691)
+- [includes/class-feed.php:723](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L723)
 ```php
 do_action( 'friends_retrieved_new_posts', $user_feed, $new_posts, $modified_posts, $friend_user )
 ```

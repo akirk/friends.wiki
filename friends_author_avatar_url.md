@@ -23,9 +23,9 @@ add_filter( 'friends_author_avatar_url', function( $avatar, $friend_user, $post_
 apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, get_the_id() )
 ```
 
-- [templates/frontend/parts/header.php:46](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L46)
+- [templates/admin/dashboard-widget.php:20](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L20)
 ```php
-apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, get_the_id() )
+apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, $_post->ID )
 ```
 
 

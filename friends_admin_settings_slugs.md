@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:133](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L133)
+- [includes/class-admin.php:136](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L136)
 ```php
 apply_filters( 'friends_admin_settings_slugs', array( 'friends-settings', 'friends-notification-manager', 'friends-wp-friendships', 'friends-import-export' ) )
 ```

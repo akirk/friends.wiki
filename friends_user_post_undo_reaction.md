@@ -25,7 +25,7 @@ add_action(
 
 ## Files
 
-- [includes/class-reactions.php:327](https://github.com/akirk/friends/blob/main/includes/class-reactions.php#L327)
+- [includes/class-reactions.php:328](https://github.com/akirk/friends/blob/main/includes/class-reactions.php#L328)
 ```php
 do_action( 'friends_user_post_undo_reaction', $post_id, self::validate_emoji( $reaction ), $reaction, $term )
 ```

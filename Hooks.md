@@ -33,6 +33,10 @@
 - [`friends_user_feed_activated`](friends_user_feed_activated)
 - [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
 
+## class-enable-mastodon-apps.php
+
+- [`friends_create_and_follow`](friends_create_and_follow)
+
 ## class-feed-item.php
 
 - [`feed_item_allow_set_metadata`](feed_item_allow_set_metadata)
@@ -40,11 +44,12 @@
 ## class-feed-parser-activitypub.php
 
 - [`friends_activitypub_log`](friends_activitypub_log) Receive debug messages from the ActivityPub feed parser.
-- [`friends_create_and_follow`](friends_create_and_follow)
+- [`friends_cache_url_post_id`](friends_cache_url_post_id)
 - [`friends_external_username`](friends_external_username)
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
 - [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_status_context`](mastodon_api_status_context)
+- [`pre_friends_webfinger_resolve`](pre_friends_webfinger_resolve)
 
 ## class-feed.php
 
@@ -55,12 +60,12 @@
 - [`friends_http_timeout`](friends_http_timeout)
 - [`friends_keyword_search_fields`](friends_keyword_search_fields)
 - [`friends_modify_feed_item`](friends_modify_feed_item)
+- [`friends_notify_keyword_match_post`](friends_notify_keyword_match_post)
 - [`friends_parser_confidence`](friends_parser_confidence)
 - [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
 - [`friends_retrieved_new_posts`](friends_retrieved_new_posts)
 - [`friends_update_feed_details`](friends_update_feed_details)
 - [`notify_about_new_friend_post`](notify_about_new_friend_post)
-- [`notify_keyword_match_post`](notify_keyword_match_post)
 - [`notify_new_friend_post`](notify_new_friend_post)
 
 ## class-friends.php
@@ -81,7 +86,7 @@
 - [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
-- [`friends_search_autocomplete`](friends_search_autocomplete)
+- [`friends_search_autocomplete`](friends_search_autocomplete) $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
 - [`friends_share_salt`](friends_share_salt)
 
 ## class-messages.php
@@ -100,6 +105,8 @@
 - [`notify_user_about_friend_post`](notify_user_about_friend_post)
 - [`notify_user_about_friend_request`](notify_user_about_friend_request)
 - [`notify_user_about_keyword_post`](notify_user_about_keyword_post)
+- [`notify_user_about_lost_follower`](notify_user_about_lost_follower)
+- [`notify_user_about_new_follower`](notify_user_about_new_follower)
 
 ## class-plugin-installer.php
 
@@ -127,6 +134,7 @@
 
 - [`friend_user_role_name`](friend_user_role_name)
 - [`friends_after_create_friend_user`](friends_after_create_friend_user)
+- [`friends_mastodon_api_username`](friends_mastodon_api_username)
 - [`friends_remote_post_ids`](friends_remote_post_ids)
 
 ## class-widget-friends-list.php
@@ -144,6 +152,10 @@
 ## class-widget-starred-friends-list.php
 
 - [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
+
+## comments-content.php
+
+- [`friends_comments_form`](friends_comments_form)
 
 ## edit-feeds.php
 

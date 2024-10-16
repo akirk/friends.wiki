@@ -5,12 +5,13 @@ add_action(
     'friends_current_site_menu_top',
     function (
         $wp_menu,
-        $my_url
+        $my_url,
+        $my_admin_url
     ) {
         // Your code here
     },
     10,
-    2
+    3
 );
 ```
 
@@ -18,12 +19,13 @@ add_action(
 
 - `$wp_menu`
 - `$my_url`
+- `$my_admin_url`
 
 ## Files
 
-- [includes/class-admin.php:2704](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2704)
+- [includes/class-admin.php:2934](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2934)
 ```php
-do_action( 'friends_current_site_menu_top', $wp_menu, $my_url )
+do_action( 'friends_current_site_menu_top', $wp_menu, $my_url, $my_admin_url )
 ```
 
 

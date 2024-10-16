@@ -29,17 +29,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-reactions.php:255](https://github.com/akirk/friends/blob/main/includes/class-reactions.php#L255)
+- [includes/class-reactions.php:256](https://github.com/akirk/friends/blob/main/includes/class-reactions.php#L256)
 ```php
-apply_filters( 'friends_react', null, $post_id, $_POST['reaction'] )
+apply_filters( 'friends_react', null, $post_id, $reaction )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:1056](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1056)
+- [feed-parsers/class-feed-parser-activitypub.php:1167](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1167)
 ```php
 apply_filters( 'friends_react', null, $post_id, '2b50', $taxonomy_username )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:1847](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1847)
+- [feed-parsers/class-feed-parser-activitypub.php:2052](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2052)
 ```php
 apply_filters( 'friends_react', null, $post_id, $reaction )
 ```

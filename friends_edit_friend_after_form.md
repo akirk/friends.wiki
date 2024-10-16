@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [templates/admin/edit-friend.php:161](https://github.com/akirk/friends/blob/main/templates/admin/edit-friend.php#L161)
+- [templates/admin/edit-friend.php:124](https://github.com/akirk/friends/blob/main/templates/admin/edit-friend.php#L124)
 ```php
 do_action( 'friends_edit_friend_after_form', $args['friend'] )
 ```

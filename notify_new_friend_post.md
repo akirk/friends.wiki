@@ -5,12 +5,13 @@ add_action(
     'notify_new_friend_post',
     function (
         $post,
-        $user_feed
+        $user_feed,
+        $keyword_match
     ) {
         // Your code here
     },
     10,
-    2
+    3
 );
 ```
 
@@ -18,12 +19,13 @@ add_action(
 
 - `$post`
 - `$user_feed`
+- `$keyword_match`
 
 ## Files
 
-- [includes/class-feed.php:263](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L263)
+- [includes/class-feed.php:287](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L287)
 ```php
-do_action( 'notify_new_friend_post', $post, $user_feed )
+do_action( 'notify_new_friend_post', $post, $user_feed, $keyword_match )
 ```
 
 

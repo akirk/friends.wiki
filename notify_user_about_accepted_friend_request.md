@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:253](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L253)
+- [includes/class-notifications.php:278](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L278)
 ```php
 apply_filters( 'notify_user_about_accepted_friend_request', true, $user, $friend_user )
 ```

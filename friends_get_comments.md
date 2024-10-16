@@ -18,11 +18,11 @@ add_filter(
 ## Parameters
 
 - *`array`* `$array`
-- `$post_id`
+- `$post_id` Other variable names: `$_post_id`
 
 ## Files
 
-- [includes/class-frontend.php:663](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L663)
+- [includes/class-frontend.php:705](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L705)
 ```php
 apply_filters(
 			'friends_get_comments',
@@ -35,6 +35,22 @@ apply_filters(
 			),
 			$post_id
 		)
+```
+
+- [templates/frontend/parts/comments-content.php:13](https://github.com/akirk/friends/blob/main/templates/frontend/parts/comments-content.php#L13)
+```php
+apply_filters(
+		'friends_get_comments',
+		get_comments(
+			array(
+				'post_id' => $_post_id,
+				'status'  => 'approve',
+				'order'   => 'ASC',
+				'orderby' => 'comment_date_gmt',
+			)
+		),
+		$_post_id
+	)
 ```
 
 

@@ -4,11 +4,11 @@
 add_filter(
     'friend_user_role_name',
     function (
-        $name,
+        bool $false,
         $this
     ) {
         // Your code here
-        return $name;
+        return $false;
     },
     10,
     2
@@ -17,14 +17,14 @@ add_filter(
 
 ## Parameters
 
-- `$name`
+- *`bool`* `$false`
 - `$this`
 
 ## Files
 
-- [includes/class-user.php:1115](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1115)
+- [includes/class-user.php:1192](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1192)
 ```php
-apply_filters( 'friend_user_role_name', $name, $this )
+apply_filters( 'friend_user_role_name', false, $this )
 ```
 
 
