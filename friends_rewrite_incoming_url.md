@@ -18,7 +18,7 @@ add_filter(
 
 ## Parameters
 
-- `$url` Other variable names: `'https://'.$friend_url`, `'https://'.ltrim($friend_url,'/')`
+- `$url` Other variable names: `'https://'.$friend_url`, `$https_ltrim`
 - `$url` Other variable names: `$friend_url`
 - `$parsed_url`
 
@@ -39,7 +39,7 @@ apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed[
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $friend_url, $friend_url )
 ```
 
-- [includes/class-admin.php:2151](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2151)
+- [includes/class-admin.php:2154](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2154)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . ltrim( $friend_url, '/' ), $friend_url, $parsed_url )
 ```

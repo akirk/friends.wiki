@@ -4,11 +4,11 @@
 add_filter(
     'friends_share_salt',
     function (
-        wp_salt('nonce'),
+        $wp_salt,
         $page_id
     ) {
         // Your code here
-        return wp_salt('nonce');
+        return $wp_salt;
     },
     10,
     2
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- `wp_salt('nonce')`
+- `$wp_salt`
 - `$page_id`
 
 ## Files

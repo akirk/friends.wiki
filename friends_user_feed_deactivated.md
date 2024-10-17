@@ -30,7 +30,7 @@ do_action( 'friends_user_feed_deactivated', $user_feed )
 do_action( 'friends_user_feed_deactivated', $user_feed )
 ```
 
-- [includes/class-admin.php:3125](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3125)
+- [includes/class-admin.php:3128](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3128)
 ```php
 do_action( 'friends_user_feed_deactivated', $feed )
 ```

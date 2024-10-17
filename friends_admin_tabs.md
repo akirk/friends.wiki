@@ -3,16 +3,16 @@
 ```php
 add_filter(
     'friends_admin_tabs',
-    function ( array $array ) {
+    function ( array $string_list ) {
         // Your code here
-        return $array;
+        return $string_list;
     }
 );
 ```
 
 ## Parameters
 
-- *`array`* `$array`
+- *`array`* `$string_list`
 
 ## Files
 

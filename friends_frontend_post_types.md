@@ -12,26 +12,26 @@ add_filter(
 
 ## Parameters
 
-- *`array`* `$array`
+- *`array`* `$array` Other variable names: `$string_list`
 
 ## Files
 
-- [includes/class-feed.php:1164](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1164)
+- [includes/class-feed.php:1170](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1170)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-feed.php:1203](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1203)
+- [includes/class-feed.php:1209](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1209)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-admin.php:3396](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3396)
+- [includes/class-admin.php:3399](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3399)
 ```php
 apply_filters( 'friends_frontend_post_types', array( 'post' ) )
 ```
 
-- [includes/class-admin.php:3546](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3546)
+- [includes/class-admin.php:3549](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3549)
 ```php
 apply_filters( 'friends_frontend_post_types', array( 'post' ) )
 ```

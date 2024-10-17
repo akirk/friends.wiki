@@ -3,7 +3,7 @@
 ```php
 add_action(
     'notify_new_friend_request',
-    function ( newUser($user_id) ) {
+    function ( $new_user ) {
         // Your code here
     }
 );
@@ -11,7 +11,7 @@ add_action(
 
 ## Parameters
 
-- `newUser($user_id)`
+- `$new_user`
 
 ## Files
 

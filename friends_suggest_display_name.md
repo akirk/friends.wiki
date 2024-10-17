@@ -4,11 +4,11 @@
 add_filter(
     'friends_suggest_display_name',
     function (
-        User::get_display_name_for_url($url),
+        $display_name_for_url,
         string $url
     ) {
         // Your code here
-        return User::get_display_name_for_url($url);
+        return $display_name_for_url;
     },
     10,
     2
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- `User::get_display_name_for_url($url)` Other variable names: `User::get_display_name_for_url($friend_url)`
+- `$display_name_for_url`
 - *`string`* `$url` Other variable names: `$friend_url`
 
 ## Files

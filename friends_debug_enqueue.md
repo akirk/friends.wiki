@@ -6,7 +6,7 @@ add_filter(
     function (
         $version,
         $handle,
-        dirname(FRIENDS_PLUGIN_FILE).'/'.$file
+        $dirname_file
     ) {
         // Your code here
         return $version;
@@ -20,7 +20,7 @@ add_filter(
 
 - `$version`
 - `$handle`
-- `dirname(FRIENDS_PLUGIN_FILE).'/'.$file`
+- `$dirname_file`
 
 ## Files
 

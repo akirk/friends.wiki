@@ -4,7 +4,7 @@
 add_action(
     'friends_feed_list_item',
     function (
-        array $feed,
+        $feed,
         string $term_id
     ) {
         // Your code here
@@ -16,7 +16,7 @@ add_action(
 
 ## Parameters
 
-- *`array`* `$feed` Other variable names: `$array`
+- `$feed`
 - *`string`* `$term_id` Other variable names: `$new`
 
 ## Files

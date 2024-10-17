@@ -5,7 +5,7 @@ add_action(
     'friends_user_post_reaction',
     function (
         $post_id,
-        self::validate_emoji($reaction),
+        $validate_emoji,
         $reaction,
         $terms
     ) {
@@ -19,7 +19,7 @@ add_action(
 ## Parameters
 
 - `$post_id`
-- `self::validate_emoji($reaction)`
+- `$validate_emoji`
 - `$reaction`
 - `$terms`
 

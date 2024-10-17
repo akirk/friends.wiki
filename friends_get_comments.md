@@ -4,11 +4,11 @@
 add_filter(
     'friends_get_comments',
     function (
-        array $array,
+        $comments,
         $post_id
     ) {
         // Your code here
-        return $array;
+        return $comments;
     },
     10,
     2
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- *`array`* `$array`
+- `$comments`
 - `$post_id` Other variable names: `$_post_id`
 
 ## Files

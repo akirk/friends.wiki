@@ -4,11 +4,11 @@
 add_filter(
     'friends_suggest_user_login',
     function (
-        User::get_user_login_for_url($url),
+        $user_login_for_url,
         string $url
     ) {
         // Your code here
-        return User::get_user_login_for_url($url);
+        return $user_login_for_url;
     },
     10,
     2
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- `User::get_user_login_for_url($url)` Other variable names: `User::get_user_login_for_url($friend_url)`
+- `$user_login_for_url`
 - *`string`* `$url` Other variable names: `$friend_url`
 
 ## Files

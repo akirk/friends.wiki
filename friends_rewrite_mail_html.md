@@ -4,11 +4,11 @@
 add_filter(
     'friends_rewrite_mail_html',
     function (
-        $post,
+        $post_content,
         $args
     ) {
         // Your code here
-        return $post;
+        return $post_content;
     },
     10,
     2
@@ -17,7 +17,7 @@ add_filter(
 
 ## Parameters
 
-- `$post` Other variable names: `$message`
+- `$post_content` Other variable names: `$message`
 - `$args`
 
 ## Files
