@@ -12,7 +12,7 @@ add_action(
 	function ( Frontend $friends_frontend ) {
 		$name = 'Mastodon';
 		$slug = 'mastodon';
-		$friends_frontend->register_theme( $name, $slug, 'mastodon' );
+		$friends_frontend->register_theme( $name, $slug );
 	}
 );
 ```
