@@ -7,6 +7,6 @@
 - [Customizing the style of your own friends page](Customizing-the-style-of-your-own-Friends-page)
 
 ### Developers
-- [Writing Plugins for the Friends plugin](writing-plugins): extend the functionality of the Friends Plugin
+- [Writing Plugins for the Friends plugin](writing-plugins)
    - [Hooks documentation](Hooks)
-- [Writing Themes](Writing-Themes): add new themes to the Friends Plugin
+- [Writing Themes](Writing-Themes)
