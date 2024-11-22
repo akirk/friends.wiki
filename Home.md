@@ -2,8 +2,11 @@ Welcome to the wiki of the Friends Plugin for WordPress! Here you can find expla
 
 ### Users
 - [Friends Page](Friends-Page)
-
+- [Change the sidebar](Customize-the-Friends-Sidebar)
+- [Customizing the style of your own friends page](Customizing-the-style-of-your-own-Friends-page)
 
 ### Developers
-- [Developer Documentation](Developer-Documentation)
+- [Writing Plugins for the Friends plugin](writing-plugins): extend the functionality of the Friends Plugin
+   - [Hooks documentation](Hooks)
+- [Writing Themes](Writing Themes): add new themes to the Friends Plugin
 
