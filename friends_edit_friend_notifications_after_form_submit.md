@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-admin.php:1262](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1262)
+- [includes/class-admin.php:1284](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1284)
 ```php
 do_action( 'friends_edit_friend_notifications_after_form_submit', $friend )
 ```

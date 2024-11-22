@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:2849](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2849)
+- [includes/class-admin.php:2905](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2905)
 ```php
 apply_filters( 'friends_unread_count', 0 )
 ```

@@ -21,12 +21,12 @@ add_action(
 
 ## Files
 
-- [includes/class-admin.php:1395](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1395)
+- [includes/class-admin.php:1417](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1417)
 ```php
 do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 ```
 
-- [includes/class-admin.php:1435](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1435)
+- [includes/class-admin.php:1457](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1457)
 ```php
 do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 ```

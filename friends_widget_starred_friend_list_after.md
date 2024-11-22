@@ -26,7 +26,7 @@ add_action(
 do_action( 'friends_widget_starred_friend_list_after', $this, $args )
 ```
 
-- [widgets/class-widget-friend-stats.php:115](https://github.com/akirk/friends/blob/main/widgets/class-widget-friend-stats.php#L115)
+- [widgets/class-widget-friend-stats.php:144](https://github.com/akirk/friends/blob/main/widgets/class-widget-friend-stats.php#L144)
 ```php
 do_action( 'friends_widget_starred_friend_list_after', $this, $args )
 ```

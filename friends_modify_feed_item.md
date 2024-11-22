@@ -36,7 +36,7 @@ apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, null
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, $post_id )
 ```
 
-- [feed-parsers/class-feed-parser-simplepie.php:391](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L391)
+- [feed-parsers/class-feed-parser-simplepie.php:406](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L406)
 ```php
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, null )
 ```

@@ -21,7 +21,7 @@ add_action(
 
 ## Files
 
-- [widgets/class-widget-recent-friends-list.php:50](https://github.com/akirk/friends/blob/main/widgets/class-widget-recent-friends-list.php#L50)
+- [widgets/class-widget-recent-friends-list.php:49](https://github.com/akirk/friends/blob/main/widgets/class-widget-recent-friends-list.php#L49)
 ```php
 do_action( 'friends_widget_lastest_friend_list_after', $this, $args )
 ```

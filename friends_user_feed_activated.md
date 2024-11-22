@@ -15,22 +15,22 @@ add_action(
 
 ## Files
 
-- [includes/class-admin.php:1399](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1399)
+- [includes/class-admin.php:1421](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1421)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:1425](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1425)
+- [includes/class-admin.php:1447](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1447)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:1464](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1464)
+- [includes/class-admin.php:1486](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1486)
 ```php
 do_action( 'friends_user_feed_activated', $user_feed )
 ```
 
-- [includes/class-admin.php:1706](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1706)
+- [includes/class-admin.php:1728](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1728)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```

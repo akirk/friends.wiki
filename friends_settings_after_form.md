@@ -1,6 +1,6 @@
 ## Files
 
-- [templates/admin/settings.php:281](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L281)
+- [templates/admin/settings.php:324](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L324)
 ```php
 do_action( 'friends_settings_after_form' )
 ```

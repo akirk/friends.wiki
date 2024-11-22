@@ -71,8 +71,9 @@
 ## class-friends.php
 
 - [`friends_host_is_valid`](friends_host_is_valid)
-- [`friends_load_parsers`](friends_load_parsers)
-- [`friends_loaded`](friends_loaded)
+- [`friends_load_parsers`](friends_load_parsers) Time to register your parser.
+- [`friends_load_themes`](friends_load_themes) Time to register your theme.
+- [`friends_loaded`](friends_loaded) Friends has loaded.
 - [`friends_plugin_roles`](friends_plugin_roles)
 - [`friends_pre_check_url`](friends_pre_check_url)
 
@@ -83,11 +84,13 @@
 - [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
 - [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
 - [`friends_get_comments`](friends_get_comments)
+- [`friends_load_theme_`](friends_load_theme_)
 - [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
 - [`friends_search_autocomplete`](friends_search_autocomplete) $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
 - [`friends_share_salt`](friends_share_salt)
+- [`friends_template_paths_theme_`](friends_template_paths_theme_)
 
 ## class-messages.php
 

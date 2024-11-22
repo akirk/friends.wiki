@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'friends_friend_private_feed_url', $feed_url, $friend_user )
 ```
 
-- [feed-parsers/class-feed-parser-simplepie.php:376](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L376)
+- [feed-parsers/class-feed-parser-simplepie.php:391](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L391)
 ```php
 apply_filters( 'friends_friend_private_feed_url', $comments_url, $friend_user )
 ```

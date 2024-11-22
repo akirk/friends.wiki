@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:421](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L421)
+- [includes/class-messages.php:429](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L429)
 ```php
 apply_filters( 'friends_message_minimum_cap', 'friend', $friend_user )
 ```

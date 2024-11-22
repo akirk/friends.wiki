@@ -1,21 +1,24 @@
-## Auto-generated Example
+
+Friends has loaded.
+
+
+You can now assume that all the Friends hooks and objects are available.
+
+## Example
 
 ```php
-add_action(
-    'friends_loaded',
-    function ( $this ) {
-        // Your code here
-    }
-);
+add_action( 'friends_loaded', function( Friends $friends ) {
+     add_action( 'init', 'initialize_my_plugin' );
+} );
 ```
 
 ## Parameters
 
-- `$this`
+- *`Friends\Friends`* `$friends` The friends object.
 
 ## Files
 
-- [includes/class-friends.php:137](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L137)
+- [includes/class-friends.php:152](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L152)
 ```php
 do_action( 'friends_loaded', $this )
 ```
