@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-user.php:1052](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1052)
+- [includes/class-user.php:1003](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1003)
 ```php
 do_action( 'friends_remote_post_ids', $remote_post_ids )
 ```

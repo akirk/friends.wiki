@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:1345](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1345)
+- [includes/class-frontend.php:1393](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1393)
 ```php
 apply_filters( 'friends_share_salt', wp_salt( 'nonce' ), $page_id )
 ```
 
-- [templates/frontend/parts/header-menu.php:19](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L19)
+- [templates/frontend/parts/header-menu.php:21](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L21)
 ```php
 apply_filters( 'friends_share_salt', wp_salt( 'nonce' ) )
 ```

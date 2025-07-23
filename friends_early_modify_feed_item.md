@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:577](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L577)
+- [includes/class-feed.php:597](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L597)
 ```php
 apply_filters( 'friends_early_modify_feed_item', $item, $user_feed, $friend_user )
 ```

@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-item.php:93](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-item.php#L93)
+- [feed-parsers/class-feed-item.php:115](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-item.php#L115)
 ```php
 apply_filters( 'feed_item_allow_set_metadata', false, $key, $value, $this )
 ```

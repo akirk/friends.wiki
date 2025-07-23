@@ -5,7 +5,7 @@ add_action(
     'friends_retrieved_new_posts',
     function (
         $user_feed,
-        $new_posts,
+        $new_post_ids,
         $modified_posts,
         $friend_user
     ) {
@@ -19,15 +19,15 @@ add_action(
 ## Parameters
 
 - `$user_feed`
-- `$new_posts`
+- `$new_post_ids`
 - `$modified_posts`
 - `$friend_user`
 
 ## Files
 
-- [includes/class-feed.php:723](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L723)
+- [includes/class-feed.php:752](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L752)
 ```php
-do_action( 'friends_retrieved_new_posts', $user_feed, $new_posts, $modified_posts, $friend_user )
+do_action( 'friends_retrieved_new_posts', $user_feed, $new_post_ids, $modified_posts, $friend_user )
 ```
 
 

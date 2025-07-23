@@ -28,7 +28,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:379](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L379)
+- [includes/class-notifications.php:463](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L463)
 ```php
 apply_filters( 'notify_user_about_new_follower', true, $user, $actor, $activitypub_object, $follower )
 ```

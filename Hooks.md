@@ -30,12 +30,12 @@
 - [`friends_suggest_display_name`](friends_suggest_display_name)
 - [`friends_suggest_user_login`](friends_suggest_user_login)
 - [`friends_unread_count`](friends_unread_count)
-- [`friends_user_feed_activated`](friends_user_feed_activated)
-- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
 
 ## class-enable-mastodon-apps.php
 
+- [`friends_bookmarks_emoji`](friends_bookmarks_emoji)
 - [`friends_create_and_follow`](friends_create_and_follow)
+- [`friends_favourites_emoji`](friends_favourites_emoji)
 
 ## class-feed-item.php
 
@@ -47,8 +47,8 @@
 - [`friends_cache_url_post_id`](friends_cache_url_post_id)
 - [`friends_external_username`](friends_external_username)
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
-- [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_status_context`](mastodon_api_status_context)
+- [`notify_unknown_friend_message_received`](notify_unknown_friend_message_received)
 - [`pre_friends_webfinger_resolve`](pre_friends_webfinger_resolve)
 
 ## class-feed.php
@@ -56,7 +56,6 @@
 - [`friends_available_feeds`](friends_available_feeds)
 - [`friends_can_update_modified_feed_posts`](friends_can_update_modified_feed_posts)
 - [`friends_early_modify_feed_item`](friends_early_modify_feed_item)
-- [`friends_frontend_post_types`](friends_frontend_post_types)
 - [`friends_http_timeout`](friends_http_timeout)
 - [`friends_keyword_search_fields`](friends_keyword_search_fields)
 - [`friends_modify_feed_item`](friends_modify_feed_item)
@@ -76,6 +75,7 @@
 - [`friends_loaded`](friends_loaded) Friends has loaded.
 - [`friends_plugin_roles`](friends_plugin_roles)
 - [`friends_pre_check_url`](friends_pre_check_url)
+- [`friends_show_cached_posts`](friends_show_cached_posts)
 
 ## class-frontend.php
 
@@ -94,9 +94,12 @@
 
 ## class-messages.php
 
-- [`friends_message_minimum_cap`](friends_message_minimum_cap)
+- [`friends_message_form_accounts`](friends_message_form_accounts)
 - [`friends_message_read`](friends_message_read)
-- [`friends_show_cached_posts`](friends_show_cached_posts)
+- [`friends_send_direct_message`](friends_send_direct_message)
+- [`mastodon_api_account`](mastodon_api_account)
+- [`mastodon_api_status`](mastodon_api_status)
+- [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text)
 - [`notify_friend_message_received`](notify_friend_message_received)
 
 ## class-notifications.php
@@ -126,19 +129,31 @@
 
 ## class-rest.php
 
+- [`friends_browser_extension_rest_info`](friends_browser_extension_rest_info)
 - [`notify_accepted_friend_request`](notify_accepted_friend_request)
+
+## class-subscription.php
+
+- [`friends_frontend_post_types`](friends_frontend_post_types)
+- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
 
 ## class-user-feed.php
 
 - [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
 - [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
+- [`friends_user_feed_activated`](friends_user_feed_activated)
 
 ## class-user.php
 
 - [`friend_user_role_name`](friend_user_role_name)
 - [`friends_after_create_friend_user`](friends_after_create_friend_user)
 - [`friends_mastodon_api_username`](friends_mastodon_api_username)
+- [`friends_pre_get_user_login_for_url`](friends_pre_get_user_login_for_url)
 - [`friends_remote_post_ids`](friends_remote_post_ids)
+
+## class-widget-friend-stats.php
+
+- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
 
 ## class-widget-friends-list.php
 
@@ -152,13 +167,13 @@
 
 - [`friends_widget_lastest_friend_list_after`](friends_widget_lastest_friend_list_after)
 
-## class-widget-starred-friends-list.php
-
-- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
-
 ## comments-content.php
 
 - [`friends_comments_form`](friends_comments_form)
+
+## dashboard-widget.php
+
+- [`friends_author_avatar_url`](friends_author_avatar_url) Allows modifying the avatar for a post.
 
 ## edit-feeds.php
 
@@ -187,6 +202,10 @@
 - [`friends_post_footer_first`](friends_post_footer_first)
 - [`friends_post_footer_last`](friends_post_footer_last)
 
+## friend-message-received.php
+
+- [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
+
 ## header-embed.php
 
 - [`embed_head`](embed_head) Prints scripts or data in the embed template head tag.
@@ -198,12 +217,15 @@
 
 ## header-status.php
 
-- [`friends_author_avatar_url`](friends_author_avatar_url) Allows modifying the avatar for a post.
-- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post. The original author will still be displayed.
+- [`friends_post_author_meta`](friends_post_author_meta)
 
 ## header.php
 
 - [`friends_after_header`](friends_after_header)
+
+## keyword-match-post.php
+
+- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post. The original author will still be displayed.
 
 ## main-feed-header.php
 
@@ -212,10 +234,6 @@
 ## message-form.php
 
 - [`friends_message_form`](friends_message_form)
-
-## new-friend-post.php
-
-- [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
 
 ## notification-manager.php
 
@@ -226,7 +244,7 @@
 
 - [`friends_admin_tabs`](friends_admin_tabs)
 
-## settings.php
+## settings-wp-friendships.php
 
 - [`friends_settings_after_form`](friends_settings_after_form)
 - [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.

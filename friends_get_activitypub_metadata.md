@@ -5,7 +5,7 @@ add_filter(
     'friends_get_activitypub_metadata',
     function (
         array $array,
-        $url
+        $actor_url
     ) {
         // Your code here
         return $array;
@@ -18,11 +18,16 @@ add_filter(
 ## Parameters
 
 - *`array`* `$array`
-- `$url`
+- `$actor_url` Other variable names: `$url`
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:475](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L475)
+- [feed-parsers/class-feed-parser-activitypub.php:496](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L496)
+```php
+apply_filters( 'friends_get_activitypub_metadata', array(), $actor_url )
+```
+
+- [feed-parsers/class-feed-parser-activitypub.php:597](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L597)
 ```php
 apply_filters( 'friends_get_activitypub_metadata', array(), $feed_details['url'] )
 ```

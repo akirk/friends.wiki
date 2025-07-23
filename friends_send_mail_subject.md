@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:571](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L571)
+- [includes/class-notifications.php:658](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L658)
 ```php
 apply_filters( 'friends_send_mail_subject', $subject )
 ```

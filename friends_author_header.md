@@ -21,7 +21,7 @@ add_action(
 
 ## Files
 
-- [templates/frontend/author-header.php:129](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L129)
+- [templates/frontend/author-header.php:143](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L143)
 ```php
 do_action( 'friends_author_header', $args['friend_user'], $args )
 ```

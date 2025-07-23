@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-access-control.php:305](https://github.com/akirk/friends/blob/main/includes/class-access-control.php#L305)
+- [includes/class-access-control.php:302](https://github.com/akirk/friends/blob/main/includes/class-access-control.php#L302)
 ```php
 do_action( 'notify_new_friend_request', new User( $user_id ) )
 ```

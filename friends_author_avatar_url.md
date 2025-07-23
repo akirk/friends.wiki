@@ -18,14 +18,14 @@ add_filter( 'friends_author_avatar_url', function( $avatar, $friend_user, $post_
 
 ## Files
 
-- [templates/frontend/parts/header-status.php:46](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L46)
-```php
-apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, get_the_id() )
-```
-
 - [templates/admin/dashboard-widget.php:20](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L20)
 ```php
 apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, $_post->ID )
+```
+
+- [templates/frontend/parts/header-status.php:46](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L46)
+```php
+apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, get_the_id() )
 ```
 
 

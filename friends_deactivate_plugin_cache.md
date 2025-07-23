@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-plugin-installer.php:127](https://github.com/akirk/friends/blob/main/includes/class-plugin-installer.php#L127)
+- [includes/class-plugin-installer.php:129](https://github.com/akirk/friends/blob/main/includes/class-plugin-installer.php#L129)
 ```php
 apply_filters( 'friends_deactivate_plugin_cache', false )
 ```

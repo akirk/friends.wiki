@@ -28,7 +28,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:640](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L640)
+- [includes/class-feed.php:665](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L665)
 ```php
 apply_filters( 'friends_can_update_modified_feed_posts', true, $item, $user_feed, $friend_user, $post_id )
 ```

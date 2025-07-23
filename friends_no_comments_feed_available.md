@@ -4,13 +4,13 @@
 add_filter(
     'friends_no_comments_feed_available',
     function (
-        string $we_tried_to_load_comments_remotely_but_there_were_no_comments_,
+        string $no_comments_yet_,
         $post_id,
         $friend_user,
         $user_feed
     ) {
         // Your code here
-        return $we_tried_to_load_comments_remotely_but_there_were_no_comments_;
+        return $no_comments_yet_;
     },
     10,
     4
@@ -19,16 +19,16 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$we_tried_to_load_comments_remotely_but_there_were_no_comments_`
+- *`string`* `$no_comments_yet_`
 - `$post_id`
 - `$friend_user`
 - `$user_feed`
 
 ## Files
 
-- [includes/class-frontend.php:800](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L800)
+- [includes/class-frontend.php:827](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L827)
 ```php
-apply_filters( 'friends_no_comments_feed_available', __( 'We tried to load comments remotely but there were no comments.', 'friends' ), $post_id, $friend_user, $user_feed )
+apply_filters( 'friends_no_comments_feed_available', __( 'No comments yet.', 'friends' ), $post_id, $friend_user, $user_feed )
 ```
 
 
