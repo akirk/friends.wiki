@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_message_read',
-    function ( $post_id ) {
-        // Your code here
+   'friends_message_read',
+    function( $post_id ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_message_read', $post_id )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_browser_extension_rest_info',
-    function ( $return ) {
-        // Your code here
+   'friends_browser_extension_rest_info',
+    function( $return ) {
+        // Your code here.
         return $return;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_browser_extension_rest_info', $return )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_suggest_display_name',
-    function (
+   'friends_suggest_display_name',
+    function(
         $display_name_for_url,
         string $url
     ) {
-        // Your code here
+        // Your code here.
         return $display_name_for_url;
     },
     10,
@@ -34,4 +34,4 @@ apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

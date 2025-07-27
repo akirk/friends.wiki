@@ -2,25 +2,25 @@
 
 ```php
 add_filter(
-    'mastodon_api_account',
-    function (
+   'mastodon_api_account',
+    function(
         $ret,
         $post_author,
-        $ret,
-        $post_id
+        $ret = null,
+        $post_id = null
     ) {
-        // Your code here
+        // Your code here.
         return $ret;
     },
     10,
-    4
+    2
 );
 ```
 
 ## Parameters
 
 - `$ret`
-- `$post_author` Other variable names: `$ID`, `$attributedTo`, `$user_feed-_get_friend_user_-_id`
+- `$post_author` Other variable names: `$ID`, `$attributedTo`, `$get_friend_user_->id`
 - `$ret`
 - `$post_id`
 
@@ -48,4 +48,4 @@ apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

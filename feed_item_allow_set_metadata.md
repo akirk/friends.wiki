@@ -2,14 +2,14 @@
 
 ```php
 add_filter(
-    'feed_item_allow_set_metadata',
-    function (
+   'feed_item_allow_set_metadata',
+    function(
         bool $false,
         $key,
         $value,
         $this
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -33,4 +33,4 @@ apply_filters( 'feed_item_allow_set_metadata', false, $key, $value, $this )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -25,4 +25,4 @@ do_action( 'friends_loaded', $this )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

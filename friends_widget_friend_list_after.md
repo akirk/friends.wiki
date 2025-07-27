@@ -2,12 +2,12 @@
 
 ```php
 add_action(
-    'friends_widget_friend_list_after',
-    function (
+   'friends_widget_friend_list_after',
+    function(
         $this,
         $args
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     2
@@ -28,4 +28,4 @@ do_action( 'friends_widget_friend_list_after', $this, $args )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

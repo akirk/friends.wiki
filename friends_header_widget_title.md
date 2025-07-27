@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_header_widget_title',
-    function ( $title ) {
-        // Your code here
+   'friends_header_widget_title',
+    function( $title ) {
+        // Your code here.
         return $title;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_header_widget_title', $instance['title'] )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

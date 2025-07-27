@@ -2,13 +2,13 @@
 
 ```php
 add_filter(
-    'friends_debug_enqueue',
-    function (
+   'friends_debug_enqueue',
+    function(
         $version,
         $handle,
         $dirname_file
     ) {
-        // Your code here
+        // Your code here.
         return $version;
     },
     10,
@@ -46,4 +46,4 @@ apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUG
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

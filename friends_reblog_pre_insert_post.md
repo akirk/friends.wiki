@@ -27,4 +27,4 @@ apply_filters( 'friends_reblog_pre_insert_post', $new_post )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

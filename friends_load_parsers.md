@@ -25,4 +25,4 @@ do_action( 'friends_load_parsers', $this->feed )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

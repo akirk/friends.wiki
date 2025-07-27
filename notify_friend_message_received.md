@@ -2,16 +2,16 @@
 
 ```php
 add_action(
-    'notify_friend_message_received',
-    function (
+   'notify_friend_message_received',
+    function(
         $friend_user,
         $message,
         $subject,
-        $friend_user-_get_rest_url,
+        $get_rest_url,
         $remote_url,
         $reply_to
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     6
@@ -23,7 +23,7 @@ add_action(
 - `$friend_user`
 - `$message`
 - `$subject`
-- `$friend_user-_get_rest_url` Other variable names: `$actor_url`
+- `$get_rest_url` Other variable names: `$actor_url`
 - `$remote_url`
 - `$reply_to`
 
@@ -41,4 +41,4 @@ do_action( 'notify_friend_message_received', $friend_user, $message, $subject, $
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

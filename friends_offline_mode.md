@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_offline_mode',
-    function ( bool $false ) {
-        // Your code here
+   'friends_offline_mode',
+    function( bool $false ) {
+        // Your code here.
         return $false;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_offline_mode', false )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

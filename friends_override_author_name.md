@@ -1,16 +1,22 @@
 
 Allows overriding the authorname for a post. The original author will still be displayed.
 
-
-## Example
+## Auto-generated Example
 
 ```php
-add_filter( 'friends_override_author_name', function( $override_author_name, $author_name, $post_id ) {
-    if ( ! $override_author_name ) { // Only override if not already overridden.
-        $override_author_name = get_post_meta( $post_id, 'author', true );
-    }
-    return $override_author_name;
-}, 10, 3 );
+add_filter(
+   'friends_override_author_name',
+    function(
+        string $override_author_name,
+        string $author_name,
+        int $post_id
+    ) {
+        // Your code here.
+        return $override_author_name;
+    },
+    10,
+    3
+);
 ```
 
 ## Parameters
@@ -48,4 +54,4 @@ apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

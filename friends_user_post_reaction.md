@@ -2,14 +2,14 @@
 
 ```php
 add_action(
-    'friends_user_post_reaction',
-    function (
+   'friends_user_post_reaction',
+    function(
         $post_id,
         $validate_emoji,
         $reaction,
         $terms
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     4
@@ -32,4 +32,4 @@ do_action( 'friends_user_post_reaction', $post_id, self::validate_emoji( $reacti
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

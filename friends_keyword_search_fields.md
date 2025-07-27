@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_keyword_search_fields',
-    function ( array $string_list ) {
-        // Your code here
+   'friends_keyword_search_fields',
+    function( array $string_list ) {
+        // Your code here.
         return $string_list;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_keyword_search_fields', array( 'post_title', 'post_conte
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

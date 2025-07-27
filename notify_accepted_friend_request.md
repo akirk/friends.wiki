@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'notify_accepted_friend_request',
-    function ( $friend_user ) {
-        // Your code here
+   'notify_accepted_friend_request',
+    function( $friend_user ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'notify_accepted_friend_request', $friend_user )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

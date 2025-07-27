@@ -2,8 +2,8 @@
 
 ```php
 add_filter(
-    'friends_send_direct_message',
-    function (
+   'friends_send_direct_message',
+    function(
         $ret,
         $friend_user,
         $to,
@@ -11,7 +11,7 @@ add_filter(
         $subject,
         $reply_to_post_id
     ) {
-        // Your code here
+        // Your code here.
         return $ret;
     },
     10,
@@ -37,4 +37,4 @@ apply_filters( 'friends_send_direct_message', null, $friend_user, $to, $message,
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

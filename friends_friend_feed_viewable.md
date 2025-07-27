@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_friend_feed_viewable',
-    function (
+   'friends_friend_feed_viewable',
+    function(
         bool $false,
         $pagename_parts
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_friend_feed_viewable', false, isset( $pagename_parts[0] 
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_deactivate_plugin_cache',
-    function ( bool $false ) {
-        // Your code here
+   'friends_deactivate_plugin_cache',
+    function( bool $false ) {
+        // Your code here.
         return $false;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_deactivate_plugin_cache', false )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_available_feeds',
-    function (
+   'friends_available_feeds',
+    function(
         $available_feeds,
         string $url
     ) {
-        // Your code here
+        // Your code here.
         return $available_feeds;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_available_feeds', $available_feeds, $url )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

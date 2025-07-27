@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_rewrite_mail_html',
-    function (
+   'friends_rewrite_mail_html',
+    function(
         $message,
         $args
     ) {
-        // Your code here
+        // Your code here.
         return $message;
     },
     10,
@@ -44,4 +44,4 @@ apply_filters( 'friends_rewrite_mail_html', $args['message'], $args )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

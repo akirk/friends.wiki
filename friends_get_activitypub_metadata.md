@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_get_activitypub_metadata',
-    function (
+   'friends_get_activitypub_metadata',
+    function(
         array $array,
         $actor_url
     ) {
-        // Your code here
+        // Your code here.
         return $array;
     },
     10,
@@ -34,4 +34,4 @@ apply_filters( 'friends_get_activitypub_metadata', array(), $feed_details['url']
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

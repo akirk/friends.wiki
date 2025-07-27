@@ -2,12 +2,12 @@
 
 ```php
 add_action(
-    'friends_feed_list_item',
-    function (
+   'friends_feed_list_item',
+    function(
         $feed,
         string $term_id
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     2
@@ -33,4 +33,4 @@ do_action( 'friends_feed_list_item', isset( $feed ) ? $feed : array(), 'new' )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

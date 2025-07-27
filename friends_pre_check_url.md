@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_pre_check_url',
-    function (
+   'friends_pre_check_url',
+    function(
         $ret,
         string $url
     ) {
-        // Your code here
+        // Your code here.
         return $ret;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_pre_check_url', null, $url )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

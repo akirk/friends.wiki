@@ -5,7 +5,6 @@ By default on the Frontend, a post cannot be edited because $new_link is false.
 
 ## Example
 
-
 ```php
 add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
     if ( ! $link ) {
@@ -29,4 +28,4 @@ apply_filters( 'friend_post_edit_link', $new_link, $link )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

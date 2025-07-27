@@ -2,12 +2,12 @@
 
 ```php
 add_action(
-    'friends_process_feed_item_submit_error',
-    function (
+   'friends_process_feed_item_submit_error',
+    function(
         $new_feed,
         $feed
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     2
@@ -38,4 +38,4 @@ do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

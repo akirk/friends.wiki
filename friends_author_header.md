@@ -2,12 +2,12 @@
 
 ```php
 add_action(
-    'friends_author_header',
-    function (
+   'friends_author_header',
+    function(
         $friend_user,
         $args
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     2
@@ -28,4 +28,4 @@ do_action( 'friends_author_header', $args['friend_user'], $args )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

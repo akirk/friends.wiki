@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_plugin_roles',
-    function ( array $string_list ) {
-        // Your code here
+   'friends_plugin_roles',
+    function( array $string_list ) {
+        // Your code here.
         return $string_list;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_plugin_roles', array( 'friend', 'pending_friend_request'
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

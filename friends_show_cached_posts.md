@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_show_cached_posts',
-    function ( bool $false ) {
-        // Your code here
+   'friends_show_cached_posts',
+    function( bool $false ) {
+        // Your code here.
         return $false;
     }
 );
@@ -33,4 +33,4 @@ apply_filters( 'friends_show_cached_posts', false )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

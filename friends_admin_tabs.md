@@ -1,10 +1,13 @@
+
+This template contains the Friends Settings Header.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
-    'friends_admin_tabs',
-    function ( array $string_list ) {
-        // Your code here
+   'friends_admin_tabs',
+    function( array $string_list ) {
+        // Your code here.
         return $string_list;
     }
 );
@@ -29,4 +32,4 @@ apply_filters(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

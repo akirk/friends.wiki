@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_pre_get_user_login_for_url',
-    function (
+   'friends_pre_get_user_login_for_url',
+    function(
         bool $false,
         string $url
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_pre_get_user_login_for_url', false, $url )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

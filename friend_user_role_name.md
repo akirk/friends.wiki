@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friend_user_role_name',
-    function (
+   'friend_user_role_name',
+    function(
         bool $false,
         $this
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friend_user_role_name', false, $this )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

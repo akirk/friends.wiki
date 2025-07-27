@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_template_paths_theme_',
-    function ( $file_paths ) {
-        // Your code here
+   'friends_template_paths_theme_',
+    function( $file_paths ) {
+        // Your code here.
         return $file_paths;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_template_paths_theme_' . $this->theme, $file_paths )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

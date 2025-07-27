@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_add_friend_form_top',
-    function ( $args ) {
-        // Your code here
+   'friends_add_friend_form_top',
+    function( $args ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_add_friend_form_top', $args )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

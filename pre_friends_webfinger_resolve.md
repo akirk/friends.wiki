@@ -2,13 +2,13 @@
 
 ```php
 add_filter(
-    'pre_friends_webfinger_resolve',
-    function (
+   'pre_friends_webfinger_resolve',
+    function(
         bool $false,
         string $url,
         $incoming_url
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -31,4 +31,4 @@ apply_filters( 'pre_friends_webfinger_resolve', false, $url, $incoming_url )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

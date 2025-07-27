@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_host_is_valid',
-    function (
+   'friends_host_is_valid',
+    function(
         $ret,
         $host
     ) {
-        // Your code here
+        // Your code here.
         return $ret;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_host_is_valid', null, $host )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

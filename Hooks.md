@@ -43,7 +43,7 @@
 
 ## class-feed-parser-activitypub.php
 
-- [`friends_activitypub_log`](friends_activitypub_log) Receive debug messages from the ActivityPub feed parser.
+- [`friends_activitypub_log`](friends_activitypub_log)
 - [`friends_cache_url_post_id`](friends_cache_url_post_id)
 - [`friends_external_username`](friends_external_username)
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
@@ -83,13 +83,13 @@
 - [`friends_comments_content`](friends_comments_content)
 - [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
 - [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
-- [`friends_get_comments`](friends_get_comments)
+- [`friends_get_comments`](friends_get_comments) This template contains the comments content in the footer for an article on /friends/.
 - [`friends_load_theme_`](friends_load_theme_)
 - [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
 - [`friends_search_autocomplete`](friends_search_autocomplete) $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
-- [`friends_share_salt`](friends_share_salt)
+- [`friends_share_salt`](friends_share_salt) This template contains the content header menu part for an article on /friends/.
 - [`friends_template_paths_theme_`](friends_template_paths_theme_)
 
 ## class-messages.php
@@ -122,8 +122,8 @@
 ## class-reactions.php
 
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
-- [`friends_react`](friends_react) 2764 = heart.
-- [`friends_unreact`](friends_unreact) 2764 = heart.
+- [`friends_react`](friends_react)
+- [`friends_unreact`](friends_unreact)
 - [`friends_user_post_reaction`](friends_user_post_reaction)
 - [`friends_user_post_undo_reaction`](friends_user_post_undo_reaction)
 
@@ -134,7 +134,7 @@
 
 ## class-subscription.php
 
-- [`friends_frontend_post_types`](friends_frontend_post_types)
+- [`friends_frontend_post_types`](friends_frontend_post_types) Allows modifying the avatar for a post.
 - [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
 
 ## class-user-feed.php
@@ -199,7 +199,7 @@
 
 ## footer.php
 
-- [`friends_post_footer_first`](friends_post_footer_first)
+- [`friends_post_footer_first`](friends_post_footer_first) This template contains the content footer part for an article on /friends/.
 - [`friends_post_footer_last`](friends_post_footer_last)
 
 ## friend-message-received.php
@@ -242,7 +242,7 @@
 
 ## settings-header.php
 
-- [`friends_admin_tabs`](friends_admin_tabs)
+- [`friends_admin_tabs`](friends_admin_tabs) This template contains the Friends Settings Header.
 
 ## settings-wp-friendships.php
 

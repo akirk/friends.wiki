@@ -2,13 +2,13 @@
 
 ```php
 add_action(
-    'friends_retrieve_friends_error',
-    function (
+   'friends_retrieve_friends_error',
+    function(
         $user_feed,
         $error,
         $friend_user
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     3
@@ -35,4 +35,4 @@ do_action( 'friends_retrieve_friends_error', $user_feed, $items, $friend_user )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

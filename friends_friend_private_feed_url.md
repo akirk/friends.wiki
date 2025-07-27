@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_friend_private_feed_url',
-    function (
+   'friends_friend_private_feed_url',
+    function(
         $feed_url,
         $friend_user
     ) {
-        // Your code here
+        // Your code here.
         return $feed_url;
     },
     10,
@@ -34,4 +34,4 @@ apply_filters( 'friends_friend_private_feed_url', $comments_url, $friend_user )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

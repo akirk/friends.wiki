@@ -2,15 +2,15 @@
 
 ```php
 add_filter(
-    'notify_user_about_new_follower',
-    function (
+   'notify_user_about_new_follower',
+    function(
         bool $true,
         $user,
         $actor,
         $activitypub_object,
         $follower
     ) {
-        // Your code here
+        // Your code here.
         return $true;
     },
     10,
@@ -35,4 +35,4 @@ apply_filters( 'notify_user_about_new_follower', true, $user, $actor, $activityp
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

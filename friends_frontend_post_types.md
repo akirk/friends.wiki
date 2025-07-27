@@ -1,18 +1,27 @@
+
+Allows modifying the avatar for a post.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
-    'friends_frontend_post_types',
-    function ( array $array ) {
-        // Your code here
-        return $array;
+   'friends_frontend_post_types',
+    function(
+        string $avatar,
+        string $friend_user = null,
+        int $post_id = null
+    ) {
+        // Your code here.
+        return $avatar;
     }
 );
 ```
 
 ## Parameters
 
-- *`array`* `$array` Other variable names: `$string_list`
+- *`string`* `$avatar` The avatar.
+- *`string`* `$friend_user` The friend user if any.
+- *`int`* `$post_id` The post ID.
 
 ## Files
 
@@ -136,7 +145,7 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header-menu.php:39](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L39)
+- [templates/frontend/parts/header-menu.php:20](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L20)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -173,4 +182,4 @@ apply_filters( 'friends_frontend_post_types', array() )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

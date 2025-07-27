@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_favourites_emoji',
-    function ( string $2764 ) {
-        // Your code here
+   'friends_favourites_emoji',
+    function( string $2764 ) {
+        // Your code here.
         return $2764;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_favourites_emoji', '2764' )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

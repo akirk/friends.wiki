@@ -2,13 +2,13 @@
 
 ```php
 add_action(
-    'notify_new_friend_post',
-    function (
+   'notify_new_friend_post',
+    function(
         $post,
         $user_feed,
         $keyword_match
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     3
@@ -30,4 +30,4 @@ do_action( 'notify_new_friend_post', $post, $user_feed, $keyword_match )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

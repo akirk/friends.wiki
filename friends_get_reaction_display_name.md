@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_get_reaction_display_name',
-    function (
+   'friends_get_reaction_display_name',
+    function(
         bool $false,
         $term
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_get_reaction_display_name', false, $term )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

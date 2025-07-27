@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_suggest_user_login',
-    function (
+   'friends_suggest_user_login',
+    function(
         $user_login_for_url,
         string $url
     ) {
-        // Your code here
+        // Your code here.
         return $user_login_for_url;
     },
     10,
@@ -34,4 +34,4 @@ apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $frie
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

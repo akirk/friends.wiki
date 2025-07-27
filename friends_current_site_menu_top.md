@@ -2,13 +2,13 @@
 
 ```php
 add_action(
-    'friends_current_site_menu_top',
-    function (
+   'friends_current_site_menu_top',
+    function(
         $wp_menu,
         $my_url,
         $my_admin_url
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     3
@@ -30,4 +30,4 @@ do_action( 'friends_current_site_menu_top', $wp_menu, $my_url, $my_admin_url )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

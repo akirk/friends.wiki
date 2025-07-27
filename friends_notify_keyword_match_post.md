@@ -2,13 +2,13 @@
 
 ```php
 add_filter(
-    'friends_notify_keyword_match_post',
-    function (
+   'friends_notify_keyword_match_post',
+    function(
         bool $false,
         $post,
         $keyword_match
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -31,4 +31,4 @@ apply_filters( 'friends_notify_keyword_match_post', false, $post, $keyword_match
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

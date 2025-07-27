@@ -2,17 +2,17 @@
 
 ```php
 add_filter(
-    'friends_rewrite_incoming_url',
-    function (
+   'friends_rewrite_incoming_url',
+    function(
         $url,
         $url,
-        $parsed_url
+        $parsed_url = null
     ) {
-        // Your code here
+        // Your code here.
         return $url;
     },
     10,
-    3
+    2
 );
 ```
 
@@ -46,4 +46,4 @@ apply_filters( 'friends_rewrite_incoming_url', 'https://' . ltrim( $friend_url, 
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

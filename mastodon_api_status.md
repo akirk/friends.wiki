@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'mastodon_api_status',
-    function (
+   'mastodon_api_status',
+    function(
         $ret,
         $ID
     ) {
-        // Your code here
+        // Your code here.
         return $ret;
     },
     10,
@@ -34,4 +34,4 @@ apply_filters( 'mastodon_api_status', null, $post_id )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

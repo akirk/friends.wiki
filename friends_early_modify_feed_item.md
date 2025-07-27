@@ -2,13 +2,13 @@
 
 ```php
 add_filter(
-    'friends_early_modify_feed_item',
-    function (
+   'friends_early_modify_feed_item',
+    function(
         $item,
         $user_feed,
         $friend_user
     ) {
-        // Your code here
+        // Your code here.
         return $item;
     },
     10,
@@ -31,4 +31,4 @@ apply_filters( 'friends_early_modify_feed_item', $item, $user_feed, $friend_user
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

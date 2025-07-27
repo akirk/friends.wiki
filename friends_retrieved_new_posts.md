@@ -2,14 +2,14 @@
 
 ```php
 add_action(
-    'friends_retrieved_new_posts',
-    function (
+   'friends_retrieved_new_posts',
+    function(
         $user_feed,
         $new_post_ids,
         $modified_posts,
         $friend_user
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     4
@@ -32,4 +32,4 @@ do_action( 'friends_retrieved_new_posts', $user_feed, $new_post_ids, $modified_p
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

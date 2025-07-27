@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_admin_menu_settings',
-    function ( $page_type ) {
-        // Your code here
+   'friends_admin_menu_settings',
+    function( $page_type ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_admin_menu_settings', $page_type )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

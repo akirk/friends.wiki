@@ -2,14 +2,14 @@
 
 ```php
 add_filter(
-    'notify_user_about_keyword_post',
-    function (
+   'notify_user_about_keyword_post',
+    function(
         $notify_user,
         $user,
         $post,
         $keyword
     ) {
-        // Your code here
+        // Your code here.
         return $notify_user;
     },
     10,
@@ -33,4 +33,4 @@ apply_filters( 'notify_user_about_keyword_post', $notify_user, $user, $post, $ke
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

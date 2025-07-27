@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_edit_friend_table_end',
-    function ( $friend ) {
-        // Your code here
+   'friends_edit_friend_table_end',
+    function( $friend ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_edit_friend_table_end', $args['friend'] )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

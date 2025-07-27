@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_send_mail_subject',
-    function ( $subject ) {
-        // Your code here
+   'friends_send_mail_subject',
+    function( $subject ) {
+        // Your code here.
         return $subject;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_send_mail_subject', $subject )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

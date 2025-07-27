@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_notification_manager_row',
-    function ( $friend_user ) {
-        // Your code here
+   'friends_notification_manager_row',
+    function( $friend_user ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_notification_manager_row', $friend_user )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

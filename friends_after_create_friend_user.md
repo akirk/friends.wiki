@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_after_create_friend_user',
-    function ( $friend_user ) {
-        // Your code here
+   'friends_after_create_friend_user',
+    function( $friend_user ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_after_create_friend_user', $friend_user )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

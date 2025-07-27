@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_mastodon_api_username',
-    function ( $ID ) {
-        // Your code here
+   'friends_mastodon_api_username',
+    function( $ID ) {
+        // Your code here.
         return $ID;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_mastodon_api_username', $user->ID )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

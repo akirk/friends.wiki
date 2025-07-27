@@ -2,14 +2,14 @@
 
 ```php
 add_filter(
-    'friends_comments_content',
-    function (
+   'friends_comments_content',
+    function(
         $content,
         $post_id,
         $friend_user,
         $user_feed
     ) {
-        // Your code here
+        // Your code here.
         return $content;
     },
     10,
@@ -33,4 +33,4 @@ apply_filters( 'friends_comments_content', $content, $post_id, $friend_user, $us
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

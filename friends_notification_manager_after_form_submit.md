@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_notification_manager_after_form_submit',
-    function ( $friend_usernames ) {
-        // Your code here
+   'friends_notification_manager_after_form_submit',
+    function( $friend_usernames ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_notification_manager_after_form_submit', $friend_usernames )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

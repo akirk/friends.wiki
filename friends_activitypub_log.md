@@ -1,16 +1,13 @@
-
-Receive debug messages from the ActivityPub feed parser.
-
 ## Auto-generated Example
 
 ```php
 add_action(
-    'friends_activitypub_log',
-    function (
+   'friends_activitypub_log',
+    function(
         $message,
         $objects
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     2
@@ -31,4 +28,4 @@ do_action( 'friends_activitypub_log', $message, $objects )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

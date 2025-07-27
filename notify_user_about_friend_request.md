@@ -2,13 +2,13 @@
 
 ```php
 add_filter(
-    'notify_user_about_friend_request',
-    function (
+   'notify_user_about_friend_request',
+    function(
         $notify_user,
         $user,
         $friend_user
     ) {
-        // Your code here
+        // Your code here.
         return $notify_user;
     },
     10,
@@ -31,4 +31,4 @@ apply_filters( 'notify_user_about_friend_request', $notify_user, $user, $friend_
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

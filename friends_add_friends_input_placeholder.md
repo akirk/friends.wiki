@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_add_friends_input_placeholder',
-    function ( string $enter_url ) {
-        // Your code here
+   'friends_add_friends_input_placeholder',
+    function( string $enter_url ) {
+        // Your code here.
         return $enter_url;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_add_friends_input_placeholder', __( 'Enter URL', 'friend
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

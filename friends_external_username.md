@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_external_username',
-    function ( self::EXTERNAL_USERNAME ) {
-        // Your code here
+   'friends_external_username',
+    function( self::EXTERNAL_USERNAME ) {
+        // Your code here.
         return self::EXTERNAL_USERNAME;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_external_username', self::EXTERNAL_USERNAME )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

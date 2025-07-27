@@ -2,15 +2,15 @@
 
 ```php
 add_filter(
-    'friends_can_update_modified_feed_posts',
-    function (
+   'friends_can_update_modified_feed_posts',
+    function(
         bool $true,
         $item,
         $user_feed,
         $friend_user,
         $post_id
     ) {
-        // Your code here
+        // Your code here.
         return $true;
     },
     10,
@@ -35,4 +35,4 @@ apply_filters( 'friends_can_update_modified_feed_posts', true, $item, $user_feed
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

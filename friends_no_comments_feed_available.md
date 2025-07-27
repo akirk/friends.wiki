@@ -2,14 +2,14 @@
 
 ```php
 add_filter(
-    'friends_no_comments_feed_available',
-    function (
+   'friends_no_comments_feed_available',
+    function(
         string $no_comments_yet_,
         $post_id,
         $friend_user,
         $user_feed
     ) {
-        // Your code here
+        // Your code here.
         return $no_comments_yet_;
     },
     10,
@@ -33,4 +33,4 @@ apply_filters( 'friends_no_comments_feed_available', __( 'No comments yet.', 'fr
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -1,13 +1,16 @@
+
+This template contains the comments content in the footer for an article on /friends/.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
-    'friends_get_comments',
-    function (
+   'friends_get_comments',
+    function(
         $comments,
         $post_id
     ) {
-        // Your code here
+        // Your code here.
         return $comments;
     },
     10,
@@ -55,4 +58,4 @@ apply_filters(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

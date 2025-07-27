@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_http_timeout',
-    function ( int $int ) {
-        // Your code here
+   'friends_http_timeout',
+    function( int $int ) {
+        // Your code here.
         return $int;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_http_timeout', 20 )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

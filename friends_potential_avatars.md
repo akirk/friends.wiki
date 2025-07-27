@@ -5,12 +5,12 @@ This template contains the friend editor.
 
 ```php
 add_filter(
-    'friends_potential_avatars',
-    function (
+   'friends_potential_avatars',
+    function(
         array $array,
         $friend
     ) {
-        // Your code here
+        // Your code here.
         return $array;
     },
     10,
@@ -32,4 +32,4 @@ apply_filters( 'friends_potential_avatars', array(), $args['friend'] )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

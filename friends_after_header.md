@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_after_header',
-    function ( $args ) {
-        // Your code here
+   'friends_after_header',
+    function( $args ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_after_header', $args )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_unread_count',
-    function ( int $int ) {
-        // Your code here
+   'friends_unread_count',
+    function( int $int ) {
+        // Your code here.
         return $int;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_unread_count', 0 )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

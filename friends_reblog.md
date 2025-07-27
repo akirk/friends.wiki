@@ -5,14 +5,14 @@ Reblogs a post
 
 ```php
 add_filter(
-    'friends_reblog',
-    function (
+   'friends_reblog',
+    function(
         int $reblog_post_id = null,
         WP_Post $post,
         string $draft
     ) {
-        // Your code here
-        return $reblog_post_id;
+        // Your code here.
+        return null;
     },
     10,
     3
@@ -34,4 +34,4 @@ apply_filters( 'friends_reblog', null, $post, 'draft' )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

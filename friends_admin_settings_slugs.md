@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_admin_settings_slugs',
-    function ( array $string_list ) {
-        // Your code here
+   'friends_admin_settings_slugs',
+    function( array $string_list ) {
+        // Your code here.
         return $string_list;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_admin_settings_slugs', array( 'friends-settings', 'frien
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

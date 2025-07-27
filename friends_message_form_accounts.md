@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_message_form_accounts',
-    function (
+   'friends_message_form_accounts',
+    function(
         array $array,
         $friend_user
     ) {
-        // Your code here
+        // Your code here.
         return $array;
     },
     10,
@@ -59,4 +59,4 @@ apply_filters( 'friends_message_form_accounts', array(), $friend_user )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

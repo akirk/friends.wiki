@@ -2,15 +2,15 @@
 
 ```php
 add_filter(
-    'notify_about_new_friend_post',
-    function (
+   'notify_about_new_friend_post',
+    function(
         bool $true,
         $friend_user,
         $post_id,
         $user_feed,
         $keyword_match
     ) {
-        // Your code here
+        // Your code here.
         return $true;
     },
     10,
@@ -35,4 +35,4 @@ apply_filters( 'notify_about_new_friend_post', true, $friend_user, $post_id, $us
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

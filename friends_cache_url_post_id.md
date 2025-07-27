@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_cache_url_post_id',
-    function (
+   'friends_cache_url_post_id',
+    function(
         bool $false,
         string $url
     ) {
-        // Your code here
+        // Your code here.
         return $false;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_cache_url_post_id', false, $url )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

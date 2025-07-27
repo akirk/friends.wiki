@@ -2,8 +2,8 @@
 
 ```php
 add_filter(
-    'friends_send_mail',
-    function (
+   'friends_send_mail',
+    function(
         bool $true,
         $to,
         $subject,
@@ -11,7 +11,7 @@ add_filter(
         $headers,
         $attachments
     ) {
-        // Your code here
+        // Your code here.
         return $true;
     },
     10,
@@ -37,4 +37,4 @@ apply_filters( 'friends_send_mail', true, $to, $subject, $message, $headers, $at
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

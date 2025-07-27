@@ -1,6 +1,17 @@
 
 This template contains the Friends Settings.
 
+## Auto-generated Example
+
+```php
+add_action(
+   'friends_settings_before_form',
+    function() {
+        // Your code here.
+    }
+);
+```
+
 ## Files
 
 - [templates/admin/settings-wp-friendships.php:18](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L18)
@@ -20,4 +31,4 @@ do_action( 'friends_settings_before_form' )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -2,13 +2,13 @@
 
 ```php
 add_filter(
-    'mastodon_api_submit_status_text',
-    function (
+   'mastodon_api_submit_status_text',
+    function(
         $status_text,
         $in_reply_to_id,
         $visibility
     ) {
-        // Your code here
+        // Your code here.
         return $status_text;
     },
     10,
@@ -31,4 +31,4 @@ apply_filters( 'mastodon_api_submit_status_text', $status_text, $in_reply_to_id,
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

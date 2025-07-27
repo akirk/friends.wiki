@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_remote_post_ids',
-    function ( $remote_post_ids ) {
-        // Your code here
+   'friends_remote_post_ids',
+    function( $remote_post_ids ) {
+        // Your code here.
     }
 );
 ```
@@ -22,4 +22,4 @@ do_action( 'friends_remote_post_ids', $remote_post_ids )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

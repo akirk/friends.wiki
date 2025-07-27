@@ -1,17 +1,18 @@
+
+This template contains the content header menu part for an article on /friends/.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
-    'friends_share_salt',
-    function (
+   'friends_share_salt',
+    function(
         $wp_salt,
-        $page_id
+        $page_id = null
     ) {
-        // Your code here
+        // Your code here.
         return $wp_salt;
-    },
-    10,
-    2
+    }
 );
 ```
 
@@ -27,11 +28,11 @@ add_filter(
 apply_filters( 'friends_share_salt', wp_salt( 'nonce' ), $page_id )
 ```
 
-- [templates/frontend/parts/header-menu.php:21](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L21)
+- [templates/frontend/parts/header-menu.php:13](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L13)
 ```php
 apply_filters( 'friends_share_salt', wp_salt( 'nonce' ) )
 ```
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

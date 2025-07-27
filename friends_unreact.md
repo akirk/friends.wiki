@@ -1,22 +1,19 @@
-
-2764 = heart.
-
 ## Auto-generated Example
 
 ```php
 add_filter(
-    'friends_unreact',
-    function (
+   'friends_unreact',
+    function(
         $ret,
         $post_id,
         string $reaction,
-        $taxonomy_username
+        $taxonomy_username = null
     ) {
-        // Your code here
+        // Your code here.
         return $ret;
     },
     10,
-    4
+    3
 );
 ```
 
@@ -46,4 +43,4 @@ apply_filters( 'friends_unreact', null, $post_id, $reaction )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

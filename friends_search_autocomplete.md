@@ -11,12 +11,12 @@ $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.ph
 
 ```php
 add_filter(
-    'friends_search_autocomplete',
-    function (
+   'friends_search_autocomplete',
+    function(
         $results,
         $q
     ) {
-        // Your code here
+        // Your code here.
         return $results;
     },
     10,
@@ -38,4 +38,4 @@ apply_filters( 'friends_search_autocomplete', $results, $q )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -2,9 +2,9 @@
 
 ```php
 add_action(
-    'friends_user_feed_activated',
-    function ( $this ) {
-        // Your code here
+   'friends_user_feed_activated',
+    function( $this ) {
+        // Your code here.
     }
 );
 ```
@@ -47,4 +47,4 @@ do_action( 'friends_user_feed_activated', $new_feed )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

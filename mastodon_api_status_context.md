@@ -2,13 +2,13 @@
 
 ```php
 add_filter(
-    'mastodon_api_status_context',
-    function (
+   'mastodon_api_status_context',
+    function(
         $context,
         $post_id,
         $guid
     ) {
-        // Your code here
+        // Your code here.
         return $context;
     },
     10,
@@ -31,4 +31,4 @@ apply_filters( 'mastodon_api_status_context', $context, $post_id, $post->guid )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

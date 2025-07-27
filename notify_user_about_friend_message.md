@@ -2,17 +2,17 @@
 
 ```php
 add_filter(
-    'notify_user_about_friend_message',
-    function (
+   'notify_user_about_friend_message',
+    function(
         bool $true,
         $user,
-        $friend_user
+        $friend_user = null
     ) {
-        // Your code here
+        // Your code here.
         return $true;
     },
     10,
-    3
+    2
 );
 ```
 
@@ -36,4 +36,4 @@ apply_filters( 'notify_user_about_friend_message', true, $user )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

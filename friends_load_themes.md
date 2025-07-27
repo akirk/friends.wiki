@@ -25,4 +25,4 @@ do_action( 'friends_load_themes', $this->frontend )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

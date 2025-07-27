@@ -2,12 +2,12 @@
 
 ```php
 add_filter(
-    'friends_create_and_follow',
-    function (
+   'friends_create_and_follow',
+    function(
         $ret,
         $user_id
     ) {
-        // Your code here
+        // Your code here.
         return $ret;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'friends_create_and_follow', null, $user_id )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

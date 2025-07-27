@@ -2,14 +2,14 @@
 
 ```php
 add_filter(
-    'friends_parser_confidence',
-    function (
+   'friends_parser_confidence',
+    function(
         $confidence,
         $slug,
         string $link_url,
         $feed
     ) {
-        // Your code here
+        // Your code here.
         return $confidence;
     },
     10,
@@ -38,4 +38,4 @@ apply_filters( 'friends_parser_confidence', $confidence, $slug, $url, $feed )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

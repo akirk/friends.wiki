@@ -2,9 +2,9 @@
 
 ```php
 add_filter(
-    'friends_add_friend_postdata',
-    function ( $_POST ) {
-        // Your code here
+   'friends_add_friend_postdata',
+    function( $_POST ) {
+        // Your code here.
         return $_POST;
     }
 );
@@ -23,4 +23,4 @@ apply_filters( 'friends_add_friend_postdata', $_POST )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

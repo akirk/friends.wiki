@@ -2,8 +2,8 @@
 
 ```php
 add_action(
-    'notify_unknown_friend_message_received',
-    function (
+   'notify_unknown_friend_message_received',
+    function(
         $sender_name,
         $message,
         $subject,
@@ -11,7 +11,7 @@ add_action(
         $remote_url,
         $reply_to
     ) {
-        // Your code here
+        // Your code here.
     },
     10,
     6
@@ -36,4 +36,4 @@ do_action( 'notify_unknown_friend_message_received', $sender_name, $message, $su
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)
