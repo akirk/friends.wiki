@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [templates/admin/settings-wp-friendships.php:160](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L160)
+- [templates/admin/settings.php:294](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L294)
 ```php
 do_action( 'friends_settings_form_bottom' )
 ```
@@ -21,7 +21,7 @@ do_action( 'friends_settings_form_bottom' )
 do_action( 'friends_settings_form_bottom' )
 ```
 
-- [templates/admin/settings.php:274](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L274)
+- [templates/admin/settings-wp-friendships.php:160](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L160)
 ```php
 do_action( 'friends_settings_form_bottom' )
 ```

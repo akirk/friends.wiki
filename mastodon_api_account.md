@@ -5,7 +5,7 @@ add_filter(
    'mastodon_api_account',
     function(
         $ret,
-        $post_author,
+        $ID,
         $ret = null,
         $post_id = null
     ) {
@@ -20,16 +20,11 @@ add_filter(
 ## Parameters
 
 - `$ret`
-- `$post_author` Other variable names: `$ID`, `$attributedTo`, `$get_friend_user_->id`
+- `$ID` Other variable names: `$attributedTo`, `$get_friend_user_->id`, `$post_author`
 - `$ret`
 - `$post_id`
 
 ## Files
-
-- [includes/class-messages.php:767](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L767)
-```php
-apply_filters( 'mastodon_api_account', null, $message->post_author )
-```
 
 - [feed-parsers/class-feed-parser-activitypub.php:258](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L258)
 ```php
@@ -44,6 +39,11 @@ apply_filters( 'mastodon_api_account', null, $meta['attributedTo']['id'] )
 - [feed-parsers/class-feed-parser-activitypub.php:372](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L372)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
+```
+
+- [includes/class-messages.php:767](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L767)
+```php
+apply_filters( 'mastodon_api_account', null, $message->post_author )
 ```
 
 

@@ -3,7 +3,7 @@
 ```php
 add_action(
    'friends_user_feed_activated',
-    function( $this ) {
+    function( $new_feed ) {
         // Your code here.
     }
 );
@@ -11,36 +11,36 @@ add_action(
 
 ## Parameters
 
-- `$this` Other variable names: `$new_feed`, `$user_feed`
+- `$new_feed` Other variable names: `$this`, `$user_feed`
 
 ## Files
+
+- [feed-parsers/class-feed-parser-activitypub.php:1603](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1603)
+```php
+do_action( 'friends_user_feed_activated', $new_feed )
+```
 
 - [includes/class-user-feed.php:550](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L550)
 ```php
 do_action( 'friends_user_feed_activated', $this )
 ```
 
-- [includes/class-admin.php:1481](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1481)
+- [includes/class-admin.php:1482](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1482)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:1507](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1507)
+- [includes/class-admin.php:1508](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1508)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:1546](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1546)
+- [includes/class-admin.php:1547](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1547)
 ```php
 do_action( 'friends_user_feed_activated', $user_feed )
 ```
 
-- [includes/class-admin.php:1788](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1788)
-```php
-do_action( 'friends_user_feed_activated', $new_feed )
-```
-
-- [feed-parsers/class-feed-parser-activitypub.php:1565](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1565)
+- [includes/class-admin.php:1789](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1789)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```

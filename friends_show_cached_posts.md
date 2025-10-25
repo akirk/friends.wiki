@@ -16,17 +16,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-friends.php:238](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L238)
-```php
-apply_filters( 'friends_show_cached_posts', false )
-```
-
-- [includes/class-friends.php:878](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L878)
-```php
-apply_filters( 'friends_show_cached_posts', false )
-```
-
 - [includes/class-messages.php:98](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L98)
+```php
+apply_filters( 'friends_show_cached_posts', false )
+```
+
+- [includes/class-friends.php:273](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L273)
+```php
+apply_filters( 'friends_show_cached_posts', false )
+```
+
+- [includes/class-friends.php:868](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L868)
 ```php
 apply_filters( 'friends_show_cached_posts', false )
 ```

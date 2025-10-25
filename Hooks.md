@@ -6,6 +6,7 @@
 ## author-header.php
 
 - [`friends_author_header`](friends_author_header)
+- [`friends_show_author_edit`](friends_show_author_edit)
 
 ## class-access-control.php
 
@@ -18,14 +19,11 @@
 - [`friends_admin_menu_settings`](friends_admin_menu_settings)
 - [`friends_admin_settings_slugs`](friends_admin_settings_slugs)
 - [`friends_current_site_menu_top`](friends_current_site_menu_top)
-- [`friends_debug_enqueue`](friends_debug_enqueue)
 - [`friends_edit_feeds_after_form_submit`](friends_edit_feeds_after_form_submit)
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
 - [`friends_notification_manager_after_form_submit`](friends_notification_manager_after_form_submit)
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
-- [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
-- [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
 - [`friends_suggest_display_name`](friends_suggest_display_name)
 - [`friends_suggest_user_login`](friends_suggest_user_login)
@@ -47,9 +45,22 @@
 - [`friends_cache_url_post_id`](friends_cache_url_post_id)
 - [`friends_external_username`](friends_external_username)
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
+- [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
+- [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
+- [`friends_react`](friends_react)
+- [`friends_unreact`](friends_unreact)
+- [`friends_user_feed_activated`](friends_user_feed_activated)
+- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
+- [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_status_context`](mastodon_api_status_context)
+- [`notify_friend_message_received`](notify_friend_message_received)
 - [`notify_unknown_friend_message_received`](notify_unknown_friend_message_received)
 - [`pre_friends_webfinger_resolve`](pre_friends_webfinger_resolve)
+
+## class-feed-parser-simplepie.php
+
+- [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
+- [`friends_modify_feed_item`](friends_modify_feed_item)
 
 ## class-feed.php
 
@@ -58,7 +69,6 @@
 - [`friends_early_modify_feed_item`](friends_early_modify_feed_item)
 - [`friends_http_timeout`](friends_http_timeout)
 - [`friends_keyword_search_fields`](friends_keyword_search_fields)
-- [`friends_modify_feed_item`](friends_modify_feed_item)
 - [`friends_notify_keyword_match_post`](friends_notify_keyword_match_post)
 - [`friends_parser_confidence`](friends_parser_confidence)
 - [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
@@ -75,32 +85,40 @@
 - [`friends_loaded`](friends_loaded) Friends has loaded.
 - [`friends_plugin_roles`](friends_plugin_roles)
 - [`friends_pre_check_url`](friends_pre_check_url)
-- [`friends_show_cached_posts`](friends_show_cached_posts)
 
 ## class-frontend.php
 
 - [`friend_post_edit_link`](friend_post_edit_link) Allow overriding the link for editing friend posts.
 - [`friends_comments_content`](friends_comments_content)
+- [`friends_debug_enqueue`](friends_debug_enqueue)
 - [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
 - [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
 - [`friends_get_comments`](friends_get_comments) This template contains the comments content in the footer for an article on /friends/.
-- [`friends_load_theme_`](friends_load_theme_)
+- [`friends_load_theme_{$theme}`](friends_load_theme_{$theme})
 - [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
 - [`friends_search_autocomplete`](friends_search_autocomplete) $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
 - [`friends_share_salt`](friends_share_salt) This template contains the content header menu part for an article on /friends/.
-- [`friends_template_paths_theme_`](friends_template_paths_theme_)
+- [`friends_template_paths_theme_{$this}`](friends_template_paths_theme_{$this})
+
+## class-gamajo-template-loader-1-4-0.php
+
+- [`_get_template_part_{$slug}`](_get_template_part_{$slug})
+- [`get_template_part_{$slug}`](get_template_part_{$slug})
 
 ## class-messages.php
 
 - [`friends_message_form_accounts`](friends_message_form_accounts)
 - [`friends_message_read`](friends_message_read)
 - [`friends_send_direct_message`](friends_send_direct_message)
-- [`mastodon_api_account`](mastodon_api_account)
+- [`friends_show_cached_posts`](friends_show_cached_posts)
 - [`mastodon_api_status`](mastodon_api_status)
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text)
-- [`notify_friend_message_received`](notify_friend_message_received)
+
+## class-migration.php
+
+- [`friends_tag_migration_batch_size`](friends_tag_migration_batch_size)
 
 ## class-notifications.php
 
@@ -121,9 +139,8 @@
 
 ## class-reactions.php
 
+- [`friends_frontend_post_types`](friends_frontend_post_types) Allows modifying the avatar for a post.
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
-- [`friends_react`](friends_react)
-- [`friends_unreact`](friends_unreact)
 - [`friends_user_post_reaction`](friends_user_post_reaction)
 - [`friends_user_post_undo_reaction`](friends_user_post_undo_reaction)
 
@@ -132,16 +149,9 @@
 - [`friends_browser_extension_rest_info`](friends_browser_extension_rest_info)
 - [`notify_accepted_friend_request`](notify_accepted_friend_request)
 
-## class-subscription.php
-
-- [`friends_frontend_post_types`](friends_frontend_post_types) Allows modifying the avatar for a post.
-- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
-
 ## class-user-feed.php
 
 - [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
-- [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
-- [`friends_user_feed_activated`](friends_user_feed_activated)
 
 ## class-user.php
 
@@ -150,10 +160,6 @@
 - [`friends_mastodon_api_username`](friends_mastodon_api_username)
 - [`friends_pre_get_user_login_for_url`](friends_pre_get_user_login_for_url)
 - [`friends_remote_post_ids`](friends_remote_post_ids)
-
-## class-widget-friend-stats.php
-
-- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
 
 ## class-widget-friends-list.php
 
@@ -167,6 +173,10 @@
 
 - [`friends_widget_lastest_friend_list_after`](friends_widget_lastest_friend_list_after)
 
+## class-widget-starred-friends-list.php
+
+- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
+
 ## comments-content.php
 
 - [`friends_comments_form`](friends_comments_form)
@@ -174,6 +184,7 @@
 ## dashboard-widget.php
 
 - [`friends_author_avatar_url`](friends_author_avatar_url) Allows modifying the avatar for a post.
+- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post. The original author will still be displayed.
 
 ## edit-feeds.php
 
@@ -202,10 +213,6 @@
 - [`friends_post_footer_first`](friends_post_footer_first) This template contains the content footer part for an article on /friends/.
 - [`friends_post_footer_last`](friends_post_footer_last)
 
-## friend-message-received.php
-
-- [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
-
 ## header-embed.php
 
 - [`embed_head`](embed_head) Prints scripts or data in the embed template head tag.
@@ -213,7 +220,6 @@
 ## header-menu.php
 
 - [`friends_entry_dropdown_menu`](friends_entry_dropdown_menu)
-- [`friends_show_author_edit`](friends_show_author_edit)
 
 ## header-status.php
 
@@ -222,10 +228,6 @@
 ## header.php
 
 - [`friends_after_header`](friends_after_header)
-
-## keyword-match-post.php
-
-- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post. The original author will still be displayed.
 
 ## main-feed-header.php
 
@@ -244,8 +246,12 @@
 
 - [`friends_admin_tabs`](friends_admin_tabs) This template contains the Friends Settings Header.
 
-## settings-wp-friendships.php
+## settings.php
 
 - [`friends_settings_after_form`](friends_settings_after_form)
 - [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.
 - [`friends_settings_form_bottom`](friends_settings_form_bottom)
+
+## unknown-friend-message-received.php
+
+- [`friends_rewrite_mail_html`](friends_rewrite_mail_html)

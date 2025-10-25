@@ -26,12 +26,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:939](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L939)
+- [includes/class-feed.php:947](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L947)
 ```php
 apply_filters( 'friends_parser_confidence', $confidence, $slug, $link_url, $feed )
 ```
 
-- [includes/class-feed.php:959](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L959)
+- [includes/class-feed.php:967](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L967)
 ```php
 apply_filters( 'friends_parser_confidence', $confidence, $slug, $url, $feed )
 ```

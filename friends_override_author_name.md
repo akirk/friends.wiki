@@ -27,6 +27,11 @@ add_filter(
 
 ## Files
 
+- [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
+```
+
 - [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
 ```php
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
@@ -35,11 +40,6 @@ apply_filters( 'friends_override_author_name', '', $args['author']->display_name
 - [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
 ```php
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
-```
-
-- [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
-```php
-apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
 ```
 
 - [templates/frontend/parts/header-status.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L30)
