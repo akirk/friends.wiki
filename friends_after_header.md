@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [templates/frontend/header.php:103](https://github.com/akirk/friends/blob/main/templates/frontend/header.php#L103)
+- [templates/frontend/header.php:104](https://github.com/akirk/friends/blob/main/templates/frontend/header.php#L104)
 ```php
 do_action( 'friends_after_header', $args )
 ```
