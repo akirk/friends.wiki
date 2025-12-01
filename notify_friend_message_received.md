@@ -29,7 +29,7 @@ add_action(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:524](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L524)
+- [feed-parsers/class-feed-parser-activitypub.php:532](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L532)
 ```php
 do_action( 'notify_friend_message_received', $friend_user, $message, $subject, $actor_url, $remote_url, $reply_to )
 ```

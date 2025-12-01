@@ -22,6 +22,7 @@
 - [`friends_edit_feeds_after_form_submit`](friends_edit_feeds_after_form_submit)
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
+- [`friends_migrations_debug`](friends_migrations_debug) Hook to add debug information to the migrations page.
 - [`friends_notification_manager_after_form_submit`](friends_notification_manager_after_form_submit)
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
@@ -118,6 +119,9 @@
 
 ## class-migration.php
 
+- [`friends_ap_attributed_to_migration_batch_size`](friends_ap_attributed_to_migration_batch_size)
+- [`friends_ap_feeds_link_batch_size`](friends_ap_feeds_link_batch_size)
+- [`friends_migration_debug_{$migration_id}`](friends_migration_debug_{$migration_id}) Hook to output debug content for a specific migration via AJAX.
 - [`friends_tag_migration_batch_size`](friends_tag_migration_batch_size)
 
 ## class-notifications.php

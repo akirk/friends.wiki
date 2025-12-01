@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'friends_friend_private_feed_url', $comments_url, $friend_user )
 ```
 
-- [includes/class-user-feed.php:95](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L95)
+- [includes/class-user-feed.php:101](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L101)
 ```php
 apply_filters( 'friends_friend_private_feed_url', $feed_url, $friend_user )
 ```

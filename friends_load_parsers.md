@@ -18,7 +18,7 @@ add_action( 'friends_load_parsers', function( Friends\Feed $friends_feed ) {
 
 ## Files
 
-- [includes/class-friends.php:168](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L168)
+- [includes/class-friends.php:169](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L169)
 ```php
 do_action( 'friends_load_parsers', $this->feed )
 ```

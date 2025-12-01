@@ -21,12 +21,12 @@ add_filter(
 apply_filters( 'friends_show_cached_posts', false )
 ```
 
-- [includes/class-friends.php:273](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L273)
+- [includes/class-friends.php:276](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L276)
 ```php
 apply_filters( 'friends_show_cached_posts', false )
 ```
 
-- [includes/class-friends.php:868](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L868)
+- [includes/class-friends.php:877](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L877)
 ```php
 apply_filters( 'friends_show_cached_posts', false )
 ```

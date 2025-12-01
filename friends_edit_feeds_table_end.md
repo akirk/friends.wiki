@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [templates/admin/edit-feeds.php:315](https://github.com/akirk/friends/blob/main/templates/admin/edit-feeds.php#L315)
+- [templates/admin/edit-feeds.php:357](https://github.com/akirk/friends/blob/main/templates/admin/edit-feeds.php#L357)
 ```php
 do_action( 'friends_edit_feeds_table_end', $args['friend'] )
 ```

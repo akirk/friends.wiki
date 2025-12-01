@@ -23,7 +23,7 @@ add_action(
 
 ## Files
 
-- [includes/class-admin.php:3205](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3205)
+- [includes/class-admin.php:3210](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3210)
 ```php
 do_action( 'friends_current_site_menu_top', $wp_menu, $my_url, $my_admin_url )
 ```

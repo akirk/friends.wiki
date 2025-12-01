@@ -20,23 +20,23 @@ add_filter(
 ## Parameters
 
 - `$ret`
-- `$ID` Other variable names: `$attributedTo`, `$get_friend_user_->id`, `$post_author`
+- `$ID` Other variable names: `$attributed_to_url`, `$get_friend_user_->id`, `$post_author`
 - `$ret`
 - `$post_id`
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:258](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L258)
+- [feed-parsers/class-feed-parser-activitypub.php:269](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L269)
 ```php
 apply_filters( 'mastodon_api_account', null, $friend_user->ID, null, $post_id )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:264](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L264)
+- [feed-parsers/class-feed-parser-activitypub.php:274](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L274)
 ```php
-apply_filters( 'mastodon_api_account', null, $meta['attributedTo']['id'] )
+apply_filters( 'mastodon_api_account', null, $attributed_to_url )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:372](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L372)
+- [feed-parsers/class-feed-parser-activitypub.php:380](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L380)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 ```

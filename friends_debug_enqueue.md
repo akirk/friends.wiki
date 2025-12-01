@@ -34,12 +34,12 @@ apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUG
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
 
-- [includes/class-admin.php:314](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L314)
+- [includes/class-admin.php:319](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L319)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
 
-- [includes/class-admin.php:339](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L339)
+- [includes/class-admin.php:344](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L344)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```

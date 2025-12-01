@@ -21,12 +21,12 @@ add_action(
 
 ## Files
 
-- [templates/admin/edit-feeds.php:91](https://github.com/akirk/friends/blob/main/templates/admin/edit-feeds.php#L91)
+- [templates/admin/edit-feeds.php:133](https://github.com/akirk/friends/blob/main/templates/admin/edit-feeds.php#L133)
 ```php
 do_action( 'friends_feed_list_item', $feed, $term_id )
 ```
 
-- [templates/admin/edit-feeds.php:144](https://github.com/akirk/friends/blob/main/templates/admin/edit-feeds.php#L144)
+- [templates/admin/edit-feeds.php:186](https://github.com/akirk/friends/blob/main/templates/admin/edit-feeds.php#L186)
 ```php
 do_action( 'friends_feed_list_item', isset( $feed ) ? $feed : array(), 'new' )
 ```

@@ -21,22 +21,22 @@ add_action(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:1617](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1617)
+- [feed-parsers/class-feed-parser-activitypub.php:1759](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1759)
 ```php
 do_action( 'friends_process_feed_item_submit', $new_feed, $feed )
 ```
 
-- [includes/class-admin.php:1483](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1483)
+- [includes/class-admin.php:1488](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1488)
 ```php
 do_action( 'friends_process_feed_item_submit', $new_feed, $feed )
 ```
 
-- [includes/class-admin.php:1522](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1522)
+- [includes/class-admin.php:1527](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1527)
 ```php
 do_action( 'friends_process_feed_item_submit', $new_feed, $feed )
 ```
 
-- [includes/class-admin.php:1553](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1553)
+- [includes/class-admin.php:1558](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1558)
 ```php
 do_action( 'friends_process_feed_item_submit', $user_feed, $feed )
 ```
