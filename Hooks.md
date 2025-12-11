@@ -22,7 +22,6 @@
 - [`friends_edit_feeds_after_form_submit`](friends_edit_feeds_after_form_submit)
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
-- [`friends_migrations_debug`](friends_migrations_debug) Hook to add debug information to the migrations page.
 - [`friends_notification_manager_after_form_submit`](friends_notification_manager_after_form_submit)
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
@@ -68,6 +67,7 @@
 - [`friends_available_feeds`](friends_available_feeds)
 - [`friends_can_update_modified_feed_posts`](friends_can_update_modified_feed_posts)
 - [`friends_early_modify_feed_item`](friends_early_modify_feed_item)
+- [`friends_feed_badge`](friends_feed_badge) Filter the badge displayed for a feed.
 - [`friends_http_timeout`](friends_http_timeout)
 - [`friends_keyword_search_fields`](friends_keyword_search_fields)
 - [`friends_notify_keyword_match_post`](friends_notify_keyword_match_post)
@@ -192,9 +192,11 @@
 
 ## edit-feeds.php
 
+- [`friends_edit_feed_content_top`](friends_edit_feed_content_top) Action to add content at the top of the feed edit section.
 - [`friends_edit_feeds_after_form`](friends_edit_feeds_after_form)
 - [`friends_edit_feeds_table_end`](friends_edit_feeds_table_end)
 - [`friends_feed_list_item`](friends_feed_list_item)
+- [`friends_feed_list_title`](friends_feed_list_title) Filter the feed title displayed in the feed list.
 
 ## edit-friend.php
 
@@ -240,6 +242,10 @@
 ## message-form.php
 
 - [`friends_message_form`](friends_message_form)
+
+## migrations.php
+
+- [`friends_migrations_debug`](friends_migrations_debug) Hook to add debug information to the migrations page.
 
 ## notification-manager.php
 

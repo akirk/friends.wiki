@@ -19,9 +19,9 @@ add_action(
 
 ## Files
 
-- [includes/class-admin.php:3828](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3828)
+- [templates/admin/migrations.php:99](https://github.com/akirk/friends/blob/main/templates/admin/migrations.php#L99)
 ```php
-do_action( 'friends_migrations_debug', $statuses )
+do_action( 'friends_migrations_debug', $args['statuses'] )
 ```
 
 

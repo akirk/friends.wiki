@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:1081](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1081)
+- [includes/class-feed.php:1079](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1079)
 ```php
 apply_filters( 'friends_available_feeds', $available_feeds, $url )
 ```

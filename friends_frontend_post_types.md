@@ -105,12 +105,12 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-feed.php:1214](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1214)
+- [includes/class-feed.php:1212](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1212)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-feed.php:1253](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1253)
+- [includes/class-feed.php:1251](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1251)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

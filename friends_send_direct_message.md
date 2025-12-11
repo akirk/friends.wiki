@@ -30,7 +30,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:567](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L567)
+- [includes/class-messages.php:566](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L566)
 ```php
 apply_filters( 'friends_send_direct_message', null, $friend_user, $to, $message, $subject, $reply_to_post_id )
 ```

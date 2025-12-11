@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-simplepie.php:435](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L435)
+- [feed-parsers/class-feed-parser-simplepie.php:448](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L448)
 ```php
 apply_filters( 'friends_friend_private_feed_url', $comments_url, $friend_user )
 ```
 
-- [includes/class-user-feed.php:101](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L101)
+- [includes/class-user-feed.php:100](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L100)
 ```php
 apply_filters( 'friends_friend_private_feed_url', $feed_url, $friend_user )
 ```

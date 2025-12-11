@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:98](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L98)
+- [includes/class-messages.php:97](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L97)
 ```php
 apply_filters( 'friends_show_cached_posts', false )
 ```
