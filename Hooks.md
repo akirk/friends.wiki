@@ -121,6 +121,7 @@
 
 - [`friends_ap_attributed_to_migration_batch_size`](friends_ap_attributed_to_migration_batch_size)
 - [`friends_ap_feeds_link_batch_size`](friends_ap_feeds_link_batch_size)
+- [`friends_external_attributed_to_batch_size`](friends_external_attributed_to_batch_size)
 - [`friends_migration_debug_{$migration_id}`](friends_migration_debug_{$migration_id}) Hook to output debug content for a specific migration via AJAX.
 - [`friends_tag_migration_batch_size`](friends_tag_migration_batch_size)
 
@@ -143,7 +144,7 @@
 
 ## class-reactions.php
 
-- [`friends_frontend_post_types`](friends_frontend_post_types) Allows modifying the avatar for a post.
+- [`friends_frontend_post_types`](friends_frontend_post_types) Allows modifying the author URL for a post.
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
 - [`friends_user_post_reaction`](friends_user_post_reaction)
 - [`friends_user_post_undo_reaction`](friends_user_post_undo_reaction)
@@ -229,6 +230,7 @@
 
 ## header-status.php
 
+- [`friends_author_url`](friends_author_url) Allows modifying the author URL for a post.
 - [`friends_post_author_meta`](friends_post_author_meta)
 
 ## header.php

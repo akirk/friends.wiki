@@ -1,5 +1,5 @@
 
-Allows modifying the avatar for a post.
+Allows modifying the author URL for a post.
 
 ## Auto-generated Example
 
@@ -7,20 +7,20 @@ Allows modifying the avatar for a post.
 add_filter(
    'friends_frontend_post_types',
     function(
-        string $avatar,
-        string $friend_user = null,
+        string $author_url,
+        Friends\User $friend_user = null,
         int $post_id = null
     ) {
         // Your code here.
-        return $avatar;
+        return $author_url;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$avatar` The avatar.
-- *`string`* `$friend_user` The friend user if any.
+- *`string`* `$author_url` The author URL.
+- *`Friends\User`* `$friend_user` The friend user if any.
 - *`int`* `$post_id` The post ID.
 
 ## Files
@@ -90,17 +90,17 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:901](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L901)
+- [includes/class-friends.php:902](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L902)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:945](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L945)
+- [includes/class-friends.php:946](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L946)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:1065](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1065)
+- [includes/class-friends.php:1066](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1066)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -155,22 +155,22 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header-status.php:49](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L49)
+- [templates/frontend/parts/header-status.php:58](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L58)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header-status.php:66](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L66)
+- [templates/frontend/parts/header-status.php:79](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L79)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header.php:49](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L49)
+- [templates/frontend/parts/header.php:57](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L57)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header.php:61](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L61)
+- [templates/frontend/parts/header.php:69](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L69)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
