@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [templates/frontend/author-header.php:116](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L116)
+- [templates/frontend/author-header.php:215](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L215)
 ```php
 apply_filters( 'friends_show_author_edit', true, $args['friend_user'] )
 ```
