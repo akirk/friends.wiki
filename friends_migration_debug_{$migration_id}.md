@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [includes/class-migration.php:630](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L630)
+- [includes/class-migration.php:649](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L649)
 ```php
 do_action( 'friends_migration_debug_' . $migration_id, $status )
 ```

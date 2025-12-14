@@ -123,6 +123,7 @@
 - [`friends_ap_feeds_link_batch_size`](friends_ap_feeds_link_batch_size)
 - [`friends_external_attributed_to_batch_size`](friends_external_attributed_to_batch_size)
 - [`friends_migration_debug_{$migration_id}`](friends_migration_debug_{$migration_id}) Hook to output debug content for a specific migration via AJAX.
+- [`friends_replies_batch_size`](friends_replies_batch_size)
 - [`friends_tag_migration_batch_size`](friends_tag_migration_batch_size)
 
 ## class-notifications.php
