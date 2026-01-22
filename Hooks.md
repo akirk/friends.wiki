@@ -44,6 +44,7 @@
 - [`friends_activitypub_log`](friends_activitypub_log)
 - [`friends_cache_url_post_id`](friends_cache_url_post_id)
 - [`friends_external_username`](friends_external_username)
+- [`friends_frontend_post_types`](friends_frontend_post_types) Allows modifying the author URL for a post.
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
 - [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
@@ -145,7 +146,6 @@
 
 ## class-reactions.php
 
-- [`friends_frontend_post_types`](friends_frontend_post_types) Allows modifying the author URL for a post.
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
 - [`friends_user_post_reaction`](friends_user_post_reaction)
 - [`friends_user_post_undo_reaction`](friends_user_post_undo_reaction)
@@ -163,6 +163,7 @@
 
 - [`friend_user_role_name`](friend_user_role_name)
 - [`friends_after_create_friend_user`](friends_after_create_friend_user)
+- [`friends_author_post_type`](friends_author_post_type)
 - [`friends_mastodon_api_username`](friends_mastodon_api_username)
 - [`friends_pre_get_user_login_for_url`](friends_pre_get_user_login_for_url)
 - [`friends_remote_post_ids`](friends_remote_post_ids)

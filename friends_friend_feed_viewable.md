@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:1378](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1378)
+- [includes/class-frontend.php:1400](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1400)
 ```php
 apply_filters( 'friends_friend_feed_viewable', false, isset( $pagename_parts[0] ) ? $pagename_parts[0] : false )
 ```

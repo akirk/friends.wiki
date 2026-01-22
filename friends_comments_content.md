@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:850](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L850)
+- [includes/class-frontend.php:851](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L851)
 ```php
 apply_filters( 'friends_comments_content', $content, $post_id, $friend_user, $user_feed )
 ```
