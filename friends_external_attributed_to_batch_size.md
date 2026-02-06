@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-migration.php:1995](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L1995)
+- [includes/class-migration.php:2006](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L2006)
 ```php
 apply_filters( 'friends_external_attributed_to_batch_size', 5 )
 ```

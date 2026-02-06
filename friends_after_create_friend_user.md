@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-user.php:139](https://github.com/akirk/friends/blob/main/includes/class-user.php#L139)
+- [includes/class-user.php:144](https://github.com/akirk/friends/blob/main/includes/class-user.php#L144)
 ```php
 do_action( 'friends_after_create_friend_user', $friend_user )
 ```
