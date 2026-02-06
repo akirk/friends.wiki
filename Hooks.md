@@ -63,6 +63,11 @@
 - [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
 - [`friends_modify_feed_item`](friends_modify_feed_item)
 
+## class-feed-parser.php
+
+- [`friends_tracking_parameter_prefixes`](friends_tracking_parameter_prefixes) Filter the list of tracking parameter prefixes to strip from URLs.
+- [`friends_tracking_parameters`](friends_tracking_parameters) Filter the list of exact tracking parameters to strip from URLs.
+
 ## class-feed.php
 
 - [`friends_available_feeds`](friends_available_feeds)
