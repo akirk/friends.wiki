@@ -31,12 +31,12 @@ add_filter(
 apply_filters( 'friends_react', null, $post_id, $reaction )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:1999](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1999)
+- [feed-parsers/class-feed-parser-activitypub.php:2004](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2004)
 ```php
 apply_filters( 'friends_react', null, $post_id, '2b50', $taxonomy_username )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:3145](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3145)
+- [feed-parsers/class-feed-parser-activitypub.php:3150](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3150)
 ```php
 apply_filters( 'friends_react', null, $post_id, $reaction )
 ```

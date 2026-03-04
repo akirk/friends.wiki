@@ -36,12 +36,12 @@ apply_filters( 'mastodon_api_account', null, $message->post_author )
 apply_filters( 'mastodon_api_account', null, $friend_user->ID, null, $post_id )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:286](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L286)
+- [feed-parsers/class-feed-parser-activitypub.php:310](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L310)
 ```php
 apply_filters( 'mastodon_api_account', null, $attributed_to_url )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:553](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L553)
+- [feed-parsers/class-feed-parser-activitypub.php:555](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L555)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 ```
