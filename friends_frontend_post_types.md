@@ -185,7 +185,7 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:3674](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3674)
+- [feed-parsers/class-feed-parser-activitypub.php:3678](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3678)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

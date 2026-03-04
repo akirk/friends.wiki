@@ -31,7 +31,7 @@ do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:2082](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2082)
+- [feed-parsers/class-feed-parser-activitypub.php:2086](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2086)
 ```php
 do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 ```
