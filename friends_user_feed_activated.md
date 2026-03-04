@@ -11,11 +11,26 @@ add_action(
 
 ## Parameters
 
-- `$new_feed` Other variable names: `$this`, `$user_feed`
+- `$new_feed` Other variable names: `$user_feed`, `$this`
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:2059](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2059)
+- [includes/class-admin.php:1486](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1486)
+```php
+do_action( 'friends_user_feed_activated', $new_feed )
+```
+
+- [includes/class-admin.php:1512](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1512)
+```php
+do_action( 'friends_user_feed_activated', $new_feed )
+```
+
+- [includes/class-admin.php:1551](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1551)
+```php
+do_action( 'friends_user_feed_activated', $user_feed )
+```
+
+- [includes/class-admin.php:1793](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1793)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
@@ -25,22 +40,7 @@ do_action( 'friends_user_feed_activated', $new_feed )
 do_action( 'friends_user_feed_activated', $this )
 ```
 
-- [includes/class-admin.php:1487](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1487)
-```php
-do_action( 'friends_user_feed_activated', $new_feed )
-```
-
-- [includes/class-admin.php:1513](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1513)
-```php
-do_action( 'friends_user_feed_activated', $new_feed )
-```
-
-- [includes/class-admin.php:1552](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1552)
-```php
-do_action( 'friends_user_feed_activated', $user_feed )
-```
-
-- [includes/class-admin.php:1794](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1794)
+- [feed-parsers/class-feed-parser-activitypub.php:2059](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2059)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```

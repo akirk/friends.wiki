@@ -26,7 +26,7 @@ apply_filters( 'friends_show_cached_posts', false )
 apply_filters( 'friends_show_cached_posts', false )
 ```
 
-- [includes/class-friends.php:855](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L855)
+- [includes/class-friends.php:856](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L856)
 ```php
 apply_filters( 'friends_show_cached_posts', false )
 ```

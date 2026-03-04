@@ -1,36 +1,24 @@
-
-This template contains the Friends Settings Header.
-
 ## Auto-generated Example
 
 ```php
 add_filter(
    'friends_admin_tabs',
-    function( array $string_list ) {
+    function( $friends_tabs ) {
         // Your code here.
-        return $string_list;
+        return $friends_tabs;
     }
 );
 ```
 
 ## Parameters
 
-- *`array`* `$string_list`
+- `$friends_tabs`
 
 ## Files
 
-- [templates/admin/settings-header.php:9](https://github.com/akirk/friends/blob/main/templates/admin/settings-header.php#L9)
+- [templates/admin/settings-header.php:16](https://github.com/akirk/friends/blob/main/templates/admin/settings-header.php#L16)
 ```php
-apply_filters(
-		'friends_admin_tabs',
-		array(
-			__( 'Welcome', 'friends' )       => 'friends',
-			__( 'Settings' )                 => 'friends-settings', // phpcs:ignore WordPress.WP.I18n.MissingArgDomain
-			__( 'Friendships', 'friends' )   => 'friends-wp-friendships',
-			__( 'Notifications', 'friends' ) => 'friends-notification-manager',
-			__( 'Import/Export', 'friends' ) => 'friends-import-export',
-		)
-	)
+apply_filters( 'friends_admin_tabs', $friends_tabs )
 ```
 
 

@@ -19,12 +19,12 @@ add_action(
 do_action( 'friends_settings_before_form' )
 ```
 
-- [templates/admin/import-export.php:8](https://github.com/akirk/friends/blob/main/templates/admin/import-export.php#L8)
+- [templates/admin/settings-wp-friendships.php:18](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L18)
 ```php
 do_action( 'friends_settings_before_form' )
 ```
 
-- [templates/admin/settings-wp-friendships.php:18](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L18)
+- [templates/admin/import-export.php:8](https://github.com/akirk/friends/blob/main/templates/admin/import-export.php#L8)
 ```php
 do_action( 'friends_settings_before_form' )
 ```

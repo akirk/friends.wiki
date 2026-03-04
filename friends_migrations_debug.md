@@ -19,7 +19,7 @@ add_action(
 
 ## Files
 
-- [templates/admin/migrations.php:99](https://github.com/akirk/friends/blob/main/templates/admin/migrations.php#L99)
+- [templates/admin/migrations.php:104](https://github.com/akirk/friends/blob/main/templates/admin/migrations.php#L104)
 ```php
 do_action( 'friends_migrations_debug', $args['statuses'] )
 ```

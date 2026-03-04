@@ -1,5 +1,5 @@
 
-Allows overriding the authorname for a post. The original author will still be displayed.
+Allows overriding the authorname for a post.
 
 ## Auto-generated Example
 
@@ -27,11 +27,6 @@ add_filter(
 
 ## Files
 
-- [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
-```php
-apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
-```
-
 - [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
 ```php
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
@@ -42,12 +37,17 @@ apply_filters( 'friends_override_author_name', '', $args['author']->display_name
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
 ```
 
-- [templates/frontend/parts/header-status.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L30)
+- [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
+```
+
+- [templates/frontend/parts/header.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L30)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 ```
 
-- [templates/frontend/parts/header.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L30)
+- [templates/frontend/parts/header-status.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L30)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 ```

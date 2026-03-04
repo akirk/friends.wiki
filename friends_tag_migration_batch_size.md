@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-migration.php:852](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L852)
+- [includes/class-migration.php:972](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L972)
 ```php
 apply_filters( 'friends_tag_migration_batch_size', 100 )
 ```
