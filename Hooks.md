@@ -54,6 +54,7 @@
 - [`friends_cache_url_post_id`](friends_cache_url_post_id)
 - [`friends_external_username`](friends_external_username)
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
+- [`friends_is_known_activitypub_host`](friends_is_known_activitypub_host)
 - [`mastodon_api_status_context`](mastodon_api_status_context)
 - [`notify_unknown_friend_message_received`](notify_unknown_friend_message_received)
 - [`pre_friends_webfinger_resolve`](pre_friends_webfinger_resolve)
