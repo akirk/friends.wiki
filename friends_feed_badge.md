@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:1357](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1357)
+- [includes/class-feed.php:1299](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1299)
 ```php
 apply_filters( 'friends_feed_badge', $badge, $user_feed, $parser_slug )
 ```

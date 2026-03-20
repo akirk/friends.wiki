@@ -8,14 +8,8 @@
 - [`friends_author_header`](friends_author_header)
 - [`friends_show_author_edit`](friends_show_author_edit)
 
-## class-access-control.php
-
-- [`notify_new_friend_request`](notify_new_friend_request)
-
 ## class-admin.php
 
-- [`friends_add_friend_postdata`](friends_add_friend_postdata)
-- [`friends_add_friends_input_placeholder`](friends_add_friends_input_placeholder)
 - [`friends_admin_menu_settings`](friends_admin_menu_settings)
 - [`friends_admin_settings_slugs`](friends_admin_settings_slugs)
 - [`friends_current_site_menu_top`](friends_current_site_menu_top)
@@ -28,8 +22,6 @@
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
 - [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
-- [`friends_suggest_display_name`](friends_suggest_display_name)
-- [`friends_suggest_user_login`](friends_suggest_user_login)
 - [`friends_unread_count`](friends_unread_count)
 - [`friends_user_feed_activated`](friends_user_feed_activated)
 - [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
@@ -56,6 +48,7 @@
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
 - [`friends_is_known_activitypub_host`](friends_is_known_activitypub_host)
 - [`mastodon_api_status_context`](mastodon_api_status_context)
+- [`notify_friend_message_received`](notify_friend_message_received)
 - [`notify_unknown_friend_message_received`](notify_unknown_friend_message_received)
 - [`pre_friends_webfinger_resolve`](pre_friends_webfinger_resolve)
 
@@ -119,13 +112,14 @@
 - [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_status`](mastodon_api_status)
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text)
-- [`notify_friend_message_received`](notify_friend_message_received)
 
 ## class-migration.php
 
 - [`friends_ap_attributed_to_migration_batch_size`](friends_ap_attributed_to_migration_batch_size)
 - [`friends_ap_feeds_link_batch_size`](friends_ap_feeds_link_batch_size)
 - [`friends_external_attributed_to_batch_size`](friends_external_attributed_to_batch_size)
+- [`friends_feeds_term_children_batch_size`](friends_feeds_term_children_batch_size)
+- [`friends_friend_user_conversion_batch_size`](friends_friend_user_conversion_batch_size)
 - [`friends_migration_debug_{$migration_id}`](friends_migration_debug_{$migration_id}) Hook to output debug content for a specific migration via AJAX.
 - [`friends_replies_batch_size`](friends_replies_batch_size)
 - [`friends_tag_migration_batch_size`](friends_tag_migration_batch_size)
@@ -134,10 +128,8 @@
 
 - [`friends_send_mail`](friends_send_mail)
 - [`friends_send_mail_subject`](friends_send_mail_subject)
-- [`notify_user_about_accepted_friend_request`](notify_user_about_accepted_friend_request)
 - [`notify_user_about_friend_message`](notify_user_about_friend_message)
 - [`notify_user_about_friend_post`](notify_user_about_friend_post)
-- [`notify_user_about_friend_request`](notify_user_about_friend_request)
 - [`notify_user_about_keyword_post`](notify_user_about_keyword_post)
 - [`notify_user_about_lost_follower`](notify_user_about_lost_follower)
 - [`notify_user_about_new_follower`](notify_user_about_new_follower)
@@ -158,17 +150,14 @@
 ## class-rest.php
 
 - [`friends_browser_extension_rest_info`](friends_browser_extension_rest_info)
-- [`notify_accepted_friend_request`](notify_accepted_friend_request)
 
 ## class-user-feed.php
 
 - [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
-- [`friends_friend_private_feed_url`](friends_friend_private_feed_url)
 
 ## class-user.php
 
 - [`friend_user_role_name`](friend_user_role_name)
-- [`friends_after_create_friend_user`](friends_after_create_friend_user)
 - [`friends_author_post_type`](friends_author_post_type)
 - [`friends_mastodon_api_username`](friends_mastodon_api_username)
 - [`friends_pre_get_user_login_for_url`](friends_pre_get_user_login_for_url)
@@ -265,7 +254,7 @@
 
 ## settings-header.php
 
-- [`friends_admin_tabs`](friends_admin_tabs)
+- [`friends_admin_tabs`](friends_admin_tabs) This template contains the Friends Settings Header.
 
 ## settings.php
 

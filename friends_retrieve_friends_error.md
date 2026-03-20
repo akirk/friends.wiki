@@ -23,12 +23,12 @@ add_action(
 
 ## Files
 
-- [includes/class-feed.php:223](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L223)
+- [includes/class-feed.php:220](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L220)
 ```php
 do_action( 'friends_retrieve_friends_error', $user_feed, $error, $friend_user )
 ```
 
-- [includes/class-feed.php:233](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L233)
+- [includes/class-feed.php:230](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L230)
 ```php
 do_action( 'friends_retrieve_friends_error', $user_feed, $items, $friend_user )
 ```

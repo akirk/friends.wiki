@@ -22,37 +22,27 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:191](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L191)
+- [includes/class-messages.php:358](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L358)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $friend_user )
 ```
 
-- [includes/class-messages.php:224](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L224)
-```php
-apply_filters( 'friends_message_form_accounts', array(), $friend_user )
-```
-
-- [includes/class-messages.php:458](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L458)
-```php
-apply_filters( 'friends_message_form_accounts', array(), $friend_user )
-```
-
-- [includes/class-messages.php:478](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L478)
+- [includes/class-messages.php:378](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L378)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $args['friend_user'] )
 ```
 
-- [includes/class-messages.php:495](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L495)
+- [includes/class-messages.php:395](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L395)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $args['friend_user'] )
 ```
 
-- [includes/class-messages.php:525](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L525)
+- [includes/class-messages.php:425](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L425)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $args['friend_user'] )
 ```
 
-- [includes/class-messages.php:558](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L558)
+- [includes/class-messages.php:449](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L449)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $friend_user )
 ```

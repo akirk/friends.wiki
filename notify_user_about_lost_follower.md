@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:528](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L528)
+- [includes/class-notifications.php:436](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L436)
 ```php
 apply_filters( 'notify_user_about_lost_follower', true, $user, $actor, $follower )
 ```

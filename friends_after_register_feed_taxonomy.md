@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [includes/class-user-feed.php:602](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L602)
+- [includes/class-user-feed.php:571](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L571)
 ```php
 do_action( 'friends_after_register_feed_taxonomy' )
 ```

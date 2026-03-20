@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:184](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L184)
+- [includes/class-notifications.php:182](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L182)
 ```php
 apply_filters( 'notify_user_about_keyword_post', $notify_user, $user, $post, $keyword )
 ```
