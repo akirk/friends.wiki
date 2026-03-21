@@ -17,6 +17,7 @@
 - [`friends_edit_feeds_after_form_submit`](friends_edit_feeds_after_form_submit)
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
+- [`friends_news_entries`](friends_news_entries)
 - [`friends_notification_manager_after_form_submit`](friends_notification_manager_after_form_submit)
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
@@ -254,7 +255,7 @@
 
 ## settings-header.php
 
-- [`friends_admin_tabs`](friends_admin_tabs) This template contains the Friends Settings Header.
+- [`friends_admin_tabs`](friends_admin_tabs)
 
 ## settings.php
 
