@@ -27,6 +27,11 @@ add_filter(
 
 ## Files
 
+- [includes/class-frontend.php:601](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L601)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, $block->context['postId'] )
+```
+
 - [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
 ```php
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )

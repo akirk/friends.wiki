@@ -93,6 +93,7 @@
 - [`friends_get_comments`](friends_get_comments) This template contains the comments content in the footer for an article on /friends/.
 - [`friends_load_theme_{$theme}`](friends_load_theme_{$theme})
 - [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
+- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post.
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
 - [`friends_search_autocomplete`](friends_search_autocomplete) $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
@@ -233,7 +234,6 @@
 
 ## keyword-match-post.php
 
-- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post.
 - [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
 
 ## main-feed-header.php

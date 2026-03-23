@@ -21,7 +21,7 @@ add_action(
 
 ## Files
 
-- [widgets/class-widget-friend-stats.php:132](https://github.com/akirk/friends/blob/main/widgets/class-widget-friend-stats.php#L132)
+- [widgets/class-widget-friend-stats.php:140](https://github.com/akirk/friends/blob/main/widgets/class-widget-friend-stats.php#L140)
 ```php
 do_action( 'friends_widget_starred_friend_list_after', $this, $args )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:1442](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1442)
+- [includes/class-frontend.php:1742](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1742)
 ```php
 apply_filters( 'friends_share_salt', wp_salt( 'nonce' ), $page_id )
 ```
