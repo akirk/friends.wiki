@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:3526](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3526)
+- [feed-parsers/class-feed-parser-activitypub.php:3527](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3527)
 ```php
 apply_filters( 'mastodon_api_status_context', $context, $post_id, $post->guid )
 ```

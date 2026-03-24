@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:3751](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3751)
+- [feed-parsers/class-feed-parser-activitypub.php:3752](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3752)
 ```php
 apply_filters( 'friends_is_known_activitypub_host', false, $host )
 ```

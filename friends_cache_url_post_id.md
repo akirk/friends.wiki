@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:2523](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2523)
+- [feed-parsers/class-feed-parser-activitypub.php:2524](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2524)
 ```php
 apply_filters( 'friends_cache_url_post_id', false, $url )
 ```
