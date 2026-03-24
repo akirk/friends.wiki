@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-blocks.php:1455](https://github.com/akirk/friends/blob/main/includes/class-blocks.php#L1455)
+- [includes/class-blocks.php:1462](https://github.com/akirk/friends/blob/main/includes/class-blocks.php#L1462)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

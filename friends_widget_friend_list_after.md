@@ -26,7 +26,7 @@ add_action(
 do_action( 'friends_widget_friend_list_after', $this, $args )
 ```
 
-- [widgets/class-widget-friends-list.php:163](https://github.com/akirk/friends/blob/main/widgets/class-widget-friends-list.php#L163)
+- [widgets/class-widget-friends-list.php:169](https://github.com/akirk/friends/blob/main/widgets/class-widget-friends-list.php#L169)
 ```php
 do_action( 'friends_widget_friend_list_after', $this, $args )
 ```
