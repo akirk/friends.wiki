@@ -21,7 +21,7 @@ add_filter( 'friend_post_edit_link', function( $link, $original_link ) {
 
 ## Files
 
-- [includes/class-frontend.php:1531](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1531)
+- [includes/class-frontend.php:1612](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1612)
 ```php
 apply_filters( 'friend_post_edit_link', $new_link, $link )
 ```
