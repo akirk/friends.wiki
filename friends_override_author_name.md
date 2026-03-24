@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:601](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L601)
+- [includes/class-frontend.php:604](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L604)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, $block->context['postId'] )
 ```

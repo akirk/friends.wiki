@@ -31,17 +31,17 @@ add_filter(
 apply_filters( 'mastodon_api_account', null, $message->post_author )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:281](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L281)
+- [feed-parsers/class-feed-parser-activitypub.php:288](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L288)
 ```php
 apply_filters( 'mastodon_api_account', null, $friend_user->ID, null, $post_id )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:310](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L310)
+- [feed-parsers/class-feed-parser-activitypub.php:317](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L317)
 ```php
 apply_filters( 'mastodon_api_account', null, $attributed_to_url )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:555](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L555)
+- [feed-parsers/class-feed-parser-activitypub.php:562](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L562)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 ```

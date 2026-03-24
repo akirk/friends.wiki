@@ -40,12 +40,12 @@ do_action( 'friends_user_feed_deactivated', $feed )
 do_action( 'friends_user_feed_deactivated', $this )
 ```
 
-- [includes/class-subscription.php:577](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L577)
+- [includes/class-subscription.php:665](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L665)
 ```php
 do_action( 'friends_user_feed_deactivated', $feed )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:2059](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2059)
+- [feed-parsers/class-feed-parser-activitypub.php:2066](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2066)
 ```php
 do_action( 'friends_user_feed_deactivated', $user_feed )
 ```
