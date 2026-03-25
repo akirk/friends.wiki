@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-migration.php:2405](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L2405)
+- [includes/class-migration.php:2429](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L2429)
 ```php
 apply_filters( 'friends_replies_batch_size', 1 )
 ```

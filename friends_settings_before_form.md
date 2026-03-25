@@ -14,7 +14,7 @@ add_action(
 
 ## Files
 
-- [templates/admin/settings.php:8](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L8)
+- [templates/admin/import-export.php:8](https://github.com/akirk/friends/blob/main/templates/admin/import-export.php#L8)
 ```php
 do_action( 'friends_settings_before_form' )
 ```
@@ -24,7 +24,7 @@ do_action( 'friends_settings_before_form' )
 do_action( 'friends_settings_before_form' )
 ```
 
-- [templates/admin/import-export.php:8](https://github.com/akirk/friends/blob/main/templates/admin/import-export.php#L8)
+- [templates/admin/settings.php:8](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L8)
 ```php
 do_action( 'friends_settings_before_form' )
 ```

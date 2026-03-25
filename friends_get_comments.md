@@ -8,7 +8,7 @@ add_filter(
    'friends_get_comments',
     function(
         $comments,
-        $post_id
+        $_post_id
     ) {
         // Your code here.
         return $comments;
@@ -21,24 +21,9 @@ add_filter(
 ## Parameters
 
 - `$comments`
-- `$post_id` Other variable names: `$_post_id`
+- `$_post_id` Other variable names: `$post_id`
 
 ## Files
-
-- [includes/class-frontend.php:1189](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1189)
-```php
-apply_filters(
-			'friends_get_comments',
-			get_comments(
-				array(
-					'post_id' => $post_id,
-					'status'  => 'approve',
-					'order'   => 'ASC',
-				)
-			),
-			$post_id
-		)
-```
 
 - [templates/frontend/parts/comments-content.php:13](https://github.com/akirk/friends/blob/main/templates/frontend/parts/comments-content.php#L13)
 ```php
@@ -54,6 +39,21 @@ apply_filters(
 		),
 		$_post_id
 	)
+```
+
+- [includes/class-frontend.php:1233](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1233)
+```php
+apply_filters(
+			'friends_get_comments',
+			get_comments(
+				array(
+					'post_id' => $post_id,
+					'status'  => 'approve',
+					'order'   => 'ASC',
+				)
+			),
+			$post_id
+		)
 ```
 
 
