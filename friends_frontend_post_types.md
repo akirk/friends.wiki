@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-blocks.php:1462](https://github.com/akirk/friends/blob/main/includes/class-blocks.php#L1462)
+- [includes/class-blocks.php:1473](https://github.com/akirk/friends/blob/main/includes/class-blocks.php#L1473)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -74,22 +74,22 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1668](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1668)
+- [includes/class-frontend.php:1683](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1683)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1703](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1703)
+- [includes/class-frontend.php:1718](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1718)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1723](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1723)
+- [includes/class-frontend.php:1738](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1738)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:2065](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L2065)
+- [includes/class-frontend.php:2080](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L2080)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -179,7 +179,7 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:4422](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L4422)
+- [feed-parsers/class-feed-parser-activitypub.php:4457](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L4457)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
