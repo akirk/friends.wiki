@@ -24,12 +24,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:299](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L299)
+- [includes/class-admin.php:300](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L300)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
 
-- [includes/class-admin.php:320](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L320)
+- [includes/class-admin.php:321](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L321)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
