@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:1351](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1351)
+- [includes/class-admin.php:1352](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1352)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```
 
-- [includes/class-admin.php:1372](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1372)
+- [includes/class-admin.php:1373](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1373)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```

@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-admin.php:132](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L132)
+- [includes/class-admin.php:133](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L133)
 ```php
 do_action( 'friends_admin_menu_settings', $page_type )
 ```

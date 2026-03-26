@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:906](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L906)
+- [feed-parsers/class-feed-parser-activitypub.php:1072](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1072)
 ```php
 apply_filters( 'pre_friends_webfinger_resolve', false, $url, $incoming_url )
 ```
