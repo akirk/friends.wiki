@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [templates/mastodon/frontend/header.php:104](https://github.com/akirk/friends/blob/main/templates/mastodon/frontend/header.php#L104)
+- [templates/mastodon/frontend/header.php:99](https://github.com/akirk/friends/blob/main/templates/mastodon/frontend/header.php#L99)
 ```php
 do_action( 'friends_after_header', $args )
 ```

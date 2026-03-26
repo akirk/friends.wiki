@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [templates/frontend/parts/header.php:84](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L84)
+- [templates/frontend/parts/header.php:85](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L85)
 ```php
 do_action( 'friends_post_author_meta', $friend_user )
 ```

@@ -6,22 +6,16 @@ This template contains the content footer part for an article on /friends/.
 ```php
 add_filter(
    'friends_frontend_post_types',
-    function(
-        string $author_url,
-        Friends\User $friend_user = null,
-        int $post_id = null
-    ) {
+    function( array $array ) {
         // Your code here.
-        return $author_url;
+        return $array;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$author_url` The author URL.
-- *`Friends\User`* `$friend_user` The friend user if any.
-- *`int`* `$post_id` The post ID.
+- *`array`* `$array` Other variable names: `$string_list`
 
 ## Files
 
@@ -145,12 +139,17 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header.php:57](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L57)
+- [templates/frontend/parts/header.php:58](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L58)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [templates/frontend/parts/header.php:69](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L69)
+- [templates/frontend/parts/header.php:63](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L63)
+```php
+apply_filters( 'friends_frontend_post_types', array() )
+```
+
+- [templates/frontend/parts/header.php:70](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L70)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

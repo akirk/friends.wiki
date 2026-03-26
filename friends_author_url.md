@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [templates/frontend/parts/header.php:54](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L54)
+- [templates/frontend/parts/header.php:55](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L55)
 ```php
 apply_filters( 'friends_author_url', $friend_user->get_local_friends_page_url(), $friend_user, get_the_id() )
 ```
