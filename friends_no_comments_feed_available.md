@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:1256](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1256)
+- [includes/class-frontend.php:1266](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1266)
 ```php
 apply_filters( 'friends_no_comments_feed_available', __( 'No comments yet.', 'friends' ), $post_id, $friend_user, $user_feed )
 ```

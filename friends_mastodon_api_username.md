@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-user.php:1184](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1184)
+- [includes/class-user.php:1198](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1198)
 ```php
 apply_filters( 'friends_mastodon_api_username', $user->ID )
 ```

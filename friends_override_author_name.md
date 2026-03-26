@@ -27,9 +27,9 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:752](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L752)
+- [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
 ```php
-apply_filters( 'friends_override_author_name', '', $author_name, $block->context['postId'] )
+apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
 ```
 
 - [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
@@ -42,11 +42,6 @@ apply_filters( 'friends_override_author_name', '', $args['author']->display_name
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
 ```
 
-- [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
-```php
-apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
-```
-
 - [templates/frontend/parts/header.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L30)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
@@ -55,6 +50,11 @@ apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 - [templates/frontend/parts/header-status.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L30)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
+```
+
+- [includes/class-frontend.php:752](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L752)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, $block->context['postId'] )
 ```
 
 

@@ -6,7 +6,7 @@ add_filter(
     function(
         $ret,
         $post_id,
-        string $reaction,
+        string $2b50,
         $taxonomy_username = null
     ) {
         // Your code here.
@@ -21,22 +21,22 @@ add_filter(
 
 - `$ret`
 - `$post_id`
-- *`string`* `$reaction` Other variable names: `$2b50`
+- *`string`* `$2b50` Other variable names: `$reaction`
 - `$taxonomy_username`
 
 ## Files
 
-- [includes/class-reactions.php:256](https://github.com/akirk/friends/blob/main/includes/class-reactions.php#L256)
-```php
-apply_filters( 'friends_react', null, $post_id, $reaction )
-```
-
-- [feed-parsers/class-feed-parser-activitypub.php:2724](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2724)
+- [feed-parsers/class-feed-parser-activitypub.php:2746](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2746)
 ```php
 apply_filters( 'friends_react', null, $post_id, '2b50', $taxonomy_username )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:3870](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3870)
+- [feed-parsers/class-feed-parser-activitypub.php:3892](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3892)
+```php
+apply_filters( 'friends_react', null, $post_id, $reaction )
+```
+
+- [includes/class-reactions.php:256](https://github.com/akirk/friends/blob/main/includes/class-reactions.php#L256)
 ```php
 apply_filters( 'friends_react', null, $post_id, $reaction )
 ```

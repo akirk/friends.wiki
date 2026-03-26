@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-user.php:1018](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1018)
+- [includes/class-user.php:1032](https://github.com/akirk/friends/blob/main/includes/class-user.php#L1032)
 ```php
 apply_filters( 'friend_user_role_name', false, $this )
 ```
