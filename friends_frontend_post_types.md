@@ -69,12 +69,12 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-admin.php:2949](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2949)
+- [includes/class-admin.php:2961](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2961)
 ```php
 apply_filters( 'friends_frontend_post_types', array( 'post' ) )
 ```
 
-- [includes/class-admin.php:2971](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2971)
+- [includes/class-admin.php:2983](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2983)
 ```php
 apply_filters( 'friends_frontend_post_types', array( 'post' ) )
 ```
