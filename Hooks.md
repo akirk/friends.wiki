@@ -102,6 +102,7 @@
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
 - [`friends_search_autocomplete`](friends_search_autocomplete) $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
 - [`friends_template_paths_theme_{$this}`](friends_template_paths_theme_{$this})
+- [`friends_theme_name`](friends_theme_name)
 
 ## class-gamajo-template-loader-1-4-0.php
 
