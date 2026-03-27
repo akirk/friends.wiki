@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-simplepie.php:458](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L458)
+- [feed-parsers/class-feed-parser-simplepie.php:459](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-simplepie.php#L459)
 ```php
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, null )
 ```
