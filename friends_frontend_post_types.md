@@ -69,12 +69,12 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-admin.php:2961](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2961)
+- [includes/class-admin.php:2964](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2964)
 ```php
 apply_filters( 'friends_frontend_post_types', array( 'post' ) )
 ```
 
-- [includes/class-admin.php:2983](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2983)
+- [includes/class-admin.php:2986](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2986)
 ```php
 apply_filters( 'friends_frontend_post_types', array( 'post' ) )
 ```
@@ -99,27 +99,27 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:192](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L192)
+- [includes/class-subscription.php:224](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L224)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:265](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L265)
+- [includes/class-subscription.php:297](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L297)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:319](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L319)
+- [includes/class-subscription.php:351](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L351)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:413](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L413)
+- [includes/class-subscription.php:445](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L445)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-subscription.php:705](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L705)
+- [includes/class-subscription.php:737](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L737)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

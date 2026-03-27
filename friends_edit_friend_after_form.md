@@ -20,7 +20,7 @@ add_action(
 do_action( 'friends_edit_friend_after_form', $args['friend'] )
 ```
 
-- [templates/admin/edit-friend.php:108](https://github.com/akirk/friends/blob/main/templates/admin/edit-friend.php#L108)
+- [templates/admin/edit-friend.php:68](https://github.com/akirk/friends/blob/main/templates/admin/edit-friend.php#L68)
 ```php
 do_action( 'friends_edit_friend_after_form', $args['friend'] )
 ```

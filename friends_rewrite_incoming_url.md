@@ -34,12 +34,12 @@ apply_filters( 'friends_rewrite_incoming_url', 'https://' . $friend_url, $friend
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . ltrim( $friend_url, '/' ), $friend_url, $parsed_url )
 ```
 
-- [includes/class-admin.php:1849](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1849)
+- [includes/class-admin.php:1852](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1852)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```
 
-- [includes/class-admin.php:1870](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1870)
+- [includes/class-admin.php:1873](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1873)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```
