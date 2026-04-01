@@ -54,6 +54,11 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
+- [templates/frontend/parts/header-status.php:67](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L67)
+```php
+apply_filters( 'friends_frontend_post_types', array() )
+```
+
 - [templates/frontend/parts/header-status.php:79](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L79)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
