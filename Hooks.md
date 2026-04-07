@@ -139,11 +139,6 @@
 - [`notify_user_about_lost_follower`](notify_user_about_lost_follower)
 - [`notify_user_about_new_follower`](notify_user_about_new_follower)
 
-## class-plugin-installer.php
-
-- [`friends_deactivate_plugin_cache`](friends_deactivate_plugin_cache)
-- [`friends_offline_mode`](friends_offline_mode)
-
 ## class-reactions.php
 
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
