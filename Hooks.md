@@ -213,6 +213,7 @@
 
 ## footer.php
 
+- [`friends_post_after_footer`](friends_post_after_footer)
 - [`friends_post_footer_first`](friends_post_footer_first) This template contains the content footer part for an article on /friends/.
 - [`friends_post_footer_last`](friends_post_footer_last)
 
