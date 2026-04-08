@@ -15,12 +15,12 @@ add_action(
 
 ## Files
 
-- [templates/frontend/parts/header.php:85](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L85)
+- [templates/frontend/parts/header.php:75](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L75)
 ```php
 do_action( 'friends_post_author_meta', $friend_user )
 ```
 
-- [templates/frontend/parts/header-status.php:94](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L94)
+- [templates/frontend/parts/header-status.php:88](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L88)
 ```php
 do_action( 'friends_post_author_meta', $friend_user )
 ```

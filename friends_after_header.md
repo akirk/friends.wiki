@@ -15,12 +15,12 @@ add_action(
 
 ## Files
 
-- [templates/mastodon/frontend/header.php:116](https://github.com/akirk/friends/blob/main/templates/mastodon/frontend/header.php#L116)
+- [templates/frontend/header.php:104](https://github.com/akirk/friends/blob/main/templates/frontend/header.php#L104)
 ```php
 do_action( 'friends_after_header', $args )
 ```
 
-- [templates/frontend/header.php:104](https://github.com/akirk/friends/blob/main/templates/frontend/header.php#L104)
+- [templates/mastodon/frontend/header.php:109](https://github.com/akirk/friends/blob/main/templates/mastodon/frontend/header.php#L109)
 ```php
 do_action( 'friends_after_header', $args )
 ```
