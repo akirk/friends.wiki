@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:1157](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1157)
+- [includes/class-admin.php:1164](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1164)
 ```php
 apply_filters( 'friends_add_friends_input_placeholder', __( 'Enter URL', 'friends' ) )
 ```

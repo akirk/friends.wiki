@@ -26,17 +26,17 @@ add_action(
 do_action( 'friends_process_feed_item_submit', $new_feed, $feed )
 ```
 
-- [includes/class-admin.php:1868](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1868)
+- [includes/class-admin.php:1877](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1877)
 ```php
 do_action( 'friends_process_feed_item_submit', $new_feed, $feed )
 ```
 
-- [includes/class-admin.php:1907](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1907)
+- [includes/class-admin.php:1916](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1916)
 ```php
 do_action( 'friends_process_feed_item_submit', $new_feed, $feed )
 ```
 
-- [includes/class-admin.php:1938](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1938)
+- [includes/class-admin.php:1947](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1947)
 ```php
 do_action( 'friends_process_feed_item_submit', $user_feed, $feed )
 ```

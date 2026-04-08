@@ -34,22 +34,22 @@ apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUG
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
 
-- [includes/class-frontend.php:318](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L318)
+- [includes/class-frontend.php:320](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L320)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
 
-- [includes/class-frontend.php:335](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L335)
+- [includes/class-frontend.php:337](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L337)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
 
-- [includes/class-frontend.php:475](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L475)
+- [includes/class-frontend.php:477](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L477)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```
 
-- [includes/class-frontend.php:492](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L492)
+- [includes/class-frontend.php:501](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L501)
 ```php
 apply_filters( 'friends_debug_enqueue', $version, $handle, dirname( FRIENDS_PLUGIN_FILE ) . '/' . $file )
 ```

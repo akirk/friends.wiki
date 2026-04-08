@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [includes/class-frontend.php:299](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L299)
+- [includes/class-frontend.php:301](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L301)
 ```php
 do_action( 'friends_load_theme_' . $theme )
 ```
