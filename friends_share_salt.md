@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'friends_share_salt', wp_salt( 'nonce' ) )
 ```
 
-- [includes/class-frontend.php:2094](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L2094)
+- [includes/class-frontend.php:2132](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L2132)
 ```php
 apply_filters( 'friends_share_salt', wp_salt( 'nonce' ), $page_id )
 ```

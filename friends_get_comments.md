@@ -41,7 +41,7 @@ apply_filters(
 	)
 ```
 
-- [includes/class-frontend.php:1334](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1334)
+- [includes/class-frontend.php:1372](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1372)
 ```php
 apply_filters(
 			'friends_get_comments',
