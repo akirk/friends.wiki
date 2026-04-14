@@ -20,7 +20,7 @@ add_filter(
 ## Parameters
 
 - `$ret`
-- `$ID` Other variable names: `$attributed_to_url`, `$get_friend_user_->id`, `$post_author`
+- `$ID` Other variable names: `$attributed_to_url`, `$get_friend_user_->id`, `$account_id`
 - `$ret`
 - `$post_id`
 
@@ -41,9 +41,9 @@ apply_filters( 'mastodon_api_account', null, $attributed_to_url )
 apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 ```
 
-- [includes/class-messages.php:622](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L622)
+- [includes/class-messages.php:625](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L625)
 ```php
-apply_filters( 'mastodon_api_account', null, $message->post_author )
+apply_filters( 'mastodon_api_account', null, $account_id )
 ```
 
 

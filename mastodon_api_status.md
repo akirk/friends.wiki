@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
-- [includes/class-messages.php:747](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L747)
+- [includes/class-messages.php:753](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L753)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id )
 ```
