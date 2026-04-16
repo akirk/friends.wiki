@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [templates/twitter/frontend/header.php:144](https://github.com/akirk/friends/blob/main/templates/twitter/frontend/header.php#L144)
+- [templates/twitter/frontend/header.php:134](https://github.com/akirk/friends/blob/main/templates/twitter/frontend/header.php#L134)
 ```php
 do_action( 'friends_after_header', $args )
 ```

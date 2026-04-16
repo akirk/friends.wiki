@@ -24,22 +24,22 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:824](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L824)
+- [includes/class-admin.php:825](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L825)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $friend_url, $friend_url )
 ```
 
-- [includes/class-admin.php:1172](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1172)
+- [includes/class-admin.php:1173](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1173)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . ltrim( $friend_url, '/' ), $friend_url, $parsed_url )
 ```
 
-- [includes/class-admin.php:1868](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1868)
+- [includes/class-admin.php:1869](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1869)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```
 
-- [includes/class-admin.php:1889](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1889)
+- [includes/class-admin.php:1890](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1890)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```

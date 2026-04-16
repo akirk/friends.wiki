@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:827](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L827)
+- [includes/class-admin.php:828](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L828)
 ```php
 apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $friend_url ), $friend_url )
 ```
