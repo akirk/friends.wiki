@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:309](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L309)
+- [includes/class-frontend.php:320](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L320)
 ```php
 apply_filters( 'friends_template_paths_theme_' . $this->theme, $file_paths )
 ```

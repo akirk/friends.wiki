@@ -20,7 +20,7 @@ add_filter( 'friends_reblog_pre_insert_post', function( $new_post ) {
 
 ## Files
 
-- [includes/class-frontend.php:978](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L978)
+- [includes/class-frontend.php:989](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L989)
 ```php
 apply_filters( 'friends_reblog_pre_insert_post', $new_post )
 ```
