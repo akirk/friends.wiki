@@ -184,7 +184,7 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-blocks.php:1491](https://github.com/akirk/friends/blob/main/includes/class-blocks.php#L1491)
+- [includes/class-blocks.php:1556](https://github.com/akirk/friends/blob/main/includes/class-blocks.php#L1556)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
