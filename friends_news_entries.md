@@ -16,11 +16,16 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:606](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L606)
+- [includes/class-admin.php:604](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L604)
 ```php
 apply_filters(
 			'friends_news_entries',
 			array(
+				array(
+					'version'  => '4.1',
+					'title'    => __( '4.1: Twitter Theme & Browser Extension', 'friends' ),
+					'template' => 'admin/news-4-1',
+				),
 				array(
 					'version'           => '4.0',
 					'title'             => __( '4.0: A Major Update', 'friends' ),
@@ -29,11 +34,6 @@ apply_filters(
 				),
 				array(
 					'version'  => '3.3',
-					'title'    => __( '3.3: Styling Overhaul', 'friends' ),
-					'template' => 'admin/news-3-3',
-				),
-				array(
-					'version'  => '3.0',
 					'title'    =>
 // ...
 ```
