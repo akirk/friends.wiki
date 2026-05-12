@@ -147,6 +147,7 @@
 
 ## class-rest.php
 
+- [`friends_browser_extension_action`](friends_browser_extension_action) Handles a browser extension inline action.
 - [`friends_browser_extension_actions`](friends_browser_extension_actions) Allows plugins to register actions for the Friends browser extension.
 
 ## class-user-feed.php
