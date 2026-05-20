@@ -15,6 +15,11 @@ add_action(
 
 ## Files
 
+- [includes/class-abilities.php:300](https://github.com/akirk/friends/blob/main/includes/class-abilities.php#L300)
+```php
+do_action( 'friends_user_feed_activated', $new_feed )
+```
+
 - [includes/class-admin.php:777](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L777)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )

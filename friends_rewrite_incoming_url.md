@@ -4,12 +4,12 @@
 add_filter(
    'friends_rewrite_incoming_url',
     function(
-        'https://'.$friend_url,
-        $friend_url,
+        'https://'.$url,
+        string $url,
         $parsed_url = null
     ) {
         // Your code here.
-        return 'https://'.$friend_url;
+        return 'https://'.$url;
     },
     10,
     2
@@ -18,11 +18,16 @@ add_filter(
 
 ## Parameters
 
-- `'https://'.$friend_url` Other variable names: `$https_ltrim`, `$url`
-- `$friend_url` Other variable names: `$url`
+- `'https://'.$url` Other variable names: `'https://'.$friend_url`, `$https_ltrim`, `$url`
+- *`string`* `$url` Other variable names: `$friend_url`
 - `$parsed_url`
 
 ## Files
+
+- [includes/class-abilities.php:596](https://github.com/akirk/friends/blob/main/includes/class-abilities.php#L596)
+```php
+apply_filters( 'friends_rewrite_incoming_url', 'https://' . $url, $url )
+```
 
 - [includes/class-admin.php:828](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L828)
 ```php

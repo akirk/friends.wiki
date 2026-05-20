@@ -7,6 +7,13 @@
 
 - [`friends_author_header`](friends_author_header)
 
+## class-abilities.php
+
+- [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
+- [`friends_suggest_display_name`](friends_suggest_display_name)
+- [`friends_suggest_user_login`](friends_suggest_user_login)
+- [`friends_user_feed_activated`](friends_user_feed_activated)
+
 ## class-admin.php
 
 - [`friends_add_friend_postdata`](friends_add_friend_postdata)
@@ -23,11 +30,7 @@
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
 - [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
-- [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
-- [`friends_suggest_display_name`](friends_suggest_display_name)
-- [`friends_suggest_user_login`](friends_suggest_user_login)
 - [`friends_unread_count`](friends_unread_count)
-- [`friends_user_feed_activated`](friends_user_feed_activated)
 
 ## class-enable-mastodon-apps.php
 

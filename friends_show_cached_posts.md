@@ -16,12 +16,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-friends.php:246](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L246)
+- [includes/class-friends.php:254](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L254)
 ```php
 apply_filters( 'friends_show_cached_posts', false )
 ```
 
-- [includes/class-friends.php:248](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L248)
+- [includes/class-friends.php:256](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L256)
 ```php
 apply_filters( 'friends_show_cached_posts', false )
 ```
