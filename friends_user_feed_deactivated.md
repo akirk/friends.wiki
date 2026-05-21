@@ -20,22 +20,22 @@ add_action(
 do_action( 'friends_user_feed_deactivated', $feed )
 ```
 
-- [includes/class-admin.php:2194](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2194)
+- [includes/class-admin.php:2193](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2193)
 ```php
 do_action( 'friends_user_feed_deactivated', $user_feed )
 ```
 
-- [includes/class-admin.php:2244](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2244)
+- [includes/class-admin.php:2243](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2243)
 ```php
 do_action( 'friends_user_feed_deactivated', $user_feed )
 ```
 
-- [includes/class-admin.php:2253](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2253)
+- [includes/class-admin.php:2252](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2252)
 ```php
 do_action( 'friends_user_feed_deactivated', $user_feed )
 ```
 
-- [includes/class-admin.php:3073](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3073)
+- [includes/class-admin.php:3072](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L3072)
 ```php
 do_action( 'friends_user_feed_deactivated', $feed )
 ```
