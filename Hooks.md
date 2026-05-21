@@ -1,4 +1,8 @@
 
+## add-friend-form.php
+
+- [`friends_mastodon_instances`](friends_mastodon_instances)
+
 ## add-friend.php
 
 - [`friends_add_friend_form_top`](friends_add_friend_form_top)

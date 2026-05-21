@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [templates/frontend/main-feed-header.php:157](https://github.com/akirk/friends/blob/main/templates/frontend/main-feed-header.php#L157)
+- [templates/frontend/main-feed-header.php:159](https://github.com/akirk/friends/blob/main/templates/frontend/main-feed-header.php#L159)
 ```php
 do_action( 'friends_main_feed_header', $args )
 ```

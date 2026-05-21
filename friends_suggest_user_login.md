@@ -27,9 +27,14 @@ add_filter(
 apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $url ), $url )
 ```
 
-- [includes/class-admin.php:831](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L831)
+- [includes/class-admin.php:834](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L834)
 ```php
 apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $friend_url ), $friend_url )
+```
+
+- [includes/class-admin.php:1711](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1711)
+```php
+apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $url ), $url )
 ```
 
 

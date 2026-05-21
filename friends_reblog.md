@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:908](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L908)
+- [includes/class-frontend.php:950](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L950)
 ```php
 apply_filters( 'friends_reblog', null, $post, 'draft' )
 ```

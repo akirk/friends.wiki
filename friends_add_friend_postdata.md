@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:1130](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1130)
+- [includes/class-admin.php:1133](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1133)
 ```php
 apply_filters( 'friends_add_friend_postdata', $_POST )
 ```
