@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:1246](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1246)
+- [includes/class-frontend.php:1250](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1250)
 ```php
 apply_filters( 'friends_theme_name', $name, $slug )
 ```

@@ -26,22 +26,22 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:625](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L625)
+- [includes/class-messages.php:651](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L651)
 ```php
 apply_filters( 'mastodon_api_account', null, $account_id )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:328](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L328)
+- [feed-parsers/class-feed-parser-activitypub.php:329](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L329)
 ```php
 apply_filters( 'mastodon_api_account', null, $friend_user->ID, null, $post_id )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:361](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L361)
+- [feed-parsers/class-feed-parser-activitypub.php:362](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L362)
 ```php
 apply_filters( 'mastodon_api_account', null, $attributed_to_url )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:768](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L768)
+- [feed-parsers/class-feed-parser-activitypub.php:769](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L769)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 ```

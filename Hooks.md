@@ -11,13 +11,6 @@
 
 - [`friends_author_header`](friends_author_header)
 
-## class-abilities.php
-
-- [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
-- [`friends_suggest_display_name`](friends_suggest_display_name)
-- [`friends_suggest_user_login`](friends_suggest_user_login)
-- [`friends_user_feed_activated`](friends_user_feed_activated)
-
 ## class-admin.php
 
 - [`friends_add_friend_postdata`](friends_add_friend_postdata)
@@ -25,7 +18,6 @@
 - [`friends_admin_menu_settings`](friends_admin_menu_settings)
 - [`friends_admin_settings_slugs`](friends_admin_settings_slugs)
 - [`friends_current_site_menu_top`](friends_current_site_menu_top)
-- [`friends_debug_enqueue`](friends_debug_enqueue)
 - [`friends_edit_feeds_after_form_submit`](friends_edit_feeds_after_form_submit)
 - [`friends_edit_friend_after_form_submit`](friends_edit_friend_after_form_submit)
 - [`friends_edit_friend_notifications_after_form_submit`](friends_edit_friend_notifications_after_form_submit)
@@ -34,6 +26,9 @@
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
 - [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
 - [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
+- [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
+- [`friends_suggest_display_name`](friends_suggest_display_name)
+- [`friends_suggest_user_login`](friends_suggest_user_login)
 - [`friends_unread_count`](friends_unread_count)
 
 ## class-enable-mastodon-apps.php
@@ -88,18 +83,19 @@
 - [`friends_loaded`](friends_loaded) Friends has loaded.
 - [`friends_plugin_roles`](friends_plugin_roles)
 - [`friends_pre_check_url`](friends_pre_check_url)
-- [`friends_show_cached_posts`](friends_show_cached_posts)
 
 ## class-frontend.php
 
 - [`friend_post_edit_link`](friend_post_edit_link) Allow overriding the link for editing friend posts.
 - [`friends_comments_content`](friends_comments_content)
+- [`friends_debug_enqueue`](friends_debug_enqueue)
 - [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
 - [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
+- [`friends_frontend_post_types`](friends_frontend_post_types) This template contains the content footer part for an article on /friends/.
 - [`friends_get_comments`](friends_get_comments) This template contains the comments content in the footer for an article on /friends/.
 - [`friends_load_theme_{$theme}`](friends_load_theme_{$theme})
 - [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
-- [`friends_override_author_name`](friends_override_author_name) This template contains the HTML for the New Friend Post notification e-mail.
+- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post. The original author will still be displayed.
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
 - [`friends_search_autocomplete`](friends_search_autocomplete) $result = '<a href="' . esc_url( add_query_arg( 'name', $q, admin_url( 'admin.php?page=add-friend' ) ) ) . '" class="has-icon-left">';
@@ -117,6 +113,7 @@
 - [`friends_message_form_accounts`](friends_message_form_accounts)
 - [`friends_message_read`](friends_message_read)
 - [`friends_send_direct_message`](friends_send_direct_message)
+- [`friends_show_cached_posts`](friends_show_cached_posts)
 - [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_status`](mastodon_api_status)
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text)
@@ -144,7 +141,6 @@
 
 ## class-reactions.php
 
-- [`friends_frontend_post_types`](friends_frontend_post_types) This template contains the content footer part for an article on /friends/.
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
 - [`friends_react`](friends_react)
 - [`friends_unreact`](friends_unreact)
@@ -156,13 +152,11 @@
 - [`friends_browser_extension_action`](friends_browser_extension_action) Handles a browser extension inline action.
 - [`friends_browser_extension_actions`](friends_browser_extension_actions) Allows plugins to register actions for the Friends browser extension.
 
-## class-subscription.php
-
-- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
-
 ## class-user-feed.php
 
 - [`friends_after_register_feed_taxonomy`](friends_after_register_feed_taxonomy)
+- [`friends_user_feed_activated`](friends_user_feed_activated)
+- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
 
 ## class-user.php
 
@@ -171,6 +165,10 @@
 - [`friends_mastodon_api_username`](friends_mastodon_api_username)
 - [`friends_pre_get_user_login_for_url`](friends_pre_get_user_login_for_url)
 - [`friends_remote_post_ids`](friends_remote_post_ids)
+
+## class-widget-friend-stats.php
+
+- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
 
 ## class-widget-friends-list.php
 
@@ -183,10 +181,6 @@
 ## class-widget-recent-friends-list.php
 
 - [`friends_widget_lastest_friend_list_after`](friends_widget_lastest_friend_list_after)
-
-## class-widget-starred-friends-list.php
-
-- [`friends_widget_starred_friend_list_after`](friends_widget_starred_friend_list_after)
 
 ## comments-content.php
 
@@ -231,12 +225,15 @@
 - [`friends_entry_dropdown_menu`](friends_entry_dropdown_menu)
 - [`friends_show_author_edit`](friends_show_author_edit)
 
-## header.php
+## header-status.php
 
-- [`friends_after_header`](friends_after_header)
 - [`friends_author_avatar_url`](friends_author_avatar_url) Allows modifying the avatar for a post.
 - [`friends_author_url`](friends_author_url) Allows modifying the author URL for a post.
 - [`friends_post_author_meta`](friends_post_author_meta)
+
+## header.php
+
+- [`friends_after_header`](friends_after_header)
 
 ## keyword-match-post.php
 
@@ -263,7 +260,7 @@
 
 - [`friends_admin_tabs`](friends_admin_tabs)
 
-## settings.php
+## settings-wp-friendships.php
 
 - [`friends_settings_after_form`](friends_settings_after_form)
 - [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.

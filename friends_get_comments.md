@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:1425](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1425)
+- [includes/class-frontend.php:1429](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1429)
 ```php
 apply_filters(
 			'friends_get_comments',
