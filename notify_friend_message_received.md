@@ -7,7 +7,7 @@ add_action(
         $friend_user,
         $message,
         $subject,
-        $actor_url,
+        $feed_url,
         $remote_url,
         $reply_to
     ) {
@@ -23,15 +23,20 @@ add_action(
 - `$friend_user`
 - `$message`
 - `$subject`
-- `$actor_url`
+- `$feed_url` Other variable names: `$get_url`
 - `$remote_url`
 - `$reply_to`
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:993](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L993)
+- [feed-parsers/class-feed-parser-activitypub.php:981](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L981)
 ```php
-do_action( 'notify_friend_message_received', $friend_user, $message, $subject, $actor_url, $remote_url, $reply_to )
+do_action( 'notify_friend_message_received', $friend_user, $message, $subject, $feed_url, $remote_url, $reply_to )
+```
+
+- [feed-parsers/class-feed-parser-activitypub.php:1008](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1008)
+```php
+do_action( 'notify_friend_message_received', $friend_user, $message, $subject, $user_feed->get_url(), $remote_url, $reply_to )
 ```
 
 

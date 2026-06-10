@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'friends_show_author_edit', true, $args['friend_user'] )
 ```
 
-- [templates/frontend/author-header.php:216](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L216)
+- [templates/frontend/author-header.php:222](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L222)
 ```php
 apply_filters( 'friends_show_author_edit', true, $args['friend_user'] )
 ```

@@ -50,7 +50,7 @@ do_action( 'friends_user_feed_activated', $user_feed )
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:2862](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2862)
+- [feed-parsers/class-feed-parser-activitypub.php:2994](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2994)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
