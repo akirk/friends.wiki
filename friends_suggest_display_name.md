@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:834](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L834)
+- [includes/class-admin.php:839](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L839)
 ```php
 apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $friend_url ), $friend_url )
 ```
 
-- [includes/class-admin.php:1711](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1711)
+- [includes/class-admin.php:1716](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1716)
 ```php
 apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $url ), $url )
 ```
