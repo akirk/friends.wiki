@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:651](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L651)
+- [includes/class-messages.php:656](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L656)
 ```php
 apply_filters( 'mastodon_api_account', null, $account_id )
 ```

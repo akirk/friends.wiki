@@ -30,7 +30,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-notifications.php:608](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L608)
+- [includes/class-notifications.php:650](https://github.com/akirk/friends/blob/main/includes/class-notifications.php#L650)
 ```php
 apply_filters( 'friends_send_mail', true, $to, $subject, $message, $headers, $attachments )
 ```

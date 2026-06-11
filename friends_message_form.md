@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [templates/frontend/messages/message-form.php:64](https://github.com/akirk/friends/blob/main/templates/frontend/messages/message-form.php#L64)
+- [templates/frontend/messages/message-form.php:74](https://github.com/akirk/friends/blob/main/templates/frontend/messages/message-form.php#L74)
 ```php
 do_action( 'friends_message_form' )
 ```
