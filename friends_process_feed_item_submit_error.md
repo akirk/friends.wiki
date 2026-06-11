@@ -21,17 +21,17 @@ add_action(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:3142](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3142)
-```php
-do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
-```
-
 - [includes/class-admin.php:2172](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2172)
 ```php
 do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 ```
 
 - [includes/class-admin.php:2212](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2212)
+```php
+do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
+```
+
+- [feed-parsers/class-feed-parser-activitypub.php:3149](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3149)
 ```php
 do_action( 'friends_process_feed_item_submit_error', $new_feed, $feed )
 ```

@@ -3,7 +3,7 @@
 ```php
 add_action(
    'friends_user_feed_activated',
-    function( $new_feed ) {
+    function( $this ) {
         // Your code here.
     }
 );
@@ -11,14 +11,9 @@ add_action(
 
 ## Parameters
 
-- `$new_feed` Other variable names: `$this`, `$user_feed`
+- `$this` Other variable names: `$new_feed`, `$user_feed`
 
 ## Files
-
-- [feed-parsers/class-feed-parser-activitypub.php:3124](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3124)
-```php
-do_action( 'friends_user_feed_activated', $new_feed )
-```
 
 - [includes/class-user-feed.php:580](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L580)
 ```php
@@ -51,6 +46,11 @@ do_action( 'friends_user_feed_activated', $user_feed )
 ```
 
 - [includes/class-abilities.php:300](https://github.com/akirk/friends/blob/main/includes/class-abilities.php#L300)
+```php
+do_action( 'friends_user_feed_activated', $new_feed )
+```
+
+- [feed-parsers/class-feed-parser-activitypub.php:3131](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3131)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```

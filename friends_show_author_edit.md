@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [templates/frontend/author-header.php:222](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L222)
+- [templates/frontend/parts/header-menu.php:21](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L21)
 ```php
 apply_filters( 'friends_show_author_edit', true, $args['friend_user'] )
 ```
 
-- [templates/frontend/parts/header-menu.php:21](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-menu.php#L21)
+- [templates/frontend/author-header.php:222](https://github.com/akirk/friends/blob/main/templates/frontend/author-header.php#L222)
 ```php
 apply_filters( 'friends_show_author_edit', true, $args['friend_user'] )
 ```

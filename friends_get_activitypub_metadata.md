@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:967](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L967)
+- [feed-parsers/class-feed-parser-activitypub.php:974](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L974)
 ```php
 apply_filters( 'friends_get_activitypub_metadata', array(), $actor_url )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:1144](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1144)
+- [feed-parsers/class-feed-parser-activitypub.php:1151](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1151)
 ```php
 apply_filters( 'friends_get_activitypub_metadata', array(), $feed_details['url'] )
 ```
