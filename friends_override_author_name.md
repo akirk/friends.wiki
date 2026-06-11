@@ -27,17 +27,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:880](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L880)
+- [includes/class-frontend.php:881](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L881)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, $block->context['postId'] )
 ```
 
-- [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
+- [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
 ```php
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
 ```
 
-- [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
+- [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
 ```php
 apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
 ```
