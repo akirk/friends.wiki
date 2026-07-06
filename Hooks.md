@@ -36,6 +36,8 @@
 - [`friends_bookmarks_emoji`](friends_bookmarks_emoji)
 - [`friends_create_and_follow`](friends_create_and_follow)
 - [`friends_favourites_emoji`](friends_favourites_emoji)
+- [`mastodon_api_bookmark_reaction`](mastodon_api_bookmark_reaction)
+- [`mastodon_api_favourite_reaction`](mastodon_api_favourite_reaction)
 
 ## class-feed-item.php
 
