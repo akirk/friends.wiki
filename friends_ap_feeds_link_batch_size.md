@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-migration.php:1769](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L1769)
+- [includes/class-migration.php:1846](https://github.com/akirk/friends/blob/main/includes/class-migration.php#L1846)
 ```php
 apply_filters( 'friends_ap_feeds_link_batch_size', 1 )
 ```

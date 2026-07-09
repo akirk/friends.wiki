@@ -19,22 +19,22 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:4946](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L4946)
+- [feed-parsers/class-feed-parser-activitypub.php:5021](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L5021)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:844](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L844)
+- [includes/class-friends.php:846](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L846)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:888](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L888)
+- [includes/class-friends.php:890](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L890)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-friends.php:1008](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1008)
+- [includes/class-friends.php:1010](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1010)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

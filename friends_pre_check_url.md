@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-friends.php:1354](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1354)
+- [includes/class-friends.php:1356](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1356)
 ```php
 apply_filters( 'friends_pre_check_url', null, $url )
 ```
