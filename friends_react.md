@@ -26,12 +26,12 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:3226](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3226)
+- [feed-parsers/class-feed-parser-activitypub.php:3242](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3242)
 ```php
 apply_filters( 'friends_react', null, $post_id, '2b50', $taxonomy_username )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:4458](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L4458)
+- [feed-parsers/class-feed-parser-activitypub.php:4474](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L4474)
 ```php
 apply_filters( 'friends_react', null, $post_id, $reaction )
 ```

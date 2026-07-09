@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-frontend.php:1374](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1374)
+- [includes/class-frontend.php:1375](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1375)
 ```php
 apply_filters( 'friends_search_autocomplete', $results, $q )
 ```

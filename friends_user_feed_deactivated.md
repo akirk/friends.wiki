@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:3277](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3277)
+- [feed-parsers/class-feed-parser-activitypub.php:3293](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3293)
 ```php
 do_action( 'friends_user_feed_deactivated', $user_feed )
 ```

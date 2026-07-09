@@ -36,7 +36,7 @@ apply_filters( 'mastodon_api_account', null, $friend_user->ID, null, $post_id )
 apply_filters( 'mastodon_api_account', null, $attributed_to_url )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:777](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L777)
+- [feed-parsers/class-feed-parser-activitypub.php:781](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L781)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 ```

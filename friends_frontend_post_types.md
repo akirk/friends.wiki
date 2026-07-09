@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:5021](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L5021)
+- [feed-parsers/class-feed-parser-activitypub.php:5037](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L5037)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
@@ -109,27 +109,27 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1579](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1579)
+- [includes/class-frontend.php:1580](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1580)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1903](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1903)
+- [includes/class-frontend.php:1904](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1904)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1938](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1938)
+- [includes/class-frontend.php:1939](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1939)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:1958](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1958)
+- [includes/class-frontend.php:1959](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1959)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-frontend.php:2332](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L2332)
+- [includes/class-frontend.php:2333](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L2333)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
