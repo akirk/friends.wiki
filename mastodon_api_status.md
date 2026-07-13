@@ -5,7 +5,8 @@ add_filter(
    'mastodon_api_status',
     function(
         $ret,
-        $ID
+        $ID,
+        array $array = null
     ) {
         // Your code here.
         return $ret;
@@ -19,8 +20,14 @@ add_filter(
 
 - `$ret`
 - `$ID` Other variable names: `$post_id`
+- *`array`* `$array`
 
 ## Files
+
+- [integrations/class-enable-mastodon-apps.php:194](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L194)
+```php
+apply_filters( 'mastodon_api_status', null, $post->ID, array() )
+```
 
 - [includes/class-messages.php:650](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L650)
 ```php

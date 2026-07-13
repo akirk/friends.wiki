@@ -5,9 +5,9 @@ add_filter(
    'mastodon_api_account',
     function(
         $ret,
-        $ID,
-        $ret = null,
-        $post_id = null
+        $user_id,
+        $request = null,
+        $ret = null
     ) {
         // Your code here.
         return $ret;
@@ -20,11 +20,16 @@ add_filter(
 ## Parameters
 
 - `$ret`
-- `$ID` Other variable names: `$attributed_to_url`, `$get_friend_user_->id`, `$account_id`
-- `$ret`
-- `$post_id`
+- `$user_id` Other variable names: `$ID`, `$attributed_to_url`, `$get_friend_user_->id`, `$account_id`
+- `$request` Other variable names: `$ret`
+- `$ret` Other variable names: `$post_id`
 
 ## Files
+
+- [integrations/class-enable-mastodon-apps.php:188](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L188)
+```php
+apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
+```
 
 - [feed-parsers/class-feed-parser-activitypub.php:334](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L334)
 ```php

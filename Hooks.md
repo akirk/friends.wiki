@@ -36,8 +36,10 @@
 - [`friends_bookmarks_emoji`](friends_bookmarks_emoji)
 - [`friends_create_and_follow`](friends_create_and_follow)
 - [`friends_favourites_emoji`](friends_favourites_emoji)
+- [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_bookmark_reaction`](mastodon_api_bookmark_reaction)
 - [`mastodon_api_favourite_reaction`](mastodon_api_favourite_reaction)
+- [`mastodon_api_status`](mastodon_api_status)
 
 ## class-feed-item.php
 
@@ -57,7 +59,6 @@
 - [`friends_unreact`](friends_unreact)
 - [`friends_user_feed_activated`](friends_user_feed_activated)
 - [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
-- [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_status_context`](mastodon_api_status_context)
 - [`notify_friend_message_received`](notify_friend_message_received)
 - [`notify_unknown_friend_message_received`](notify_unknown_friend_message_received)
@@ -125,7 +126,6 @@
 - [`friends_message_form_accounts`](friends_message_form_accounts)
 - [`friends_message_read`](friends_message_read)
 - [`friends_send_direct_message`](friends_send_direct_message)
-- [`mastodon_api_status`](mastodon_api_status)
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text)
 
 ## class-migration.php
