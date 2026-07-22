@@ -5,7 +5,7 @@ add_filter(
    'friends_message_form_accounts',
     function(
         array $array,
-        $friend_user
+        $selected_friend_user
     ) {
         // Your code here.
         return $array;
@@ -18,9 +18,19 @@ add_filter(
 ## Parameters
 
 - *`array`* `$array`
-- `$friend_user` Other variable names: `$selected_friend_user`
+- `$selected_friend_user` Other variable names: `$friend_user`
 
 ## Files
+
+- [templates/frontend/messages.php:238](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L238)
+```php
+apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
+```
+
+- [templates/frontend/messages.php:243](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L243)
+```php
+apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
+```
 
 - [includes/class-messages.php:377](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L377)
 ```php
@@ -45,16 +55,6 @@ apply_filters( 'friends_message_form_accounts', array(), $args['friend_user'] )
 - [includes/class-messages.php:468](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L468)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $friend_user )
-```
-
-- [templates/frontend/messages.php:234](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L234)
-```php
-apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
-```
-
-- [templates/frontend/messages.php:239](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L239)
-```php
-apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
 ```
 
 

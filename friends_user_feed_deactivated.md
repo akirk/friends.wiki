@@ -3,7 +3,7 @@
 ```php
 add_action(
    'friends_user_feed_deactivated',
-    function( $user_feed ) {
+    function( $feed ) {
         // Your code here.
     }
 );
@@ -11,18 +11,13 @@ add_action(
 
 ## Parameters
 
-- `$user_feed` Other variable names: `$this`, `$feed`
+- `$feed` Other variable names: `$user_feed`, `$this`
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:3293](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3293)
+- [includes/class-subscription.php:697](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L697)
 ```php
-do_action( 'friends_user_feed_deactivated', $user_feed )
-```
-
-- [includes/class-user-feed.php:594](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L594)
-```php
-do_action( 'friends_user_feed_deactivated', $this )
+do_action( 'friends_user_feed_deactivated', $feed )
 ```
 
 - [includes/class-admin.php:2198](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2198)
@@ -45,9 +40,14 @@ do_action( 'friends_user_feed_deactivated', $user_feed )
 do_action( 'friends_user_feed_deactivated', $feed )
 ```
 
-- [includes/class-subscription.php:697](https://github.com/akirk/friends/blob/main/includes/class-subscription.php#L697)
+- [includes/class-user-feed.php:594](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L594)
 ```php
-do_action( 'friends_user_feed_deactivated', $feed )
+do_action( 'friends_user_feed_deactivated', $this )
+```
+
+- [feed-parsers/class-feed-parser-activitypub.php:3293](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3293)
+```php
+do_action( 'friends_user_feed_deactivated', $user_feed )
 ```
 
 

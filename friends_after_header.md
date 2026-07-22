@@ -20,12 +20,12 @@ add_action(
 do_action( 'friends_after_header', $args )
 ```
 
-- [templates/mastodon/frontend/header.php:135](https://github.com/akirk/friends/blob/main/templates/mastodon/frontend/header.php#L135)
+- [templates/twitter/frontend/header.php:134](https://github.com/akirk/friends/blob/main/templates/twitter/frontend/header.php#L134)
 ```php
 do_action( 'friends_after_header', $args )
 ```
 
-- [templates/twitter/frontend/header.php:134](https://github.com/akirk/friends/blob/main/templates/twitter/frontend/header.php#L134)
+- [templates/mastodon/frontend/header.php:135](https://github.com/akirk/friends/blob/main/templates/mastodon/frontend/header.php#L135)
 ```php
 do_action( 'friends_after_header', $args )
 ```

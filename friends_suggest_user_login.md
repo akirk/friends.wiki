@@ -5,7 +5,7 @@ add_filter(
    'friends_suggest_user_login',
     function(
         $user_login_for_url,
-        string $friend_url
+        string $url
     ) {
         // Your code here.
         return $user_login_for_url;
@@ -18,9 +18,14 @@ add_filter(
 ## Parameters
 
 - `$user_login_for_url`
-- *`string`* `$friend_url` Other variable names: `$url`
+- *`string`* `$url` Other variable names: `$friend_url`
 
 ## Files
+
+- [includes/class-abilities.php:247](https://github.com/akirk/friends/blob/main/includes/class-abilities.php#L247)
+```php
+apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $url ), $url )
+```
 
 - [includes/class-admin.php:838](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L838)
 ```php
@@ -28,11 +33,6 @@ apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $frie
 ```
 
 - [includes/class-admin.php:1715](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1715)
-```php
-apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $url ), $url )
-```
-
-- [includes/class-abilities.php:247](https://github.com/akirk/friends/blob/main/includes/class-abilities.php#L247)
 ```php
 apply_filters( 'friends_suggest_user_login', User::get_user_login_for_url( $url ), $url )
 ```
