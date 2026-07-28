@@ -29,12 +29,12 @@ add_action(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:1167](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1167)
+- [feed-parsers/class-feed-parser-activitypub.php:1189](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1189)
 ```php
 do_action( 'notify_friend_message_received', $friend_user, $message, $subject, $feed_url, $remote_url, $reply_to )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:1194](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1194)
+- [feed-parsers/class-feed-parser-activitypub.php:1216](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1216)
 ```php
 do_action( 'notify_friend_message_received', $friend_user, $message, $subject, $user_feed->get_url(), $remote_url, $reply_to )
 ```

@@ -21,7 +21,7 @@ add_action(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:3498](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3498)
+- [feed-parsers/class-feed-parser-activitypub.php:3520](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3520)
 ```php
 do_action( 'friends_process_feed_item_submit', $new_feed, $feed )
 ```

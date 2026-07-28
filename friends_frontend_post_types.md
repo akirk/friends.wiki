@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:5230](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L5230)
+- [feed-parsers/class-feed-parser-activitypub.php:5252](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L5252)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

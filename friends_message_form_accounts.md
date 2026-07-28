@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [templates/frontend/messages.php:245](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L245)
+- [templates/frontend/messages.php:254](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L254)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
 ```
 
-- [templates/frontend/messages.php:250](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L250)
+- [templates/frontend/messages.php:259](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L259)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
 ```
