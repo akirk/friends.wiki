@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:711](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L711)
+- [includes/class-messages.php:763](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L763)
 ```php
 apply_filters( 'mastodon_api_submit_status_text', $status_text, $in_reply_to_id, $visibility )
 ```

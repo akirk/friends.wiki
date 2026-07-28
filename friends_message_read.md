@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-messages.php:361](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L361)
+- [includes/class-messages.php:362](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L362)
 ```php
 do_action( 'friends_message_read', $post_id )
 ```

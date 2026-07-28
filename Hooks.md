@@ -10,14 +10,12 @@
 ## author-header.php
 
 - [`friends_author_header`](friends_author_header)
-- [`friends_show_author_edit`](friends_show_author_edit)
 
 ## class-abilities.php
 
 - [`friends_rewrite_incoming_url`](friends_rewrite_incoming_url)
 - [`friends_suggest_display_name`](friends_suggest_display_name)
 - [`friends_suggest_user_login`](friends_suggest_user_login)
-- [`friends_user_feed_activated`](friends_user_feed_activated)
 
 ## class-admin.php
 
@@ -32,8 +30,6 @@
 - [`friends_news_entries`](friends_news_entries)
 - [`friends_notification_manager_after_form_submit`](friends_notification_manager_after_form_submit)
 - [`friends_own_site_menu_top`](friends_own_site_menu_top)
-- [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
-- [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
 - [`friends_unread_count`](friends_unread_count)
 
 ## class-enable-mastodon-apps.php
@@ -53,12 +49,24 @@
 - [`friends_activitypub_log`](friends_activitypub_log)
 - [`friends_cache_url_post_id`](friends_cache_url_post_id)
 - [`friends_external_username`](friends_external_username)
+- [`friends_frontend_post_types`](friends_frontend_post_types) This template contains the content footer part for an article on /friends/.
 - [`friends_get_activitypub_metadata`](friends_get_activitypub_metadata)
 - [`friends_is_known_activitypub_host`](friends_is_known_activitypub_host)
+- [`friends_process_feed_item_submit`](friends_process_feed_item_submit)
+- [`friends_process_feed_item_submit_error`](friends_process_feed_item_submit_error)
+- [`friends_react`](friends_react)
+- [`friends_unreact`](friends_unreact)
+- [`friends_user_feed_activated`](friends_user_feed_activated)
+- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
+- [`mastodon_api_account`](mastodon_api_account)
 - [`mastodon_api_status_context`](mastodon_api_status_context)
 - [`notify_friend_message_received`](notify_friend_message_received)
 - [`notify_unknown_friend_message_received`](notify_unknown_friend_message_received)
 - [`pre_friends_webfinger_resolve`](pre_friends_webfinger_resolve)
+
+## class-feed-parser-simplepie.php
+
+- [`friends_modify_feed_item`](friends_modify_feed_item)
 
 ## class-feed-parser.php
 
@@ -73,7 +81,6 @@
 - [`friends_feed_badge`](friends_feed_badge) Filter the badge displayed for a feed.
 - [`friends_http_timeout`](friends_http_timeout)
 - [`friends_keyword_search_fields`](friends_keyword_search_fields)
-- [`friends_modify_feed_item`](friends_modify_feed_item)
 - [`friends_notify_keyword_match_post`](friends_notify_keyword_match_post)
 - [`friends_parser_confidence`](friends_parser_confidence)
 - [`friends_retrieve_friends_error`](friends_retrieve_friends_error)
@@ -90,7 +97,6 @@
 - [`friends_loaded`](friends_loaded) Friends has loaded.
 - [`friends_plugin_roles`](friends_plugin_roles)
 - [`friends_pre_check_url`](friends_pre_check_url)
-- [`friends_show_cached_posts`](friends_show_cached_posts)
 
 ## class-frontend.php
 
@@ -116,7 +122,7 @@
 
 - [`friends_message_read`](friends_message_read)
 - [`friends_send_direct_message`](friends_send_direct_message)
-- [`mastodon_api_account`](mastodon_api_account)
+- [`friends_show_cached_posts`](friends_show_cached_posts)
 - [`mastodon_api_status`](mastodon_api_status)
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text)
 
@@ -144,8 +150,6 @@
 ## class-reactions.php
 
 - [`friends_get_reaction_display_name`](friends_get_reaction_display_name)
-- [`friends_react`](friends_react)
-- [`friends_unreact`](friends_unreact)
 - [`friends_user_post_reaction`](friends_user_post_reaction)
 - [`friends_user_post_undo_reaction`](friends_user_post_undo_reaction)
 
@@ -153,10 +157,6 @@
 
 - [`friends_browser_extension_action`](friends_browser_extension_action) Handles a browser extension inline action.
 - [`friends_browser_extension_actions`](friends_browser_extension_actions) Allows plugins to register actions for the Friends browser extension.
-
-## class-subscription.php
-
-- [`friends_user_feed_deactivated`](friends_user_feed_deactivated)
 
 ## class-user-feed.php
 
@@ -191,6 +191,10 @@
 - [`friends_comments_form`](friends_comments_form)
 - [`friends_get_comments`](friends_get_comments) This template contains the comments content in the footer for an article on /friends/.
 
+## dashboard-widget.php
+
+- [`friends_author_avatar_url`](friends_author_avatar_url) Allows modifying the avatar for a post.
+
 ## edit-feeds.php
 
 - [`friends_edit_feed_content_top`](friends_edit_feed_content_top) Action to add content at the top of the feed edit section.
@@ -202,12 +206,12 @@
 ## edit-friend.php
 
 - [`friends_edit_friend_after_avatar`](friends_edit_friend_after_avatar)
+- [`friends_edit_friend_after_form`](friends_edit_friend_after_form)
 - [`friends_edit_friend_table_end`](friends_edit_friend_table_end)
 - [`friends_potential_avatars`](friends_potential_avatars) This template contains the friend editor.
 
 ## edit-notifications.php
 
-- [`friends_edit_friend_after_form`](friends_edit_friend_after_form)
 - [`friends_edit_friend_notifications_table_end`](friends_edit_friend_notifications_table_end)
 
 ## embed-content.php
@@ -217,7 +221,6 @@
 
 ## footer.php
 
-- [`friends_frontend_post_types`](friends_frontend_post_types) This template contains the content footer part for an article on /friends/.
 - [`friends_post_after_footer`](friends_post_after_footer)
 - [`friends_post_footer_first`](friends_post_footer_first) This template contains the content footer part for an article on /friends/.
 - [`friends_post_footer_last`](friends_post_footer_last)
@@ -230,17 +233,22 @@
 
 - [`friends_entry_dropdown_menu`](friends_entry_dropdown_menu)
 - [`friends_share_salt`](friends_share_salt) This template contains the content header menu part for an article on /friends/.
+- [`friends_show_author_edit`](friends_show_author_edit)
 
 ## header-status.php
 
-- [`friends_author_avatar_url`](friends_author_avatar_url) Allows modifying the avatar for a post.
 - [`friends_author_url`](friends_author_url) Allows modifying the author URL for a post.
-- [`friends_override_author_name`](friends_override_author_name) This template contains the HTML for the New Friend Post notification e-mail.
 - [`friends_post_author_meta`](friends_post_author_meta)
 
 ## header.php
 
 - [`friends_after_header`](friends_after_header)
+
+## import-export.php
+
+- [`friends_settings_after_form`](friends_settings_after_form)
+- [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.
+- [`friends_settings_form_bottom`](friends_settings_form_bottom)
 
 ## main-feed-header.php
 
@@ -258,6 +266,11 @@
 
 - [`friends_migrations_debug`](friends_migrations_debug) Hook to add debug information to the migrations page.
 
+## new-friend-post.php
+
+- [`friends_override_author_name`](friends_override_author_name) Allows overriding the authorname for a post. The original author will still be displayed.
+- [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
+
 ## notification-manager.php
 
 - [`friends_notification_manager_header`](friends_notification_manager_header)
@@ -266,13 +279,3 @@
 ## settings-header.php
 
 - [`friends_admin_tabs`](friends_admin_tabs)
-
-## settings.php
-
-- [`friends_settings_after_form`](friends_settings_after_form)
-- [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.
-- [`friends_settings_form_bottom`](friends_settings_form_bottom)
-
-## unknown-friend-message-received.php
-
-- [`friends_rewrite_mail_html`](friends_rewrite_mail_html)
