@@ -5,7 +5,7 @@ add_filter(
    'friends_suggest_display_name',
     function(
         $display_name_for_url,
-        string $friend_url
+        string $url
     ) {
         // Your code here.
         return $display_name_for_url;
@@ -18,9 +18,14 @@ add_filter(
 ## Parameters
 
 - `$display_name_for_url`
-- *`string`* `$friend_url` Other variable names: `$url`
+- *`string`* `$url` Other variable names: `$friend_url`
 
 ## Files
+
+- [includes/class-abilities.php:269](https://github.com/akirk/friends/blob/main/includes/class-abilities.php#L269)
+```php
+apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $url ), $url )
+```
 
 - [includes/class-admin.php:839](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L839)
 ```php
@@ -28,11 +33,6 @@ apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $
 ```
 
 - [includes/class-admin.php:1716](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1716)
-```php
-apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $url ), $url )
-```
-
-- [includes/class-abilities.php:269](https://github.com/akirk/friends/blob/main/includes/class-abilities.php#L269)
 ```php
 apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $url ), $url )
 ```
