@@ -46,7 +46,7 @@ apply_filters( 'mastodon_api_account', null, $user_feed->get_friend_user()->ID )
 apply_filters( 'mastodon_api_account', null, $account_id )
 ```
 
-- [integrations/class-enable-mastodon-apps.php:217](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L217)
+- [integrations/class-enable-mastodon-apps.php:220](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L220)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```
