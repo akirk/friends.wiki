@@ -34,7 +34,7 @@ apply_filters( 'mastodon_api_status', null, $last_status->ID )
 apply_filters( 'mastodon_api_status', null, $post_id )
 ```
 
-- [integrations/class-enable-mastodon-apps.php:226](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L226)
+- [integrations/class-enable-mastodon-apps.php:227](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L227)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```

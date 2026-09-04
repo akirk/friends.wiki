@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [integrations/class-enable-mastodon-apps.php:113](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L113)
+- [integrations/class-enable-mastodon-apps.php:114](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L114)
 ```php
 apply_filters( 'friends_bookmarks_emoji', '2b50' )
 ```

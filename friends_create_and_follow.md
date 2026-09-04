@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [integrations/class-enable-mastodon-apps.php:35](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L35)
+- [integrations/class-enable-mastodon-apps.php:36](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L36)
 ```php
 apply_filters( 'friends_create_and_follow', null, $user_id )
 ```
