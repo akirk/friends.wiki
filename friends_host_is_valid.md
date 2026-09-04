@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-friends.php:1362](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1362)
+- [includes/class-friends.php:1371](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L1371)
 ```php
 apply_filters( 'friends_host_is_valid', null, $host )
 ```

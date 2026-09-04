@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-friends.php:421](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L421)
+- [includes/class-friends.php:430](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L430)
 ```php
 apply_filters( 'friends_plugin_roles', array( 'subscription' ) )
 ```

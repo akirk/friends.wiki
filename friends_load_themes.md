@@ -18,7 +18,7 @@ add_action( 'friends_load_themes', function( Friends\Frontend $friends_frontend 
 
 ## Files
 
-- [includes/class-friends.php:184](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L184)
+- [includes/class-friends.php:193](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L193)
 ```php
 do_action( 'friends_load_themes', $this->frontend )
 ```

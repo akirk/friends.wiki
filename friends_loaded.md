@@ -18,7 +18,7 @@ add_action( 'friends_loaded', function( Friends $friends ) {
 
 ## Files
 
-- [includes/class-friends.php:152](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L152)
+- [includes/class-friends.php:161](https://github.com/akirk/friends/blob/main/includes/class-friends.php#L161)
 ```php
 do_action( 'friends_loaded', $this )
 ```
