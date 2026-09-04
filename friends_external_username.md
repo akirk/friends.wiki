@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:2622](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2622)
+- [feed-parsers/class-feed-parser-activitypub.php:2628](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L2628)
 ```php
 apply_filters( 'friends_external_username', self::EXTERNAL_USERNAME )
 ```
