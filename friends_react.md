@@ -36,7 +36,7 @@ apply_filters( 'friends_react', null, $post_id, $reaction )
 apply_filters( 'friends_react', null, $post_id, '2b50', $taxonomy_username )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:4689](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L4689)
+- [feed-parsers/class-feed-parser-activitypub.php:4735](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L4735)
 ```php
 apply_filters( 'friends_react', null, $post_id, $reaction )
 ```
