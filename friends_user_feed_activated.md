@@ -25,22 +25,22 @@ do_action( 'friends_user_feed_activated', $this )
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:1953](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1953)
+- [includes/class-admin.php:1958](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1958)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:2187](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2187)
+- [includes/class-admin.php:2192](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2192)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:2213](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2213)
+- [includes/class-admin.php:2218](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2218)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:2252](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2252)
+- [includes/class-admin.php:2257](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2257)
 ```php
 do_action( 'friends_user_feed_activated', $user_feed )
 ```
@@ -50,7 +50,7 @@ do_action( 'friends_user_feed_activated', $user_feed )
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:3544](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3544)
+- [feed-parsers/class-feed-parser-activitypub.php:3559](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3559)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```

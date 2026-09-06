@@ -44,12 +44,12 @@ apply_filters( 'friends_rewrite_incoming_url', 'https://' . $url, $url )
 apply_filters( 'friends_rewrite_incoming_url', $url, $url )
 ```
 
-- [includes/class-admin.php:2179](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2179)
+- [includes/class-admin.php:2184](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2184)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```
 
-- [includes/class-admin.php:2200](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2200)
+- [includes/class-admin.php:2205](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2205)
 ```php
 apply_filters( 'friends_rewrite_incoming_url', 'https://' . $feed['url'], $feed['url'] )
 ```

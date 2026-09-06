@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $friend_url ), $friend_url )
 ```
 
-- [includes/class-admin.php:1722](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1722)
+- [includes/class-admin.php:1727](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1727)
 ```php
 apply_filters( 'friends_suggest_display_name', User::get_display_name_for_url( $url ), $url )
 ```
