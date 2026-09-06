@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [templates/frontend/add-friend-form.php:34](https://github.com/akirk/friends/blob/main/templates/frontend/add-friend-form.php#L34)
+- [templates/frontend/add-friend-form.php:39](https://github.com/akirk/friends/blob/main/templates/frontend/add-friend-form.php#L39)
 ```php
 apply_filters(
 					'friends_mastodon_instances',
