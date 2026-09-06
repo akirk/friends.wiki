@@ -24,12 +24,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-messages.php:702](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L702)
+- [includes/class-messages.php:723](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L723)
 ```php
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
-- [includes/class-messages.php:836](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L836)
+- [includes/class-messages.php:857](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L857)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id )
 ```

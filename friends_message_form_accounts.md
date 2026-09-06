@@ -22,37 +22,37 @@ add_filter(
 
 ## Files
 
-- [templates/frontend/messages.php:254](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L254)
+- [templates/frontend/messages.php:262](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L262)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
 ```
 
-- [templates/frontend/messages.php:259](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L259)
+- [templates/frontend/messages.php:267](https://github.com/akirk/friends/blob/main/templates/frontend/messages.php#L267)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $selected_friend_user )
 ```
 
-- [includes/class-messages.php:429](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L429)
+- [includes/class-messages.php:450](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L450)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $friend_user )
 ```
 
-- [includes/class-messages.php:449](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L449)
+- [includes/class-messages.php:470](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L470)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $args['friend_user'] )
 ```
 
-- [includes/class-messages.php:466](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L466)
+- [includes/class-messages.php:487](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L487)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $args['friend_user'] )
 ```
 
-- [includes/class-messages.php:496](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L496)
+- [includes/class-messages.php:517](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L517)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $args['friend_user'] )
 ```
 
-- [includes/class-messages.php:520](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L520)
+- [includes/class-messages.php:541](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L541)
 ```php
 apply_filters( 'friends_message_form_accounts', array(), $friend_user )
 ```
