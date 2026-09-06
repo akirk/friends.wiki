@@ -34,7 +34,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-rest.php:434](https://github.com/akirk/friends/blob/main/includes/class-rest.php#L434)
+- [includes/class-rest.php:473](https://github.com/akirk/friends/blob/main/includes/class-rest.php#L473)
 ```php
 apply_filters( 'friends_browser_extension_action', null, $action, $request, $current_user, $context )
 ```

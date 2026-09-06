@@ -64,7 +64,12 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-rest.php:229](https://github.com/akirk/friends/blob/main/includes/class-rest.php#L229)
+- [includes/class-rest.php:247](https://github.com/akirk/friends/blob/main/includes/class-rest.php#L247)
+```php
+apply_filters( 'friends_frontend_post_types', array() )
+```
+
+- [includes/class-rest.php:322](https://github.com/akirk/friends/blob/main/includes/class-rest.php#L322)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```

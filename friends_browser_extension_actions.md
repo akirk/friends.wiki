@@ -40,7 +40,7 @@ add_filter( 'friends_browser_extension_actions', function ( $actions, $current_u
 
 ## Files
 
-- [includes/class-rest.php:343](https://github.com/akirk/friends/blob/main/includes/class-rest.php#L343)
+- [includes/class-rest.php:382](https://github.com/akirk/friends/blob/main/includes/class-rest.php#L382)
 ```php
 apply_filters( 'friends_browser_extension_actions', array(), $current_user, $context )
 ```
