@@ -27,7 +27,7 @@ add_filter(
 
 - [includes/class-link-preview.php:175](https://github.com/akirk/friends/blob/main/includes/class-link-preview.php#L175)
 ```php
-apply_filters( 'friends_link_preview_post_formats', array( 'status', 'link', 'aside' ), $post )
+apply_filters( 'friends_link_preview_post_formats', array( 'standard', 'status', 'link', 'aside' ), $post )
 ```
 
 
