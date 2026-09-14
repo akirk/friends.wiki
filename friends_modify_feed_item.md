@@ -31,7 +31,7 @@ add_filter(
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, null )
 ```
 
-- [includes/class-feed.php:618](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L618)
+- [includes/class-feed.php:723](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L723)
 ```php
 apply_filters( 'friends_modify_feed_item', $item, $user_feed, $friend_user, $post_id )
 ```
