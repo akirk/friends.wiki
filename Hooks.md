@@ -275,3 +275,7 @@
 - [`friends_settings_after_form`](friends_settings_after_form)
 - [`friends_settings_before_form`](friends_settings_before_form) This template contains the Friends Settings.
 - [`friends_settings_form_bottom`](friends_settings_form_bottom)
+
+## subscriptions.php
+
+- [`friends_subscription_actions`](friends_subscription_actions)
