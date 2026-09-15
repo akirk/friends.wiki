@@ -16,7 +16,7 @@ add_action(
 do_action( 'friends_settings_form_bottom' )
 ```
 
-- [templates/admin/settings.php:310](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L310)
+- [templates/admin/settings.php:351](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L351)
 ```php
 do_action( 'friends_settings_form_bottom' )
 ```
