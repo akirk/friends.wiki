@@ -79,7 +79,7 @@ apply_filters( 'friends_frontend_post_types', array() )
 apply_filters( 'friends_frontend_post_types', array() )
 ```
 
-- [includes/class-feed.php:1329](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1329)
+- [includes/class-feed.php:1331](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L1331)
 ```php
 apply_filters( 'friends_frontend_post_types', array() )
 ```
