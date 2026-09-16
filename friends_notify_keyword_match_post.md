@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:267](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L267)
+- [includes/class-feed.php:260](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L260)
 ```php
 apply_filters( 'friends_notify_keyword_match_post', false, $post, $keyword_match )
 ```

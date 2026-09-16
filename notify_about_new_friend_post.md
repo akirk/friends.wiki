@@ -28,7 +28,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:274](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L274)
+- [includes/class-feed.php:267](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L267)
 ```php
 apply_filters( 'notify_about_new_friend_post', true, $friend_user, $post_id, $user_feed, $keyword_match )
 ```

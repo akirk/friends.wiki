@@ -23,7 +23,7 @@ add_action(
 
 ## Files
 
-- [includes/class-feed.php:279](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L279)
+- [includes/class-feed.php:272](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L272)
 ```php
 do_action( 'notify_new_friend_post', $post, $user_feed, $keyword_match )
 ```

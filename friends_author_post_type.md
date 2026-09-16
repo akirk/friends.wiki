@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-user.php:464](https://github.com/akirk/friends/blob/main/includes/class-user.php#L464)
+- [includes/class-user.php:479](https://github.com/akirk/friends/blob/main/includes/class-user.php#L479)
 ```php
 apply_filters( 'friends_author_post_type', $query->get( 'post_type' ), $this )
 ```

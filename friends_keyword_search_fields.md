@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:255](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L255)
+- [includes/class-feed.php:248](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L248)
 ```php
 apply_filters( 'friends_keyword_search_fields', array( 'post_title', 'post_content' ) )
 ```
