@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-feed.php:946](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L946)
+- [includes/class-feed.php:947](https://github.com/akirk/friends/blob/main/includes/class-feed.php#L947)
 ```php
 apply_filters( 'friends_http_timeout', 20 )
 ```

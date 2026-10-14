@@ -11,12 +11,12 @@ add_action(
 
 ## Files
 
-- [templates/admin/settings-wp-friendships.php:160](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L160)
+- [templates/admin/settings.php:351](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L351)
 ```php
 do_action( 'friends_settings_form_bottom' )
 ```
 
-- [templates/admin/settings.php:351](https://github.com/akirk/friends/blob/main/templates/admin/settings.php#L351)
+- [templates/admin/settings-wp-friendships.php:160](https://github.com/akirk/friends/blob/main/templates/admin/settings-wp-friendships.php#L160)
 ```php
 do_action( 'friends_settings_form_bottom' )
 ```
