@@ -22,18 +22,18 @@ apply_filters(
 			'friends_news_entries',
 			array(
 				array(
+					'version'  => '4.4',
+					'title'    => __( '4.4: Content Warnings', 'friends' ),
+					'template' => 'admin/news-4-4',
+				),
+				array(
 					'version'  => '4.3',
 					'title'    => __( '4.3: Link Previews', 'friends' ),
 					'template' => 'admin/news-4-3',
 				),
 				array(
 					'version'  => '4.2',
-					'title'    => __( '4.2: Direct Messages', 'friends' ),
-					'template' => 'admin/news-4-2',
-				),
-				array(
-					'version'  => '4.1',
-					'title'    => __( '4.1: Add Friend Frontend, Twitter Theme & Browser Extension', 'friends'
+					'title'    => __( '4.2: Direct Messages', 'friends'
 // ...
 ```
 
