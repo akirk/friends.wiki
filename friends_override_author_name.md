@@ -52,7 +52,7 @@ apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 ```
 
-- [includes/class-frontend.php:973](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L973)
+- [includes/class-frontend.php:1025](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1025)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, $block->context['postId'] )
 ```

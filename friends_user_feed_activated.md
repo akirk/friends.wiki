@@ -15,27 +15,27 @@ add_action(
 
 ## Files
 
-- [includes/class-admin.php:801](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L801)
+- [includes/class-admin.php:790](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L790)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:1972](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1972)
+- [includes/class-admin.php:1961](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L1961)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:2206](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2206)
+- [includes/class-admin.php:2195](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2195)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:2232](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2232)
+- [includes/class-admin.php:2221](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2221)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
-- [includes/class-admin.php:2271](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2271)
+- [includes/class-admin.php:2260](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L2260)
 ```php
 do_action( 'friends_user_feed_activated', $user_feed )
 ```

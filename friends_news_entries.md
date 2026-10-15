@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-admin.php:613](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L613)
+- [includes/class-admin.php:602](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L602)
 ```php
 apply_filters(
 			'friends_news_entries',
