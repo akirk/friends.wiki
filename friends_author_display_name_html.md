@@ -44,7 +44,7 @@ apply_filters( 'friends_author_display_name_html', esc_html( $display_name ), $d
 apply_filters( 'friends_author_display_name_html', esc_html( $author->display_name ), $author->display_name, $author )
 ```
 
-- [includes/class-frontend.php:900](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L900)
+- [includes/class-frontend.php:972](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L972)
 ```php
 apply_filters( 'friends_author_display_name_html', esc_html( $author_name ), $author_name, $author )
 ```

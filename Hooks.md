@@ -100,6 +100,7 @@
 - [`friends_friend_feed_viewable`](friends_friend_feed_viewable)
 - [`friends_friend_posts_query_viewable`](friends_friend_posts_query_viewable)
 - [`friends_load_theme_{$theme}`](friends_load_theme_{$theme})
+- [`friends_load_theme_{$this}`](friends_load_theme_{$this})
 - [`friends_no_comments_feed_available`](friends_no_comments_feed_available)
 - [`friends_reblog`](friends_reblog) Reblogs a post
 - [`friends_reblog_pre_insert_post`](friends_reblog_pre_insert_post) Allows changing a reblog post before it gets posted.
