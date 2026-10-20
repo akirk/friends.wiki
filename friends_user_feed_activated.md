@@ -15,6 +15,11 @@ add_action(
 
 ## Files
 
+- [feed-parsers/class-feed-parser-activitypub.php:3585](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3585)
+```php
+do_action( 'friends_user_feed_activated', $new_feed )
+```
+
 - [includes/class-admin.php:790](https://github.com/akirk/friends/blob/main/includes/class-admin.php#L790)
 ```php
 do_action( 'friends_user_feed_activated', $new_feed )
@@ -48,11 +53,6 @@ do_action( 'friends_user_feed_activated', $new_feed )
 - [includes/class-user-feed.php:612](https://github.com/akirk/friends/blob/main/includes/class-user-feed.php#L612)
 ```php
 do_action( 'friends_user_feed_activated', $this )
-```
-
-- [feed-parsers/class-feed-parser-activitypub.php:3585](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L3585)
-```php
-do_action( 'friends_user_feed_activated', $new_feed )
 ```
 
 

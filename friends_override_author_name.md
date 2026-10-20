@@ -1,5 +1,5 @@
 
-Allows overriding the authorname for a post.
+This template contains the HTML for the New Friend Post notification e-mail.
 
 ## Auto-generated Example
 
@@ -27,19 +27,14 @@ add_filter(
 
 ## Files
 
-- [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
-```php
-apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
-```
-
-- [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
-```php
-apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
-```
-
 - [templates/admin/dashboard-widget.php:15](https://github.com/akirk/friends/blob/main/templates/admin/dashboard-widget.php#L15)
 ```php
 apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
+```
+
+- [templates/frontend/parts/header-status.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L30)
+```php
+apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 ```
 
 - [templates/frontend/parts/header.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L30)
@@ -47,9 +42,14 @@ apply_filters( 'friends_override_author_name', '', $author_name, $_post->ID )
 apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
 ```
 
-- [templates/frontend/parts/header-status.php:30](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L30)
+- [templates/email/keyword-match-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/keyword-match-post.php#L10)
 ```php
-apply_filters( 'friends_override_author_name', '', $author_name, get_the_id() )
+apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
+```
+
+- [templates/email/new-friend-post.php:10](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L10)
+```php
+apply_filters( 'friends_override_author_name', '', $args['author']->display_name, $args['post']->ID )
 ```
 
 - [includes/class-frontend.php:1025](https://github.com/akirk/friends/blob/main/includes/class-frontend.php#L1025)

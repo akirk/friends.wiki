@@ -24,11 +24,6 @@ add_filter(
 
 ## Files
 
-- [integrations/class-enable-mastodon-apps.php:227](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L227)
-```php
-apply_filters( 'mastodon_api_status', null, $post->ID, array() )
-```
-
 - [includes/class-messages.php:723](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L723)
 ```php
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
@@ -37,6 +32,11 @@ apply_filters( 'mastodon_api_status', null, $last_status->ID )
 - [includes/class-messages.php:869](https://github.com/akirk/friends/blob/main/includes/class-messages.php#L869)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id )
+```
+
+- [integrations/class-enable-mastodon-apps.php:227](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L227)
+```php
+apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```
 
 

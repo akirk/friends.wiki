@@ -32,12 +32,12 @@ add_filter(
 apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, $_post->ID )
 ```
 
-- [templates/frontend/parts/header.php:46](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L46)
+- [templates/frontend/parts/header-status.php:46](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L46)
 ```php
 apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, get_the_id() )
 ```
 
-- [templates/frontend/parts/header-status.php:46](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header-status.php#L46)
+- [templates/frontend/parts/header.php:46](https://github.com/akirk/friends/blob/main/templates/frontend/parts/header.php#L46)
 ```php
 apply_filters( 'friends_author_avatar_url', $avatar, $friend_user, get_the_id() )
 ```
