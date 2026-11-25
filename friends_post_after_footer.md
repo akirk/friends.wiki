@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [templates/frontend/parts/footer.php:41](https://github.com/akirk/friends/blob/main/templates/frontend/parts/footer.php#L41)
+- [templates/frontend/parts/footer.php:47](https://github.com/akirk/friends/blob/main/templates/frontend/parts/footer.php#L47)
 ```php
 do_action( 'friends_post_after_footer' )
 ```

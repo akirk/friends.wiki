@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'friends_get_activitypub_metadata', array(), $actor_url )
 ```
 
-- [feed-parsers/class-feed-parser-activitypub.php:1376](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1376)
+- [feed-parsers/class-feed-parser-activitypub.php:1379](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1379)
 ```php
 apply_filters( 'friends_get_activitypub_metadata', array(), $feed_details['url'] )
 ```

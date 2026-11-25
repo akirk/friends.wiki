@@ -31,7 +31,7 @@ add_filter(
 apply_filters( 'mastodon_api_account', null, $account_id )
 ```
 
-- [integrations/class-enable-mastodon-apps.php:221](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L221)
+- [integrations/class-enable-mastodon-apps.php:240](https://github.com/akirk/friends/blob/main/integrations/class-enable-mastodon-apps.php#L240)
 ```php
 apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```

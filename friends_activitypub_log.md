@@ -21,7 +21,7 @@ add_action(
 
 ## Files
 
-- [feed-parsers/class-feed-parser-activitypub.php:1335](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1335)
+- [feed-parsers/class-feed-parser-activitypub.php:1338](https://github.com/akirk/friends/blob/main/feed-parsers/class-feed-parser-activitypub.php#L1338)
 ```php
 do_action( 'friends_activitypub_log', $message, $objects )
 ```
