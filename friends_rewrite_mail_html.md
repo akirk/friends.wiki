@@ -27,9 +27,9 @@ add_filter(
 apply_filters( 'friends_rewrite_mail_html', $args['post']->post_content, $args )
 ```
 
-- [templates/email/friend-message-received.php:26](https://github.com/akirk/friends/blob/main/templates/email/friend-message-received.php#L26)
+- [templates/email/new-friend-post.php:27](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L27)
 ```php
-apply_filters( 'friends_rewrite_mail_html', $args['message'], $args )
+apply_filters( 'friends_rewrite_mail_html', $args['post']->post_content, $args )
 ```
 
 - [templates/email/unknown-friend-message-received.php:26](https://github.com/akirk/friends/blob/main/templates/email/unknown-friend-message-received.php#L26)
@@ -37,9 +37,9 @@ apply_filters( 'friends_rewrite_mail_html', $args['message'], $args )
 apply_filters( 'friends_rewrite_mail_html', $args['message'], $args )
 ```
 
-- [templates/email/new-friend-post.php:27](https://github.com/akirk/friends/blob/main/templates/email/new-friend-post.php#L27)
+- [templates/email/friend-message-received.php:26](https://github.com/akirk/friends/blob/main/templates/email/friend-message-received.php#L26)
 ```php
-apply_filters( 'friends_rewrite_mail_html', $args['post']->post_content, $args )
+apply_filters( 'friends_rewrite_mail_html', $args['message'], $args )
 ```
 
 
